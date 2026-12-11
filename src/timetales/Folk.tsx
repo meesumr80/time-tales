@@ -1,0 +1,289 @@
+import React from "react";
+import { useCurrentFrame } from "remotion";
+import { out, T } from "./kit";
+
+/*
+ * TimeTales cast: bold-outlined cartoon people, drawn as SVG groups.
+ * Feet at (x, y); 400 units tall at s = 1; faces right, flip mirrors.
+ */
+
+export type Who = "servant" | "cook" | "guard" | "lord" | "lady" | "king" | "queen" | "traveller" | "clerk" | "child" | "peasant" | "modern" | "modernW" | "scholar" | "scholarW" | "mason";
+export type Pose = "stand" | "walk" | "shiver" | "point" | "hold" | "sit" | "poke" | "up" | "shrug" | "wave";
+export type Expr = "ok" | "smile" | "worry" | "shock" | "sleep" | "cold" | "flat";
+type Hat = "coif" | "cap" | "wimple" | "crown" | "queen" | "kettle" | "hood" | "tonsure" | "short" | "long" | "grey" | "bun";
+type Def = { top: string; legs: string; hat: Hat; hair?: string; robe?: boolean; trim?: string; skin?: string; beard?: string; belt?: boolean; glasses?: boolean; apron?: boolean; stripes?: boolean };
+
+const C: Record<Who, Def> = {
+  servant: { top: "#9A7448", legs: "#5E4B39", hat: "coif", belt: true },
+  cook: { top: "#A9573F", legs: "#54453A", hat: "coif", apron: true, skin: "#D9A07A" },
+  guard: { top: "#75808E", legs: "#4A4F58", hat: "kettle", trim: "#A33B34", belt: true, beard: "#4A3222" },
+  lord: { top: "#7D2F3B", legs: "#3E3430", hat: "cap", robe: true, trim: "#EBDDBD", beard: "#5A3A22" },
+  lady: { top: "#2F6F6A", legs: "#2F6F6A", hat: "wimple", robe: true, trim: "#E3A857" },
+  king: { top: "#8E2A3C", legs: "#3E3430", hat: "crown", robe: true, trim: "#F4ECD8", beard: "#7A4A26", hair: "#7A4A26" },
+  queen: { top: "#4B4E9A", legs: "#4B4E9A", hat: "queen", robe: true, trim: "#E3A857", hair: "#8A5228" },
+  traveller: { top: "#5F7048", legs: "#4C4036", hat: "hood", belt: true, skin: "#C98F66", beard: "#2E2019" },
+  clerk: { top: "#51463C", legs: "#51463C", hat: "tonsure", robe: true, trim: "#6A5C4E", hair: "#6B4B2E" },
+  child: { top: "#C08A45", legs: "#6A5340", hat: "short", hair: "#A8682F" },
+  peasant: { top: "#7C8A5C", legs: "#5E4B39", hat: "bun", hair: "#6A3E22", robe: true, apron: true },
+  modern: { top: "#5C8FC0", legs: "#48719B", hat: "short", hair: "#3B2A20", stripes: true, skin: "#D79E72" },
+  modernW: { top: "#C8708A", legs: "#A85A74", hat: "long", hair: "#5A3420", stripes: true },
+  scholar: { top: "#5E6B4C", legs: "#4C4640", hat: "grey", glasses: true, trim: "#E9E2D0" },
+  scholarW: { top: "#8A4B5C", legs: "#3F3A44", hat: "bun", hair: "#2B211C", glasses: true, skin: "#A9714B" },
+  mason: { top: "#8C8577", legs: "#55483C", hat: "cap", apron: true, beard: "#6A4426" },
+};
+
+export const skinOf = (who: Who) => C[who].skin ?? "#EDBB93";
+
+/** Head centred on (0,0), radius 62. */
+export const Head: React.FC<{ who: Who; expr?: Expr; talk?: boolean; seed?: number; look?: number; tilt?: number }> = ({ who, expr = "ok", talk, seed = 1, look = 8, tilt = 0 }) => {
+  const f = useCurrentFrame() + seed * 31;
+  const d = C[who];
+  const skin = skinOf(who);
+  const hair = d.hair ?? "#5A3A22";
+  const bl = f % (92 + seed * 7);
+  const shut = expr === "sleep" || bl < 4;
+  const brow = expr === "worry" || expr === "cold" ? 6 : expr === "shock" ? -2 : 0;
+  const by = expr === "shock" ? -30 : expr === "flat" ? -15 : -22;
+  const open = talk ? 3 + Math.abs(Math.sin(f / 2.8)) * 11 : 0;
+  const o = out;
+  const behind = () => {
+    switch (d.hat) {
+      case "hood":
+        return <path d="M -76 66 C -92 -100 92 -100 76 66 Z" fill="#48573A" {...o} />;
+      case "wimple":
+        return <path d="M -74 84 C -92 -96 92 -96 74 84 Z" fill="#F3ECDD" {...o} />;
+      case "queen":
+      case "long":
+        return <path d="M -70 92 C -92 -96 92 -96 70 92 Z" fill={d.hat === "queen" ? hair : hair} {...o} />;
+      case "bun":
+        return <circle cx={-18} cy={-70} r={30} fill={hair} {...o} />;
+      default:
+        return null;
+    }
+  };
+  const front = () => {
+    switch (d.hat) {
+      case "short":
+        return <path d="M -64 -4 C -66 -84 66 -84 64 -4 C 46 -42 -10 -36 -24 -42 C -38 -34 -56 -26 -64 -4 Z" fill={hair} {...o} />;
+      case "bun":
+      case "long":
+        return <path d="M -64 0 C -68 -86 68 -86 64 0 C 50 -34 18 -44 0 -46 C -18 -44 -50 -34 -64 0 Z" fill={hair} {...o} />;
+      case "grey":
+        return (
+          <g fill="#E6E2DA">
+            <path d="M -64 10 C -82 -20 -66 -52 -44 -50 L -50 12 Z" {...o} />
+            <path d="M 64 10 C 82 -20 66 -52 44 -50 L 50 12 Z" {...o} />
+          </g>
+        );
+      case "coif":
+        return (
+          <g>
+            <path d="M -66 26 C -74 -90 74 -90 66 26 L 52 30 C 54 -38 -54 -38 -52 30 Z" fill="#EFE6D2" {...o} />
+            <path d="M -56 34 Q 0 84 56 34" fill="none" stroke="#EFE6D2" strokeWidth={7} />
+          </g>
+        );
+      case "cap":
+        return (
+          <g>
+            <path d="M -62 -18 C -60 -96 72 -100 70 -26 Z" fill={d.robe ? "#4B2630" : "#6A5A44"} {...o} />
+            <rect x={-68} y={-40} width={136} height={26} rx={13} fill={d.trim ?? "#8B775A"} {...o} />
+          </g>
+        );
+      case "wimple":
+        return <path d="M -60 60 C -70 -84 70 -84 60 60 L 46 34 C 56 -44 -56 -44 -46 34 Z" fill="#F3ECDD" {...o} />;
+      case "crown":
+        return (
+          <g>
+            <path d="M -64 4 C -70 -70 70 -70 64 4 C 50 -32 -50 -32 -64 4 Z" fill={hair} {...o} />
+            <path d="M -56 -40 L -62 -104 L -30 -72 L 0 -112 L 30 -72 L 62 -104 L 56 -40 Z" fill="#F2BE45" {...o} />
+            <circle cx={0} cy={-58} r={9} fill={T.red} stroke={T.ink} strokeWidth={3} />
+          </g>
+        );
+      case "queen":
+        return (
+          <g>
+            <path d="M -62 0 C -66 -80 66 -80 62 0 C 46 -38 14 -42 0 -44 C -14 -42 -46 -38 -62 0 Z" fill={hair} {...o} />
+            <path d="M -46 -50 L -48 -94 L -22 -70 L 0 -102 L 22 -70 L 48 -94 L 46 -50 Z" fill="#F2BE45" {...o} />
+          </g>
+        );
+      case "kettle":
+        return (
+          <g>
+            <path d="M -60 -20 C -60 -104 60 -104 60 -20 Z" fill="#9AA4B0" {...o} />
+            <path d="M -92 -16 Q 0 -50 92 -16 L 84 0 Q 0 -30 -84 0 Z" fill="#828D9A" {...o} />
+          </g>
+        );
+      case "hood":
+        return <path d="M -70 44 C -84 -96 84 -96 70 44 L 50 40 C 58 -46 -58 -46 -50 40 Z" fill="#5F7048" {...o} />;
+      case "tonsure":
+        return (
+          <g fill={hair}>
+            <path d="M -66 10 C -78 -30 -62 -52 -44 -48 C -54 -30 -54 -8 -54 12 Z" {...o} />
+            <path d="M 66 10 C 78 -30 62 -52 44 -48 C 54 -30 54 -8 54 12 Z" {...o} />
+          </g>
+        );
+    }
+  };
+  return (
+    <g transform={`rotate(${tilt + Math.sin(f / 34) * 1.6})`}>
+      {behind()}
+      <circle r={62} fill={skin} {...o} />
+      {d.beard ? <path d="M -50 18 C -50 86 50 86 50 18 C 34 34 24 20 0 24 C -24 20 -34 34 -50 18 Z" fill={d.beard} {...o} strokeWidth={5} /> : null}
+      {front()}
+      <g transform={`translate(${look} 0)`}>
+        <ellipse cx={-38} cy={20} rx={11} ry={7} fill="#E2705A" opacity={0.35} />
+        <ellipse cx={38} cy={20} rx={11} ry={7} fill="#E2705A" opacity={0.35} />
+        {[-1, 1].map((s) => (
+          <g key={s}>
+            {shut ? (
+              <path d={`M ${s * 20 - 11} 0 q 11 9 22 0`} fill="none" stroke={T.ink} strokeWidth={5} strokeLinecap="round" />
+            ) : (
+              <>
+                <ellipse cx={s * 20} cy={0} rx={expr === "shock" ? 10 : 7.5} ry={expr === "shock" ? 13 : 10} fill={expr === "shock" ? "#FFF" : T.ink} stroke={T.ink} strokeWidth={4} />
+                {expr === "shock" ? <circle cx={s * 20} cy={0} r={5} fill={T.ink} /> : <circle cx={s * 20 + 3} cy={-4} r={2.8} fill="#FFF" />}
+              </>
+            )}
+            {expr === "sleep" ? null : <path d={`M ${s * 20 - 12} ${by + (s === -1 ? brow : -brow)} L ${s * 20 + 12} ${by + (s === -1 ? -brow : brow)}`} stroke={T.ink} strokeWidth={5.5} strokeLinecap="round" />}
+          </g>
+        ))}
+        {expr === "cold" ? <circle cx={2} cy={14} r={8} fill="#7FA6D8" stroke={T.ink} strokeWidth={3} /> : <path d="M 0 8 q 8 6 0 10" fill="none" stroke={T.ink} strokeWidth={4} strokeLinecap="round" />}
+        {open ? (
+          <ellipse cx={2} cy={34} rx={11} ry={open * 0.7} fill="#5A1E24" stroke={T.ink} strokeWidth={4} />
+        ) : expr === "cold" ? (
+          <g transform={`translate(0 ${Math.sin(f * 1.9) * 1.6})`}>
+            <rect x={-17} y={27} width={38} height={16} rx={6} fill="#FFF" stroke={T.ink} strokeWidth={4} />
+            <path d="M -7 27 v 16 M 3 27 v 16 M 12 27 v 16" stroke={T.ink} strokeWidth={2.5} />
+          </g>
+        ) : expr === "shock" ? (
+          <ellipse cx={2} cy={36} rx={11} ry={14} fill="#5A1E24" stroke={T.ink} strokeWidth={4} />
+        ) : (
+          <path d={expr === "smile" ? "M -14 28 q 16 18 32 0" : expr === "worry" ? "M -12 38 q 14 -12 28 0" : expr === "sleep" ? "M -6 34 q 8 6 16 0" : "M -12 34 h 26"} fill="none" stroke={T.ink} strokeWidth={5} strokeLinecap="round" />
+        )}
+        {d.glasses ? (
+          <g fill="rgba(255,255,255,0.25)" stroke={T.ink} strokeWidth={4.5}>
+            <circle cx={-21} cy={0} r={18} />
+            <circle cx={21} cy={0} r={18} />
+            <path d="M -3 0 h 6" />
+          </g>
+        ) : null}
+      </g>
+    </g>
+  );
+};
+
+const Hose: React.FC<{ p: [number, number][]; w: number; c: string }> = ({ p, w, c }) => {
+  const d = `M ${p[0]} Q ${p[1]} ${p[2]}`;
+  return (
+    <g fill="none" strokeLinecap="round">
+      <path d={d} stroke={T.ink} strokeWidth={w + 12} />
+      <path d={d} stroke={c} strokeWidth={w} />
+    </g>
+  );
+};
+
+export const Folk: React.FC<{ x: number; y: number; s?: number; who: Who; pose?: Pose; expr?: Expr; flip?: boolean; talk?: boolean; seed?: number; item?: React.ReactNode }> = ({ x, y, s = 1, who, pose = "stand", expr, flip, talk, seed = 1, item }) => {
+  const fr = useCurrentFrame();
+  const f = fr + seed * 17;
+  const d = C[who];
+  const skin = skinOf(who);
+  const e: Expr = expr ?? (pose === "shiver" ? "cold" : "ok");
+  const sit = pose === "sit";
+  const jit = pose === "shiver" || e === "cold" ? Math.sin(f * 1.7) * 2.5 : 0;
+  const walk = pose === "walk";
+  const ph = f / 4.5;
+  const dy = (sit ? 78 : 0) + (walk ? -Math.abs(Math.sin(ph)) * 9 : Math.sin(f / 22) * 2);
+  const sh = -238;
+  const a = (side: 1 | -1): [number, number][] => {
+    const sx = side * 46;
+    const k = Math.sin(f / 10) * 8;
+    switch (pose) {
+      case "walk": {
+        const sw = Math.sin(ph) * 34 * -side;
+        return [[sx, sh], [sx + side * 14, sh + 60], [sx + sw, sh + 104]];
+      }
+      case "shiver":
+        return [[sx, sh], [sx + side * 30, sh + 70], [-side * 30, sh + 62]];
+      case "point":
+        if (side === 1) return [[sx, sh], [sx + 50, sh + 10], [sx + 106, sh - 26]];
+        break;
+      case "hold":
+        return [[sx, sh], [sx + side * 22 + 8, sh + 74], [side === 1 ? 66 : 30, sh + 78]];
+      case "poke":
+        return [[sx, sh], [sx + 30, sh + 66], [side === 1 ? 112 + k * 0.6 : 88 + k * 0.6, sh + 84]];
+      case "up":
+        return [[sx, sh], [sx + side * 36, sh - 40], [side * 56, sh - 150]];
+      case "shrug":
+        return [[sx, sh], [sx + side * 20, sh + 74], [sx + side * 66, sh + 22 + k]];
+      case "wave":
+        if (side === 1) return [[sx, sh], [sx + 50, sh + 10], [sx + 60 + k * 2, sh - 80]];
+        break;
+      case "sit":
+        return [[sx, sh], [sx + side * 18, sh + 66], [side * 26 + 22, sh + 112]];
+    }
+    return [[sx, sh], [sx + side * 18, sh + 56], [sx + side * 8, sh + 108]];
+  };
+  const L = a(-1);
+  const R = a(1);
+  const sleeve = d.top;
+  const body = d.robe
+    ? "M -50 -232 C -50 -268 50 -268 50 -232 C 66 -150 74 -70 84 -14 Q 0 10 -84 -14 C -74 -70 -66 -150 -50 -232 Z"
+    : "M -50 -232 C -50 -268 50 -268 50 -232 C 70 -170 70 -120 60 -86 Q 0 -70 -60 -86 C -70 -120 -70 -170 -50 -232 Z";
+  const hem = sit ? -150 + 78 : 0;
+  return (
+    <g transform={`translate(${x + jit * s} ${y}) scale(${(flip ? -1 : 1) * s} ${s})`}>
+      <ellipse cx={sit ? 30 : 0} cy={2} rx={94} ry={14} fill="#000" opacity={0.22} />
+      {/* legs */}
+      {d.robe && !sit
+        ? [-1, 1].map((k) => <ellipse key={k} cx={k * 30 + 10 + (walk ? Math.sin(ph) * 12 * k : 0)} cy={-6} rx={26} ry={13} fill="#4A3526" {...out} />)
+        : [-1, 1].map((k) => {
+            const sw = walk ? Math.sin(ph) * 46 * k : 0;
+            const p: [number, number][] = sit
+              ? [[k * 22, -88], [90 + k * 12, -100], [92 + k * 24, -14]]
+              : [[k * 26, -100 + dy], [k * 28 + sw * 0.6 + (walk ? 10 : 0), -60], [k * 28 + sw, -16]];
+            return (
+              <g key={k}>
+                <Hose p={p} w={30} c={d.robe ? d.top : d.legs} />
+                <path d={`M ${p[2][0] - 20} ${p[2][1] + 18} q -2 -28 18 -28 q 36 4 38 28 Z`} fill="#4A3526" {...out} />
+              </g>
+            );
+          })}
+      <g transform={`translate(0 ${dy})`}>
+        <Hose p={L} w={26} c={sleeve} />
+        <circle cx={L[2][0]} cy={L[2][1]} r={17} fill={skin} {...out} />
+        {sit && d.robe ? <path d="M -54 -120 Q 20 -190 110 -110 L 112 -70 Q 0 -50 -64 -84 Z" fill={d.top} {...out} /> : null}
+        <path d={sit ? "M -50 -232 C -50 -268 50 -268 50 -232 C 72 -170 70 -130 60 -92 Q 0 -78 -60 -92 C -70 -130 -70 -170 -50 -232 Z" : body} fill={d.top} {...out} />
+        {d.stripes ? [-24, 0, 24].map((k) => <path key={k} d={`M ${k} -252 L ${k * 1.2} -92`} stroke="#FFF" strokeWidth={5} opacity={0.5} />) : null}
+        {d.robe && !sit ? <path d="M -84 -14 Q 0 10 84 -14 L 80 -40 Q 0 -18 -80 -40 Z" fill={d.trim ?? d.top} {...out} strokeWidth={5} /> : null}
+        {d.robe ? <path d="M -30 -258 L 8 -200 L 38 -256" fill="none" stroke={d.trim ?? T.gold} strokeWidth={14} strokeLinecap="round" strokeLinejoin="round" /> : null}
+        {who === "guard" ? <path d="M -40 -254 L 40 -254 L 48 -100 L -48 -100 Z" fill={d.trim} {...out} /> : null}
+        {d.apron ? <path d={`M -32 -210 L 34 -210 L 48 ${d.robe && !sit ? -50 : -92} L -44 ${d.robe && !sit ? -50 : -92} Z`} fill="#EFE6D2" {...out} strokeWidth={5} /> : null}
+        {d.belt || d.robe ? <path d="M -62 -142 Q 0 -126 62 -142" fill="none" stroke="#4A2F1C" strokeWidth={14} /> : null}
+        {who === "scholar" ? <path d="M -22 -258 L 4 -206 L 30 -258 Z" fill={d.trim} {...out} strokeWidth={4} /> : null}
+        <g transform={`translate(2 ${-308 + hem * 0})`}>
+          <Head who={who} expr={e} talk={talk} seed={seed} />
+        </g>
+        {item && pose !== "poke" ? <g transform={`translate(${(R[2][0] + L[2][0]) / 2} ${(R[2][1] + L[2][1]) / 2})`}>{item}</g> : null}
+        {item && pose === "poke" ? <g transform={`translate(${R[2][0]} ${R[2][1]})`}>{item}</g> : null}
+        <Hose p={R} w={26} c={sleeve} />
+        <circle cx={R[2][0]} cy={R[2][1]} r={17} fill={skin} {...out} />
+      </g>
+    </g>
+  );
+};
+
+/** Someone asleep on the floor/in straw: head at left, blanket mound to the right. */
+export const Sleeper: React.FC<{ x: number; y: number; s?: number; who: Who; blanket?: string; flip?: boolean; expr?: Expr; seed?: number; move?: number }> = ({ x, y, s = 1, who, blanket = "#6C5A48", flip, expr = "sleep", seed = 1, move = 0 }) => {
+  const f = useCurrentFrame() + seed * 23;
+  const b = Math.sin(f / 18) * 5;
+  const j = expr === "cold" ? Math.sin(f * 1.7) * 3 : 0;
+  return (
+    <g transform={`translate(${x + j} ${y}) scale(${flip ? -s : s} ${s})`}>
+      <ellipse cx={120} cy={2} rx={240} ry={18} fill="#000" opacity={0.22} />
+      <g transform={`translate(-60 ${-58 - move * 10}) rotate(${-14 + move * 8})`}>
+        <Head who={who} expr={expr} seed={seed} look={6} />
+      </g>
+      <path d={`M -36 0 C -44 -70 -6 ${-112 - b} 70 ${-108 - b} C 160 ${-118 - b - move * 20} 190 ${-70 - b} 270 -70 C 340 -70 350 -20 346 0 Z`} fill={blanket} {...out} />
+      <path d={`M 40 ${-90 - b} Q 60 -40 46 -6 M 150 ${-92 - b} Q 168 -50 160 -6 M 250 -60 Q 262 -30 256 -6`} fill="none" stroke={T.ink} strokeWidth={4} opacity={0.4} />
+    </g>
+  );
+};
