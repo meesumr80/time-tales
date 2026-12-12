@@ -7,11 +7,12 @@ import { out, T } from "./kit";
  * Feet at (x, y); 400 units tall at s = 1; faces right, flip mirrors.
  */
 
-export type Who = "servant" | "cook" | "guard" | "lord" | "lady" | "king" | "queen" | "traveller" | "clerk" | "child" | "peasant" | "modern" | "modernW" | "scholar" | "scholarW" | "mason";
-export type Pose = "stand" | "walk" | "shiver" | "point" | "hold" | "sit" | "poke" | "up" | "shrug" | "wave";
+export type Who = "servant" | "cook" | "guard" | "lord" | "lady" | "king" | "queen" | "traveller" | "clerk" | "child" | "peasant" | "modern" | "modernW" | "scholar" | "scholarW" | "mason"
+  | "edoMan" | "edoWoman" | "edoChild" | "edoGran" | "edoTown" | "edoBuilder" | "edoTanzen" | "jMan" | "jWoman";
+export type Pose = "stand" | "walk" | "shiver" | "point" | "hold" | "sit" | "poke" | "up" | "shrug" | "wave" | "kneel";
 export type Expr = "ok" | "smile" | "worry" | "shock" | "sleep" | "cold" | "flat";
-type Hat = "coif" | "cap" | "wimple" | "crown" | "queen" | "kettle" | "hood" | "tonsure" | "short" | "long" | "grey" | "bun";
-type Def = { top: string; legs: string; hat: Hat; hair?: string; robe?: boolean; trim?: string; skin?: string; beard?: string; belt?: boolean; glasses?: boolean; apron?: boolean; stripes?: boolean };
+type Hat = "coif" | "cap" | "wimple" | "crown" | "queen" | "kettle" | "hood" | "tonsure" | "short" | "long" | "grey" | "bun" | "topknot" | "nihongami" | "tenugui" | "bob";
+type Def = { top: string; legs: string; hat: Hat; hair?: string; robe?: boolean; trim?: string; skin?: string; beard?: string; belt?: boolean; glasses?: boolean; apron?: boolean; stripes?: boolean; obi?: string; padded?: boolean; collar?: string };
 
 const C: Record<Who, Def> = {
   servant: { top: "#9A7448", legs: "#5E4B39", hat: "coif", belt: true },
@@ -30,6 +31,16 @@ const C: Record<Who, Def> = {
   scholar: { top: "#5E6B4C", legs: "#4C4640", hat: "grey", glasses: true, trim: "#E9E2D0" },
   scholarW: { top: "#8A4B5C", legs: "#3F3A44", hat: "bun", hair: "#2B211C", glasses: true, skin: "#A9714B" },
   mason: { top: "#8C8577", legs: "#55483C", hat: "cap", apron: true, beard: "#6A4426" },
+  // Edo-period Japan: kimono (robe) closed left-over-right, wide obi sash, white under-collar.
+  edoMan: { top: "#33476E", legs: "#33476E", hat: "topknot", hair: "#1F1A1A", robe: true, obi: "#8A6A3A", collar: "#E9E2D0", skin: "#E6B48A", trim: "#2A3A5C" },
+  edoWoman: { top: "#B8583A", legs: "#B8583A", hat: "nihongami", hair: "#1C1616", robe: true, obi: "#2F5F5A", collar: "#F3ECDD", skin: "#EDC09A", trim: "#93432C" },
+  edoChild: { top: "#C9493F", legs: "#C9493F", hat: "bob", hair: "#1C1616", robe: true, obi: "#E3A857", collar: "#F3ECDD", skin: "#EFC39C", trim: "#A23A32" },
+  edoGran: { top: "#6B5A4A", legs: "#6B5A4A", hat: "bun", hair: "#CFCAC2", robe: true, obi: "#3E4B5E", collar: "#E9E2D0", skin: "#DDAE86", trim: "#54463A" },
+  edoTown: { top: "#5E6A5A", legs: "#5E6A5A", hat: "topknot", hair: "#1F1A1A", robe: true, obi: "#3A2E26", collar: "#E9E2D0", skin: "#E3B088", trim: "#4A5446", stripes: true },
+  edoBuilder: { top: "#2E3F6E", legs: "#3A3430", hat: "tenugui", hair: "#1F1A1A", obi: "#C8553D", collar: "#E9E2D0", skin: "#D9A47A", belt: false },
+  edoTanzen: { top: "#6E4A2E", legs: "#33476E", hat: "topknot", hair: "#1F1A1A", robe: true, obi: "#33476E", collar: "#E9E2D0", skin: "#E6B48A", trim: "#5A3B24", padded: true },
+  jMan: { top: "#7A8C9E", legs: "#3D4656", hat: "short", hair: "#1E1A1A", skin: "#E3B48C" },
+  jWoman: { top: "#E2B04A", legs: "#5B5E78", hat: "long", hair: "#1E1A1A", skin: "#EDC09A" },
 };
 
 export const skinOf = (who: Who) => C[who].skin ?? "#EDBB93";
@@ -57,6 +68,16 @@ export const Head: React.FC<{ who: Who; expr?: Expr; talk?: boolean; seed?: numb
         return <path d="M -70 92 C -92 -96 92 -96 70 92 Z" fill={d.hat === "queen" ? hair : hair} {...o} />;
       case "bun":
         return <circle cx={-18} cy={-70} r={30} fill={hair} {...o} />;
+      case "nihongami":
+        return (
+          <g fill={hair}>
+            <ellipse cx={-64} cy={-10} rx={26} ry={34} {...o} />
+            <ellipse cx={64} cy={-10} rx={26} ry={34} {...o} />
+            <ellipse cx={0} cy={-92} rx={56} ry={34} {...o} />
+          </g>
+        );
+      case "bob":
+        return <path d="M -72 40 C -86 -96 86 -96 72 40 Z" fill={hair} {...o} />;
       default:
         return null;
     }
@@ -68,6 +89,33 @@ export const Head: React.FC<{ who: Who; expr?: Expr; talk?: boolean; seed?: numb
       case "bun":
       case "long":
         return <path d="M -64 0 C -68 -86 68 -86 64 0 C 50 -34 18 -44 0 -46 C -18 -44 -50 -34 -64 0 Z" fill={hair} {...o} />;
+      case "topknot":
+        return (
+          <g>
+            <path d="M -64 12 C -76 -24 -66 -52 -46 -50 L -48 14 Z" fill={hair} {...o} />
+            <path d="M 64 12 C 76 -24 66 -52 46 -50 L 48 14 Z" fill={hair} {...o} />
+            <path d="M -20 -60 C -20 -76 22 -78 24 -62 Z" fill={hair} {...o} />
+            <path d="M 0 -66 C 4 -100 34 -104 52 -92 C 34 -86 16 -82 8 -64 Z" fill={hair} {...o} />
+          </g>
+        );
+      case "nihongami":
+        return (
+          <g>
+            <path d="M -64 4 C -68 -84 68 -84 64 4 C 48 -36 14 -46 0 -48 C -14 -46 -48 -36 -64 4 Z" fill={hair} {...o} />
+            <path d="M -62 -96 L 62 -96" stroke="#E3A857" strokeWidth={9} strokeLinecap="round" />
+            <circle cx={42} cy={-112} r={9} fill={T.red} stroke={T.ink} strokeWidth={3} />
+          </g>
+        );
+      case "bob":
+        return <path d="M -66 10 C -70 -84 70 -84 66 10 L 60 -18 L -60 -18 Z" fill={hair} {...o} />;
+      case "tenugui":
+        return (
+          <g>
+            <path d="M -62 -10 C -66 -84 66 -84 62 -10 C 40 -40 -40 -40 -62 -10 Z" fill={hair} {...o} />
+            <path d="M -66 -30 Q 0 -54 66 -30 L 64 -8 Q 0 -32 -64 -8 Z" fill="#EDE6D6" {...o} strokeWidth={5} />
+            <path d="M 60 -22 l 26 -18 l 6 20 Z" fill="#EDE6D6" {...o} strokeWidth={4} />
+          </g>
+        );
       case "grey":
         return (
           <g fill="#E6E2DA">
@@ -188,10 +236,11 @@ export const Folk: React.FC<{ x: number; y: number; s?: number; who: Who; pose?:
   const skin = skinOf(who);
   const e: Expr = expr ?? (pose === "shiver" ? "cold" : "ok");
   const sit = pose === "sit";
+  const kneel = pose === "kneel";
   const jit = pose === "shiver" || e === "cold" ? Math.sin(f * 1.7) * 2.5 : 0;
   const walk = pose === "walk";
   const ph = f / 4.5;
-  const dy = (sit ? 78 : 0) + (walk ? -Math.abs(Math.sin(ph)) * 9 : Math.sin(f / 22) * 2);
+  const dy = (sit ? 78 : kneel ? 150 : 0) + (walk ? -Math.abs(Math.sin(ph)) * 9 : Math.sin(f / 22) * 2);
   const sh = -238;
   const a = (side: 1 | -1): [number, number][] => {
     const sx = side * 46;
@@ -219,6 +268,8 @@ export const Folk: React.FC<{ x: number; y: number; s?: number; who: Who; pose?:
         break;
       case "sit":
         return [[sx, sh], [sx + side * 18, sh + 66], [side * 26 + 22, sh + 112]];
+      case "kneel":
+        return [[sx, sh], [sx + side * 8 + 24, sh + 64], [side * 22 + 84, sh + 70 + Math.sin(f / 9 + side) * 3]];
     }
     return [[sx, sh], [sx + side * 18, sh + 56], [sx + side * 8, sh + 108]];
   };
@@ -229,11 +280,14 @@ export const Folk: React.FC<{ x: number; y: number; s?: number; who: Who; pose?:
     ? "M -50 -232 C -50 -268 50 -268 50 -232 C 66 -150 74 -70 84 -14 Q 0 10 -84 -14 C -74 -70 -66 -150 -50 -232 Z"
     : "M -50 -232 C -50 -268 50 -268 50 -232 C 70 -170 70 -120 60 -86 Q 0 -70 -60 -86 C -70 -120 -70 -170 -50 -232 Z";
   const hem = sit ? -150 + 78 : 0;
+  const pad = d.padded ? 1.22 : 1;
   return (
     <g transform={`translate(${x + jit * s} ${y}) scale(${(flip ? -1 : 1) * s} ${s})`}>
       <ellipse cx={sit ? 30 : 0} cy={2} rx={94} ry={14} fill="#000" opacity={0.22} />
       {/* legs */}
-      {d.robe && !sit
+      {kneel ? (
+        <path d="M -78 -2 C -92 -86 -40 -112 10 -112 C 70 -112 112 -80 118 -2 Z" fill={d.top} {...out} />
+      ) : d.robe && !sit
         ? [-1, 1].map((k) => <ellipse key={k} cx={k * 30 + 10 + (walk ? Math.sin(ph) * 12 * k : 0)} cy={-6} rx={26} ry={13} fill="#4A3526" {...out} />)
         : [-1, 1].map((k) => {
             const sw = walk ? Math.sin(ph) * 46 * k : 0;
@@ -251,13 +305,18 @@ export const Folk: React.FC<{ x: number; y: number; s?: number; who: Who; pose?:
         <Hose p={L} w={26} c={sleeve} />
         <circle cx={L[2][0]} cy={L[2][1]} r={17} fill={skin} {...out} />
         {sit && d.robe ? <path d="M -54 -120 Q 20 -190 110 -110 L 112 -70 Q 0 -50 -64 -84 Z" fill={d.top} {...out} /> : null}
-        <path d={sit ? "M -50 -232 C -50 -268 50 -268 50 -232 C 72 -170 70 -130 60 -92 Q 0 -78 -60 -92 C -70 -130 -70 -170 -50 -232 Z" : body} fill={d.top} {...out} />
+        <g transform={`scale(${pad} 1)`}>
+        <path d={sit || kneel ? "M -50 -232 C -50 -268 50 -268 50 -232 C 72 -170 70 -130 60 -92 Q 0 -78 -60 -92 C -70 -130 -70 -170 -50 -232 Z" : body} fill={d.top} {...out} />
+        </g>
         {d.stripes ? [-24, 0, 24].map((k) => <path key={k} d={`M ${k} -252 L ${k * 1.2} -92`} stroke="#FFF" strokeWidth={5} opacity={0.5} />) : null}
-        {d.robe && !sit ? <path d="M -84 -14 Q 0 10 84 -14 L 80 -40 Q 0 -18 -80 -40 Z" fill={d.trim ?? d.top} {...out} strokeWidth={5} /> : null}
-        {d.robe ? <path d="M -30 -258 L 8 -200 L 38 -256" fill="none" stroke={d.trim ?? T.gold} strokeWidth={14} strokeLinecap="round" strokeLinejoin="round" /> : null}
+        {d.robe && !sit && !kneel ? <path d="M -84 -14 Q 0 10 84 -14 L 80 -40 Q 0 -18 -80 -40 Z" fill={d.trim ?? d.top} {...out} strokeWidth={5} /> : null}
+        {d.collar ? (
+          <path d="M -30 -258 L 14 -176 M 34 -258 L 2 -206" fill="none" stroke={d.collar} strokeWidth={14} strokeLinecap="round" />
+        ) : d.robe ? <path d="M -30 -258 L 8 -200 L 38 -256" fill="none" stroke={d.trim ?? T.gold} strokeWidth={14} strokeLinecap="round" strokeLinejoin="round" /> : null}
         {who === "guard" ? <path d="M -40 -254 L 40 -254 L 48 -100 L -48 -100 Z" fill={d.trim} {...out} /> : null}
         {d.apron ? <path d={`M -32 -210 L 34 -210 L 48 ${d.robe && !sit ? -50 : -92} L -44 ${d.robe && !sit ? -50 : -92} Z`} fill="#EFE6D2" {...out} strokeWidth={5} /> : null}
-        {d.belt || d.robe ? <path d="M -62 -142 Q 0 -126 62 -142" fill="none" stroke="#4A2F1C" strokeWidth={14} /> : null}
+        {d.obi ? <path d={`M ${-62 * pad} -168 Q 0 -156 ${62 * pad} -168 L ${64 * pad} -122 Q 0 -110 ${-64 * pad} -122 Z`} fill={d.obi} {...out} strokeWidth={5} /> : null}
+        {!d.obi && (d.belt || d.robe) ? <path d="M -62 -142 Q 0 -126 62 -142" fill="none" stroke="#4A2F1C" strokeWidth={14} /> : null}
         {who === "scholar" ? <path d="M -22 -258 L 4 -206 L 30 -258 Z" fill={d.trim} {...out} strokeWidth={4} /> : null}
         <g transform={`translate(2 ${-308 + hem * 0})`}>
           <Head who={who} expr={e} talk={talk} seed={seed} />
