@@ -7,6 +7,7 @@ import { TT03MedievalCastles, TT03_DURATION } from "./episodes/tt03/TT03Medieval
 import { CASTLES_DURATION, CastlesEpisode } from "./episodes/castles/CastlesEpisode";
 import { PAPER_DURATION, PaperEpisode } from "./episodes/paper/PaperEpisode";
 import { COLOSSEUM_DURATION, ColosseumEpisode } from "./episodes/colosseum/ColosseumEpisode";
+import { CLOCKS_DURATION, ClocksEpisode } from "./episodes/clocks/ClocksEpisode";
 import { CharacterShowcase, SHOWCASE_DURATION } from "./showcase/CharacterShowcase";
 import { STYLE_SAMPLE_DURATION, StyleSample } from "./showcase/StyleSample";
 
@@ -57,6 +58,14 @@ export const RemotionRoot: React.FC = () => {
         id="TimeTales-Castles"
         component={CastlesEpisode}
         durationInFrames={CASTLES_DURATION}
+        fps={30}
+        width={1920}
+        height={1080}
+      />
+      <Composition
+        id="TimeTales-Clocks"
+        component={ClocksEpisode}
+        durationInFrames={CLOCKS_DURATION}
         fps={30}
         width={1920}
         height={1080}

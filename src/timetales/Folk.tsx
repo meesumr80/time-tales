@@ -9,10 +9,11 @@ import { out, T } from "./kit";
 
 export type Who = "servant" | "cook" | "guard" | "lord" | "lady" | "king" | "queen" | "traveller" | "clerk" | "child" | "peasant" | "modern" | "modernW" | "scholar" | "scholarW" | "mason"
   | "edoMan" | "edoWoman" | "edoChild" | "edoGran" | "edoTown" | "edoBuilder" | "edoTanzen" | "jMan" | "jWoman"
-  | "roman" | "romanW" | "emperor" | "emperor2" | "poet" | "engineer" | "worker" | "sailor" | "fighter" | "tourist" | "historian";
+  | "roman" | "romanW" | "emperor" | "emperor2" | "poet" | "engineer" | "worker" | "sailor" | "fighter" | "tourist" | "historian"
+  | "egyptian" | "greek" | "hanMan" | "monk" | "gent" | "lady1840" | "railman" | "yank";
 export type Pose = "stand" | "walk" | "shiver" | "point" | "hold" | "sit" | "poke" | "up" | "shrug" | "wave" | "kneel";
 export type Expr = "ok" | "smile" | "worry" | "shock" | "sleep" | "cold" | "flat";
-type Hat = "coif" | "cap" | "wimple" | "crown" | "queen" | "kettle" | "hood" | "tonsure" | "short" | "long" | "grey" | "bun" | "topknot" | "nihongami" | "tenugui" | "bob" | "curls" | "laurel" | "galea" | "palla";
+type Hat = "coif" | "cap" | "wimple" | "crown" | "queen" | "kettle" | "hood" | "tonsure" | "short" | "long" | "grey" | "bun" | "topknot" | "nihongami" | "tenugui" | "bob" | "curls" | "laurel" | "galea" | "palla" | "tophat" | "bonnet" | "peaked" | "bowler" | "nemes";
 type Def = { top: string; legs: string; hat: Hat; hair?: string; robe?: boolean; trim?: string; skin?: string; beard?: string; belt?: boolean; glasses?: boolean; apron?: boolean; stripes?: boolean; obi?: string; padded?: boolean; collar?: string; toga?: string };
 
 const C: Record<Who, Def> = {
@@ -52,6 +53,15 @@ const C: Record<Who, Def> = {
   fighter: { top: "#A33B34", legs: "#5E4B39", hat: "galea", belt: true, skin: "#C98F66" },
   tourist: { top: "#E07A4A", legs: "#48719B", hat: "short", hair: "#3B2A20", skin: "#D79E72" },
   historian: { top: "#4E5D78", legs: "#3F3A44", hat: "bun", hair: "#2B211C", glasses: true, skin: "#B07A54" },
+  // Timekeeping episode: Egypt, Athens, China, a medieval monastery, 1840s Britain, 1880s America.
+  egyptian: { top: "#F1E8D4", legs: "#F1E8D4", hat: "nemes", hair: "#1A1414", belt: true, skin: "#B9774C", trim: "#E3A857" },
+  greek: { top: "#E9E0CA", legs: "#E9E0CA", hat: "curls", hair: "#3A2618", robe: true, toga: "#3E6A8A", skin: "#D49A72", trim: "#E9E0CA", beard: "#3A2618" },
+  hanMan: { top: "#3E6A5A", legs: "#3E6A5A", hat: "topknot", hair: "#1A1414", robe: true, obi: "#8A3A2E", collar: "#E9E2D0", skin: "#E3B088", trim: "#2E5246" },
+  monk: { top: "#6A4E36", legs: "#6A4E36", hat: "tonsure", robe: true, trim: "#5A412C", hair: "#4A3222", belt: true },
+  gent: { top: "#2E3442", legs: "#4A4A52", hat: "tophat", hair: "#4A3020", collar: "#F3ECDD", trim: "#2E3442", skin: "#E6B48A", beard: "#4A3020" },
+  lady1840: { top: "#6E4A7A", legs: "#6E4A7A", hat: "bonnet", hair: "#6A3E22", robe: true, collar: "#F3ECDD", trim: "#5A3A66" },
+  railman: { top: "#26385E", legs: "#26385E", hat: "peaked", hair: "#5A3A22", belt: true, trim: "#E3A857", skin: "#E2AE86", beard: "#5A3A22" },
+  yank: { top: "#6A4A32", legs: "#4A4A52", hat: "bowler", hair: "#3A2618", collar: "#F3ECDD", skin: "#D9A07A", beard: "#3A2618" },
   jMan: { top: "#7A8C9E", legs: "#3D4656", hat: "short", hair: "#1E1A1A", skin: "#E3B48C" },
   jWoman: { top: "#E2B04A", legs: "#5B5E78", hat: "long", hair: "#1E1A1A", skin: "#EDC09A" },
 };
@@ -93,6 +103,10 @@ export const Head: React.FC<{ who: Who; expr?: Expr; talk?: boolean; seed?: numb
         return <path d="M -78 96 C -96 -100 96 -100 78 96 Z" fill="#B08AA0" {...o} />;
       case "galea":
         return <path d="M -10 -150 Q 70 -170 96 -40 L 70 -40 Q 56 -120 -10 -120 Z" fill={T.red} {...o} />;
+      case "bonnet":
+        return <path d="M -84 40 C -100 -120 100 -120 84 40 L 70 50 C 78 -90 -78 -90 -70 50 Z" fill="#E9D8B4" {...o} />;
+      case "nemes":
+        return <path d="M -80 100 L -70 -40 C -60 -96 60 -96 70 -40 L 80 100 L 50 100 L 48 0 L -48 0 L -50 100 Z" fill="#E9D8A8" {...o} />;
       case "bob":
         return <path d="M -72 40 C -86 -96 86 -96 72 40 Z" fill={hair} {...o} />;
       default:
@@ -219,6 +233,48 @@ export const Head: React.FC<{ who: Who; expr?: Expr; talk?: boolean; seed?: numb
         );
       case "hood":
         return <path d="M -70 44 C -84 -96 84 -96 70 44 L 50 40 C 58 -46 -58 -46 -50 40 Z" fill="#5F7048" {...o} />;
+      case "tophat":
+        return (
+          <g>
+            <path d="M -64 4 C -68 -60 68 -60 64 4 C 50 -26 -50 -26 -64 4 Z" fill={hair} {...o} />
+            <rect x={-50} y={-176} width={100} height={130} rx={6} fill="#1E2028" {...o} />
+            <rect x={-50} y={-76} width={100} height={18} fill="#6A3A3A" stroke={T.ink} strokeWidth={4} />
+            <rect x={-82} y={-56} width={164} height={18} rx={9} fill="#1E2028" {...o} />
+          </g>
+        );
+      case "bowler":
+        return (
+          <g>
+            <path d="M -64 4 C -68 -60 68 -60 64 4 C 50 -26 -50 -26 -64 4 Z" fill={hair} {...o} />
+            <path d="M -54 -46 C -56 -130 56 -130 54 -46 Z" fill="#2E2A26" {...o} />
+            <rect x={-80} y={-56} width={160} height={16} rx={8} fill="#2E2A26" {...o} />
+          </g>
+        );
+      case "peaked":
+        return (
+          <g>
+            <path d="M -64 4 C -68 -60 68 -60 64 4 C 50 -26 -50 -26 -64 4 Z" fill={hair} {...o} />
+            <path d="M -62 -40 L -66 -100 L 66 -100 L 62 -40 Z" fill="#26385E" {...o} />
+            <path d="M 10 -40 Q 70 -40 94 -26 L 60 -28 Z" fill="#1A1A22" {...o} strokeWidth={5} />
+            <rect x={-64} y={-62} width={128} height={12} fill="#E3A857" stroke={T.ink} strokeWidth={3} />
+          </g>
+        );
+      case "bonnet":
+        return (
+          <g>
+            <path d="M -60 0 C -64 -70 64 -70 60 0 C 44 -34 -44 -34 -60 0 Z" fill={hair} {...o} />
+            <path d="M -84 30 C -100 -120 100 -120 84 30 L 66 26 C 72 -84 -72 -84 -66 26 Z" fill="#E9D8B4" {...o} />
+            <path d="M -50 60 Q -40 96 -20 104 M 50 60 Q 40 96 20 104" stroke="#8A3A4E" strokeWidth={8} fill="none" />
+          </g>
+        );
+      case "nemes":
+        return (
+          <g>
+            <path d="M -68 6 C -72 -96 72 -96 68 6 L 58 -24 L -58 -24 Z" fill="#E9D8A8" {...o} />
+            {[-44, -22, 0, 22, 44].map((k) => <path key={k} d={`M ${k} -84 L ${k * 1.2} -26`} stroke="#3E6A8A" strokeWidth={7} />)}
+            <path d="M -60 -26 H 60" stroke={T.ink} strokeWidth={6} />
+          </g>
+        );
       case "tonsure":
         return (
           <g fill={hair}>
