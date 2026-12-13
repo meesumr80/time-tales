@@ -8,11 +8,12 @@ import { out, T } from "./kit";
  */
 
 export type Who = "servant" | "cook" | "guard" | "lord" | "lady" | "king" | "queen" | "traveller" | "clerk" | "child" | "peasant" | "modern" | "modernW" | "scholar" | "scholarW" | "mason"
-  | "edoMan" | "edoWoman" | "edoChild" | "edoGran" | "edoTown" | "edoBuilder" | "edoTanzen" | "jMan" | "jWoman";
+  | "edoMan" | "edoWoman" | "edoChild" | "edoGran" | "edoTown" | "edoBuilder" | "edoTanzen" | "jMan" | "jWoman"
+  | "roman" | "romanW" | "emperor" | "emperor2" | "poet" | "engineer" | "worker" | "sailor" | "fighter" | "tourist" | "historian";
 export type Pose = "stand" | "walk" | "shiver" | "point" | "hold" | "sit" | "poke" | "up" | "shrug" | "wave" | "kneel";
 export type Expr = "ok" | "smile" | "worry" | "shock" | "sleep" | "cold" | "flat";
-type Hat = "coif" | "cap" | "wimple" | "crown" | "queen" | "kettle" | "hood" | "tonsure" | "short" | "long" | "grey" | "bun" | "topknot" | "nihongami" | "tenugui" | "bob";
-type Def = { top: string; legs: string; hat: Hat; hair?: string; robe?: boolean; trim?: string; skin?: string; beard?: string; belt?: boolean; glasses?: boolean; apron?: boolean; stripes?: boolean; obi?: string; padded?: boolean; collar?: string };
+type Hat = "coif" | "cap" | "wimple" | "crown" | "queen" | "kettle" | "hood" | "tonsure" | "short" | "long" | "grey" | "bun" | "topknot" | "nihongami" | "tenugui" | "bob" | "curls" | "laurel" | "galea" | "palla";
+type Def = { top: string; legs: string; hat: Hat; hair?: string; robe?: boolean; trim?: string; skin?: string; beard?: string; belt?: boolean; glasses?: boolean; apron?: boolean; stripes?: boolean; obi?: string; padded?: boolean; collar?: string; toga?: string };
 
 const C: Record<Who, Def> = {
   servant: { top: "#9A7448", legs: "#5E4B39", hat: "coif", belt: true },
@@ -39,6 +40,18 @@ const C: Record<Who, Def> = {
   edoTown: { top: "#5E6A5A", legs: "#5E6A5A", hat: "topknot", hair: "#1F1A1A", robe: true, obi: "#3A2E26", collar: "#E9E2D0", skin: "#E3B088", trim: "#4A5446", stripes: true },
   edoBuilder: { top: "#2E3F6E", legs: "#3A3430", hat: "tenugui", hair: "#1F1A1A", obi: "#C8553D", collar: "#E9E2D0", skin: "#D9A47A", belt: false },
   edoTanzen: { top: "#6E4A2E", legs: "#33476E", hat: "topknot", hair: "#1F1A1A", robe: true, obi: "#33476E", collar: "#E9E2D0", skin: "#E6B48A", trim: "#5A3B24", padded: true },
+  // Ancient Rome: tunics, togas draped over the left shoulder, laurel wreaths.
+  roman: { top: "#C9A56A", legs: "#C9A56A", hat: "curls", hair: "#3A2618", robe: true, toga: "#F1E8D4", skin: "#D9A07A", trim: "#C9A56A" },
+  romanW: { top: "#8E4A6A", legs: "#8E4A6A", hat: "palla", hair: "#4A2E1E", robe: true, skin: "#E2AE86", trim: "#8E4A6A" },
+  emperor: { top: "#F1E8D4", legs: "#F1E8D4", hat: "laurel", hair: "#4A3020", robe: true, toga: "#6E2A6A", skin: "#DCA67E", trim: "#F1E8D4" },
+  emperor2: { top: "#F1E8D4", legs: "#F1E8D4", hat: "laurel", hair: "#2A1C14", robe: true, toga: "#5A2A7A", skin: "#D49A72", trim: "#F1E8D4", beard: "#2A1C14" },
+  poet: { top: "#E9E0CA", legs: "#E9E0CA", hat: "curls", hair: "#2A1C14", robe: true, toga: "#B8A27A", skin: "#C98F66", trim: "#E9E0CA", beard: "#2A1C14" },
+  engineer: { top: "#5F7A8A", legs: "#4A3A2C", hat: "curls", hair: "#5A3A22", belt: true, skin: "#D49A72", beard: "#5A3A22" },
+  worker: { top: "#A88452", legs: "#5E4B39", hat: "curls", hair: "#2A1C14", belt: true, skin: "#C08058" },
+  sailor: { top: "#4F7FA8", legs: "#5E4B39", hat: "curls", hair: "#6A4426", belt: true, skin: "#C98F66", beard: "#6A4426" },
+  fighter: { top: "#A33B34", legs: "#5E4B39", hat: "galea", belt: true, skin: "#C98F66" },
+  tourist: { top: "#E07A4A", legs: "#48719B", hat: "short", hair: "#3B2A20", skin: "#D79E72" },
+  historian: { top: "#4E5D78", legs: "#3F3A44", hat: "bun", hair: "#2B211C", glasses: true, skin: "#B07A54" },
   jMan: { top: "#7A8C9E", legs: "#3D4656", hat: "short", hair: "#1E1A1A", skin: "#E3B48C" },
   jWoman: { top: "#E2B04A", legs: "#5B5E78", hat: "long", hair: "#1E1A1A", skin: "#EDC09A" },
 };
@@ -76,6 +89,10 @@ export const Head: React.FC<{ who: Who; expr?: Expr; talk?: boolean; seed?: numb
             <ellipse cx={0} cy={-92} rx={56} ry={34} {...o} />
           </g>
         );
+      case "palla":
+        return <path d="M -78 96 C -96 -100 96 -100 78 96 Z" fill="#B08AA0" {...o} />;
+      case "galea":
+        return <path d="M -10 -150 Q 70 -170 96 -40 L 70 -40 Q 56 -120 -10 -120 Z" fill={T.red} {...o} />;
       case "bob":
         return <path d="M -72 40 C -86 -96 86 -96 72 40 Z" fill={hair} {...o} />;
       default:
@@ -89,6 +106,45 @@ export const Head: React.FC<{ who: Who; expr?: Expr; talk?: boolean; seed?: numb
       case "bun":
       case "long":
         return <path d="M -64 0 C -68 -86 68 -86 64 0 C 50 -34 18 -44 0 -46 C -18 -44 -50 -34 -64 0 Z" fill={hair} {...o} />;
+      case "curls":
+        return (
+          <g fill={hair}>
+            <path d="M -66 4 C -70 -80 70 -80 66 4 C 50 -30 -50 -30 -66 4 Z" {...o} />
+            {[-48, -24, 0, 24, 48].map((k) => <circle key={k} cx={k} cy={-56 + Math.abs(k) * 0.3} r={17} {...o} strokeWidth={4} />)}
+          </g>
+        );
+      case "laurel":
+        return (
+          <g>
+            {<g fill={hair}>
+            <path d="M -66 4 C -70 -80 70 -80 66 4 C 50 -30 -50 -30 -66 4 Z" {...o} />
+            {[-48, -24, 0, 24, 48].map((k) => <circle key={k} cx={k} cy={-56 + Math.abs(k) * 0.3} r={17} {...o} strokeWidth={4} />)}
+          </g>}
+            {[-1, 1].map((k) => (
+              <g key={k}>
+                <path d={`M 0 -74 Q ${k * 60} -72 ${k * 70} -22`} fill="none" stroke="#C9A23A" strokeWidth={6} />
+                {[0, 1, 2, 3, 4].map((i) => (
+                  <ellipse key={i} cx={k * (14 + i * 13)} cy={-72 + i * 11} rx={12} ry={6} fill="#6E9A3A" stroke={T.ink} strokeWidth={3} transform={`rotate(${k * (30 + i * 12)} ${k * (14 + i * 13)} ${-72 + i * 11})`} />
+                ))}
+              </g>
+            ))}
+          </g>
+        );
+      case "palla":
+        return (
+          <g>
+            <path d="M -62 -6 C -66 -76 66 -76 62 -6 C 44 -36 -44 -36 -62 -6 Z" fill={hair} {...o} />
+            <path d="M -76 30 C -88 -104 88 -104 76 30 L 62 30 C 62 -66 -62 -66 -62 30 Z" fill="#B08AA0" {...o} />
+          </g>
+        );
+      case "galea":
+        return (
+          <g>
+            <path d="M -72 10 C -76 -96 76 -96 72 10 L 60 12 L 58 -20 L -58 -20 L -60 12 Z" fill="#B9B3A6" {...o} />
+            <path d="M -60 -20 H 60" stroke={T.ink} strokeWidth={6} />
+            <path d="M -62 4 L -70 60 L -50 62 L -48 6 Z M 62 4 L 70 60 L 50 62 L 48 6 Z" fill="#B9B3A6" {...o} strokeWidth={5} />
+          </g>
+        );
       case "topknot":
         return (
           <g>
@@ -316,7 +372,13 @@ export const Folk: React.FC<{ x: number; y: number; s?: number; who: Who; pose?:
         {who === "guard" ? <path d="M -40 -254 L 40 -254 L 48 -100 L -48 -100 Z" fill={d.trim} {...out} /> : null}
         {d.apron ? <path d={`M -32 -210 L 34 -210 L 48 ${d.robe && !sit ? -50 : -92} L -44 ${d.robe && !sit ? -50 : -92} Z`} fill="#EFE6D2" {...out} strokeWidth={5} /> : null}
         {d.obi ? <path d={`M ${-62 * pad} -168 Q 0 -156 ${62 * pad} -168 L ${64 * pad} -122 Q 0 -110 ${-64 * pad} -122 Z`} fill={d.obi} {...out} strokeWidth={5} /> : null}
-        {!d.obi && (d.belt || d.robe) ? <path d="M -62 -142 Q 0 -126 62 -142" fill="none" stroke="#4A2F1C" strokeWidth={14} /> : null}
+        {d.toga ? (
+          <g>
+            <path d="M -44 -262 Q 30 -200 58 -96 L 30 -88 Q 6 -180 -60 -226 Z" fill={d.toga} {...out} strokeWidth={5} />
+            <path d="M -52 -250 Q -78 -200 -66 -120 L -46 -118 Q -54 -190 -30 -244 Z" fill={d.toga} {...out} strokeWidth={5} />
+          </g>
+        ) : null}
+        {!d.obi && !d.toga && (d.belt || d.robe) ? <path d="M -62 -142 Q 0 -126 62 -142" fill="none" stroke="#4A2F1C" strokeWidth={14} /> : null}
         {who === "scholar" ? <path d="M -22 -258 L 4 -206 L 30 -258 Z" fill={d.trim} {...out} strokeWidth={4} /> : null}
         <g transform={`translate(2 ${-308 + hem * 0})`}>
           <Head who={who} expr={e} talk={talk} seed={seed} />
