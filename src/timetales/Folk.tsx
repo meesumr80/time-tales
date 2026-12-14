@@ -10,7 +10,8 @@ import { out, T } from "./kit";
 export type Who = "servant" | "cook" | "guard" | "lord" | "lady" | "king" | "queen" | "traveller" | "clerk" | "child" | "peasant" | "modern" | "modernW" | "scholar" | "scholarW" | "mason"
   | "edoMan" | "edoWoman" | "edoChild" | "edoGran" | "edoTown" | "edoBuilder" | "edoTanzen" | "jMan" | "jWoman"
   | "roman" | "romanW" | "emperor" | "emperor2" | "poet" | "engineer" | "worker" | "sailor" | "fighter" | "tourist" | "historian"
-  | "egyptian" | "greek" | "hanMan" | "monk" | "gent" | "lady1840" | "railman" | "yank";
+  | "egyptian" | "greek" | "hanMan" | "monk" | "gent" | "lady1840" | "railman" | "yank"
+  | "farmer" | "farmW" | "kurta" | "greekW";
 export type Pose = "stand" | "walk" | "shiver" | "point" | "hold" | "sit" | "poke" | "up" | "shrug" | "wave" | "kneel";
 export type Expr = "ok" | "smile" | "worry" | "shock" | "sleep" | "cold" | "flat";
 type Hat = "coif" | "cap" | "wimple" | "crown" | "queen" | "kettle" | "hood" | "tonsure" | "short" | "long" | "grey" | "bun" | "topknot" | "nihongami" | "tenugui" | "bob" | "curls" | "laurel" | "galea" | "palla" | "tophat" | "bonnet" | "peaked" | "bowler" | "nemes";
@@ -62,6 +63,11 @@ const C: Record<Who, Def> = {
   lady1840: { top: "#6E4A7A", legs: "#6E4A7A", hat: "bonnet", hair: "#6A3E22", robe: true, collar: "#F3ECDD", trim: "#5A3A66" },
   railman: { top: "#26385E", legs: "#26385E", hat: "peaked", hair: "#5A3A22", belt: true, trim: "#E3A857", skin: "#E2AE86", beard: "#5A3A22" },
   yank: { top: "#6A4A32", legs: "#4A4A52", hat: "bowler", hair: "#3A2618", collar: "#F3ECDD", skin: "#D9A07A", beard: "#3A2618" },
+  // Before toilet paper: 1800s farm family, South Asia, Greek woman.
+  farmer: { top: "#6A7E9A", legs: "#4A5A72", hat: "cap", hair: "#6A4426", belt: true, skin: "#D9A07A", beard: "#6A4426", trim: "#8A6A44" },
+  farmW: { top: "#9A5A4A", legs: "#9A5A4A", hat: "bonnet", hair: "#8A5228", robe: true, apron: true, trim: "#7A4A3A" },
+  kurta: { top: "#EDE6D6", legs: "#EDE6D6", hat: "short", hair: "#1A1414", robe: true, skin: "#A9714B", trim: "#C8553D", beard: "#1A1414" },
+  greekW: { top: "#C9A56A", legs: "#C9A56A", hat: "palla", hair: "#3A2618", robe: true, toga: "#7A9A6A", skin: "#D49A72", trim: "#C9A56A" },
   jMan: { top: "#7A8C9E", legs: "#3D4656", hat: "short", hair: "#1E1A1A", skin: "#E3B48C" },
   jWoman: { top: "#E2B04A", legs: "#5B5E78", hat: "long", hair: "#1E1A1A", skin: "#EDC09A" },
 };
