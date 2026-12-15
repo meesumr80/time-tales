@@ -7,11 +7,13 @@ import { Big, Captions, out, Stamp, T, Tag } from "../../timetales/kit";
 import { Folk } from "../../timetales/Folk";
 import { Board, Split, Txt } from "../castles/sets";
 import { Meter, Scroll, Timeline } from "../colosseum/sets";
+import { Outro, OUTRO_FRAMES } from "../../timetales/Outro";
 import { CUES } from "./captions";
 import { Abbey, Bell, Clepsydra, Cloud, Court, Deck, Desert, Dial, Face, Fields, Garden, Glass, Hours, IncenseBoat, Lab, Line, Main, MarkCandle, Noon, Phone, Pocket, Square, Station, Study, Sun, Timetable, Today, Tower, Watch, Wessex, Words, Zones } from "./sets";
 
 const FPS = 30;
-export const CLOCKS_DURATION = Math.round(481 * FPS);
+const CONTENT_END = Math.round(481 * FPS);
+export const CLOCKS_DURATION = CONTENT_END + OUTRO_FRAMES;
 
 /* ---------- helpers ---------- */
 
@@ -369,6 +371,8 @@ export const CUTS: [number, React.ReactNode][] = [
   [477.6, <NextUp />],
 ];
 
+const OUTRO_SCENES = [0, 25, 61, 101, 132].map((i) => CUTS[i][1]);
+
 const AMB: [number, number, "river" | "water" | "wind" | "fire" | "clock", number][] = [
   [12.6, 30, "clock", 0.08],
   [62.6, 89.8, "wind", 0.08],
@@ -384,7 +388,7 @@ export const ClocksEpisode: React.FC = () => (
   <AbsoluteFill style={{ background: T.ink }}>
     {CUTS.map(([s, node], i) => {
       const from = Math.round(s * FPS);
-      const end = i + 1 < CUTS.length ? Math.round(CUTS[i + 1][0] * FPS) : CLOCKS_DURATION;
+      const end = i + 1 < CUTS.length ? Math.round(CUTS[i + 1][0] * FPS) : CONTENT_END;
       return (
         <Sequence key={i} name={`Shot ${i + 1}`} from={from} durationInFrames={end - from}>
           {node}
@@ -397,6 +401,9 @@ export const ClocksEpisode: React.FC = () => (
         <Sfx name={n} volume={v} loop />
       </Sequence>
     ))}
+    <Sequence name="End screen" from={CONTENT_END} durationInFrames={OUTRO_FRAMES}>
+      <Outro next={["Before toilet paper,", "what did people use?"]} scenes={OUTRO_SCENES} />
+    </Sequence>
     <Audio src={staticFile("tt06/voiceover.mp3")} />
     <Captions cues={CUES} />
   </AbsoluteFill>

@@ -8,11 +8,13 @@ import { Folk } from "../../timetales/Folk";
 import { Board, Split, Txt } from "../castles/sets";
 import { Timeline } from "../colosseum/sets";
 import { Coin, Latrine, RomanStreet, Seat } from "../toilet/sets";
+import { Outro, OUTRO_FRAMES } from "../../timetales/Outro";
 import { CUES } from "./captions";
 import { Barrel, Bedroom, Bend, Book, Castle, Chain, Cloaca, Close, Commons, Fortuna, Garderobe, Globe, GridPlan, Harington, HouseCut, IndusStreet, Insula, Lantern, NightStreet, Pot, Sewer, Shovel, SnowMap, Thames, Washroom, Yard } from "./sets";
 
 const FPS = 30;
-export const TOILETS_DURATION = Math.round(488.6 * FPS);
+const CONTENT_END = Math.round(488.6 * FPS);
+export const TOILETS_DURATION = CONTENT_END + OUTRO_FRAMES;
 
 /* ---------- helpers ---------- */
 
@@ -269,6 +271,8 @@ export const CUTS: [number, React.ReactNode][] = [
   [485.0, <NextUp />],
 ];
 
+const OUTRO_SCENES = [0, 30, 60, 93, 136].map((i) => CUTS[i][1]);
+
 const AMB: [number, number, "river" | "water" | "wind" | "fire" | "clock", number][] = [
   [6.6, 30.7, "wind", 0.06],
   [106.8, 125.8, "water", 0.06],
@@ -283,7 +287,7 @@ export const ToiletsEpisode: React.FC = () => (
   <AbsoluteFill style={{ background: T.ink }}>
     {CUTS.map(([s, node], i) => {
       const from = Math.round(s * FPS);
-      const end = i + 1 < CUTS.length ? Math.round(CUTS[i + 1][0] * FPS) : TOILETS_DURATION;
+      const end = i + 1 < CUTS.length ? Math.round(CUTS[i + 1][0] * FPS) : CONTENT_END;
       return (
         <Sequence key={i} name={`Shot ${i + 1}`} from={from} durationInFrames={end - from}>
           {node}
@@ -296,6 +300,9 @@ export const ToiletsEpisode: React.FC = () => (
         <Sfx name={n} volume={v} loop />
       </Sequence>
     ))}
+    <Sequence name="End screen" from={CONTENT_END} durationInFrames={OUTRO_FRAMES}>
+      <Outro next={["How did people wash their hair", "before shampoo?"]} scenes={OUTRO_SCENES} />
+    </Sequence>
     <Audio src={staticFile("tt08/voiceover.mp3")} />
     <Captions cues={CUES} />
   </AbsoluteFill>
