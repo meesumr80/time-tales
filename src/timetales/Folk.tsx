@@ -11,7 +11,8 @@ export type Who = "servant" | "cook" | "guard" | "lord" | "lady" | "king" | "que
   | "edoMan" | "edoWoman" | "edoChild" | "edoGran" | "edoTown" | "edoBuilder" | "edoTanzen" | "jMan" | "jWoman"
   | "roman" | "romanW" | "emperor" | "emperor2" | "poet" | "engineer" | "worker" | "sailor" | "fighter" | "tourist" | "historian"
   | "egyptian" | "greek" | "hanMan" | "monk" | "gent" | "lady1840" | "railman" | "yank"
-  | "farmer" | "farmW" | "kurta" | "greekW";
+  | "farmer" | "farmW" | "kurta" | "greekW"
+  | "indus" | "indusW" | "plumber" | "gong";
 export type Pose = "stand" | "walk" | "shiver" | "point" | "hold" | "sit" | "poke" | "up" | "shrug" | "wave" | "kneel";
 export type Expr = "ok" | "smile" | "worry" | "shock" | "sleep" | "cold" | "flat";
 type Hat = "coif" | "cap" | "wimple" | "crown" | "queen" | "kettle" | "hood" | "tonsure" | "short" | "long" | "grey" | "bun" | "topknot" | "nihongami" | "tenugui" | "bob" | "curls" | "laurel" | "galea" | "palla" | "tophat" | "bonnet" | "peaked" | "bowler" | "nemes";
@@ -68,6 +69,11 @@ const C: Record<Who, Def> = {
   farmW: { top: "#9A5A4A", legs: "#9A5A4A", hat: "bonnet", hair: "#8A5228", robe: true, apron: true, trim: "#7A4A3A" },
   kurta: { top: "#EDE6D6", legs: "#EDE6D6", hat: "short", hair: "#1A1414", robe: true, skin: "#A9714B", trim: "#C8553D", beard: "#1A1414" },
   greekW: { top: "#C9A56A", legs: "#C9A56A", hat: "palla", hair: "#3A2618", robe: true, toga: "#7A9A6A", skin: "#D49A72", trim: "#C9A56A" },
+  // History of the toilet: Indus Valley townspeople, a Victorian plumber, a Tudor gong farmer.
+  indus: { top: "#E9DFC6", legs: "#E9DFC6", hat: "short", hair: "#1A1414", robe: true, skin: "#A9714B", trim: "#B8553D", beard: "#1A1414", toga: "#C9A043" },
+  indusW: { top: "#B8553D", legs: "#B8553D", hat: "bun", hair: "#1A1414", robe: true, skin: "#B07A54", trim: "#E3A857" },
+  plumber: { top: "#4A5A6A", legs: "#3A3A44", hat: "bowler", hair: "#5A3A22", apron: true, collar: "#F3ECDD", skin: "#E2AE86", beard: "#5A3A22" },
+  gong: { top: "#6A5A44", legs: "#4A3E30", hat: "hood", belt: true, skin: "#C98F66", beard: "#3A2A1E", apron: true },
   jMan: { top: "#7A8C9E", legs: "#3D4656", hat: "short", hair: "#1E1A1A", skin: "#E3B48C" },
   jWoman: { top: "#E2B04A", legs: "#5B5E78", hat: "long", hair: "#1E1A1A", skin: "#EDC09A" },
 };
