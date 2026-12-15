@@ -12,7 +12,8 @@ export type Who = "servant" | "cook" | "guard" | "lord" | "lady" | "king" | "que
   | "roman" | "romanW" | "emperor" | "emperor2" | "poet" | "engineer" | "worker" | "sailor" | "fighter" | "tourist" | "historian"
   | "egyptian" | "greek" | "hanMan" | "monk" | "gent" | "lady1840" | "railman" | "yank"
   | "farmer" | "farmW" | "kurta" | "greekW"
-  | "indus" | "indusW" | "plumber" | "gong";
+  | "indus" | "indusW" | "plumber" | "gong"
+  | "egyptB" | "georgeW" | "wigman" | "deen" | "victW";
 export type Pose = "stand" | "walk" | "shiver" | "point" | "hold" | "sit" | "poke" | "up" | "shrug" | "wave" | "kneel";
 export type Expr = "ok" | "smile" | "worry" | "shock" | "sleep" | "cold" | "flat";
 type Hat = "coif" | "cap" | "wimple" | "crown" | "queen" | "kettle" | "hood" | "tonsure" | "short" | "long" | "grey" | "bun" | "topknot" | "nihongami" | "tenugui" | "bob" | "curls" | "laurel" | "galea" | "palla" | "tophat" | "bonnet" | "peaked" | "bowler" | "nemes";
@@ -74,6 +75,12 @@ const C: Record<Who, Def> = {
   indusW: { top: "#B8553D", legs: "#B8553D", hat: "bun", hair: "#1A1414", robe: true, skin: "#B07A54", trim: "#E3A857" },
   plumber: { top: "#4A5A6A", legs: "#3A3A44", hat: "bowler", hair: "#5A3A22", apron: true, collar: "#F3ECDD", skin: "#E2AE86", beard: "#5A3A22" },
   gong: { top: "#6A5A44", legs: "#4A3E30", hat: "hood", belt: true, skin: "#C98F66", beard: "#3A2A1E", apron: true },
+  // Hair before shampoo: a shaved Egyptian, Georgian powdered hair, Sake Dean Mahomed, a Victorian lady.
+  egyptB: { top: "#F1E8D4", legs: "#F1E8D4", hat: "short", hair: "#A8683E", belt: true, skin: "#B9774C", trim: "#E3A857" },
+  georgeW: { top: "#7A9AB8", legs: "#7A9AB8", hat: "curls", hair: "#ECE8E0", robe: true, collar: "#F6F0E4", trim: "#E8C8D0", skin: "#F0C8A8" },
+  wigman: { top: "#7A2E3A", legs: "#3E3430", hat: "curls", hair: "#E8E4DC", collar: "#F6F0E4", trim: "#C9A043", skin: "#EAB890" },
+  deen: { top: "#2E3A5A", legs: "#3A3A44", hat: "short", hair: "#1A1414", collar: "#F3ECDD", trim: "#C9A043", skin: "#A9714B", beard: "#1A1414" },
+  victW: { top: "#4E3A5A", legs: "#4E3A5A", hat: "long", hair: "#6A3E22", robe: true, collar: "#F3ECDD", trim: "#3E2E48", skin: "#EAC0A0" },
   jMan: { top: "#7A8C9E", legs: "#3D4656", hat: "short", hair: "#1E1A1A", skin: "#E3B48C" },
   jWoman: { top: "#E2B04A", legs: "#5B5E78", hat: "long", hair: "#1E1A1A", skin: "#EDC09A" },
 };
