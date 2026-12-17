@@ -1,0 +1,44 @@
+name: Render thumbnails
+
+# Renders one or more <Still> compositions to JPEGs (YouTube's limit is 2 MB),
+# uploaded together as one artifact.
+
+on:
+  workflow_dispatch:
+    inputs:
+      stills:
+        description: "Still IDs, comma-separated (e.g. Thumb-Winter-A,Thumb-Winter-B,Thumb-Winter-C)"
+        required: true
+      name:
+        description: "Artifact name"
+        required: true
+        default: "thumbnails"
+
+jobs:
+  stills:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - uses: ./.github/actions/chrome-deps
+      - run: npm ci
+      - name: Render stills
+        env:
+          STILLS: ${{ inputs.stills }}
+        run: |
+          mkdir -p out
+          IFS=',' read -ra IDS <<< "$STILLS"
+          for id in "${IDS[@]}"; do
+            id="$(echo "$id" | xargs)"
+            npx remotion still "$id" "out/$id.jpg" --jpeg-quality=92 --log=info
+          done
+          ls -la out
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ${{ inputs.name }}
+          path: out/*.jpg
+          retention-days: 14
