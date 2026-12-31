@@ -48,7 +48,7 @@ type Round = {
   factAt: number;
   answers: Answer[];
 };
-type Part = {
+export type Part = {
   kind: string;
   start: number;
   end: number;
@@ -61,7 +61,7 @@ type Part = {
 const scenes = data.scenes as (Round | Part)[];
 export const QUIZ01_SECONDS = data.duration;
 
-const Center: React.FC<{
+export const Center: React.FC<{
   gap?: number;
   style?: React.CSSProperties;
   children: React.ReactNode;
@@ -73,7 +73,7 @@ const Center: React.FC<{
   </AbsoluteFill>
 );
 
-const Pill: React.FC<{
+export const Pill: React.FC<{
   bg: string;
   color?: string;
   children: React.ReactNode;
@@ -137,7 +137,7 @@ const TopBar: React.FC<{ r: Round }> = ({ r }) => {
 };
 
 /** Global time in seconds. Sequences reset the frame, so the start is added back */
-const useT = (start: number) => {
+export const useT = (start: number) => {
   const { fps } = useVideoConfig();
   return useCurrentFrame() / fps + Math.round(start * fps) / fps;
 };
@@ -482,7 +482,7 @@ const LevelCard: React.FC<{ s: Part; t: number }> = ({ s, t }) => {
   );
 };
 
-const Message: React.FC<{ s: Part; t: number }> = ({ s, t }) => (
+export const Message: React.FC<{ s: Part; t: number }> = ({ s, t }) => (
   <Center gap={24}>
     <Emoji
       size={230}
@@ -508,7 +508,7 @@ const Message: React.FC<{ s: Part; t: number }> = ({ s, t }) => (
   </Center>
 );
 
-const Subscribe: React.FC<{ s: Part; t: number }> = ({ s, t }) => {
+export const Subscribe: React.FC<{ s: Part; t: number }> = ({ s, t }) => {
   const press = s.start + 2.9;
   const done = t >= press + 0.1;
   return (
@@ -630,7 +630,7 @@ const Bonus: React.FC<{ s: Part; t: number }> = ({ s, t }) => {
 };
 
 /** Two empty frames for YouTube's own end screen videos */
-const End: React.FC<{ s: Part; t: number }> = ({ s, t }) => (
+export const End: React.FC<{ s: Part; t: number }> = ({ s, t }) => (
   <Center gap={60}>
     <Title size={130} style={{ scale: String(pop(t, s.start + 0.2)) }}>
       Thanks for playing!
