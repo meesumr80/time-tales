@@ -1,0 +1,1261 @@
+{
+ "duration": 593.039,
+ "scenes": [
+  {
+   "kind": "intro",
+   "start": 0.0,
+   "end": 16.801,
+   "marks": [
+    0.25,
+    5.341,
+    10.631,
+    14.731
+   ]
+  },
+  {
+   "kind": "level",
+   "start": 16.801,
+   "end": 20.941,
+   "marks": [
+    0.35
+   ],
+   "level": 1
+  },
+  {
+   "kind": "choice",
+   "start": 20.941,
+   "end": 32.925,
+   "count": 24.452,
+   "reveal": 28.452,
+   "secs": 4,
+   "level": 1,
+   "n": 1,
+   "k": 0,
+   "question": "What is the largest ocean on Earth?",
+   "emoji": "🌊",
+   "options": [
+    "Atlantic",
+    "Pacific",
+    "Indian",
+    "Arctic"
+   ],
+   "areas": [],
+   "right": 1,
+   "answer": "Pacific",
+   "fact": "Bigger than all the land on Earth",
+   "map": "pacific"
+  },
+  {
+   "kind": "choice",
+   "start": 32.925,
+   "end": 42.652,
+   "count": 36.452,
+   "reveal": 40.452,
+   "secs": 4,
+   "level": 1,
+   "n": 2,
+   "k": 1,
+   "question": "What is the smallest country in the world?",
+   "emoji": "🤏",
+   "options": [
+    "Monaco",
+    "San Marino",
+    "Vatican City",
+    "Malta"
+   ],
+   "areas": [],
+   "right": 2,
+   "answer": "Vatican City",
+   "fact": "",
+   "map": "vatican"
+  },
+  {
+   "kind": "choice",
+   "start": 42.652,
+   "end": 51.801,
+   "count": 45.601,
+   "reveal": 49.601,
+   "secs": 4,
+   "level": 1,
+   "n": 3,
+   "k": 2,
+   "question": "Which river flows through London?",
+   "emoji": "🎡",
+   "options": [
+    "Seine",
+    "Thames",
+    "Danube",
+    "Rhine"
+   ],
+   "areas": [],
+   "right": 1,
+   "answer": "Thames",
+   "fact": "",
+   "map": "thames"
+  },
+  {
+   "kind": "choice",
+   "start": 51.801,
+   "end": 62.051,
+   "count": 54.511,
+   "reveal": 58.511,
+   "secs": 4,
+   "level": 1,
+   "n": 4,
+   "k": 3,
+   "question": "Which country has the most people?",
+   "emoji": "👥",
+   "options": [
+    "China",
+    "USA",
+    "India",
+    "Indonesia"
+   ],
+   "areas": [],
+   "right": 2,
+   "answer": "India",
+   "fact": "It passed China in 2023",
+   "map": "india"
+  },
+  {
+   "kind": "choice",
+   "start": 62.051,
+   "end": 71.843,
+   "count": 64.74,
+   "reveal": 68.74,
+   "secs": 4,
+   "level": 1,
+   "n": 5,
+   "k": 4,
+   "question": "What is the capital of Canada?",
+   "emoji": "🍁",
+   "options": [
+    "Toronto",
+    "Vancouver",
+    "Montreal",
+    "Ottawa"
+   ],
+   "areas": [],
+   "right": 3,
+   "answer": "Ottawa",
+   "fact": "Not Toronto!",
+   "map": "canada"
+  },
+  {
+   "kind": "choice",
+   "start": 71.843,
+   "end": 83.56,
+   "count": 75.638,
+   "reveal": 79.638,
+   "secs": 4,
+   "level": 1,
+   "n": 6,
+   "k": 5,
+   "question": "What is the largest hot desert in the world?",
+   "emoji": "🐪",
+   "options": [
+    "Sahara",
+    "Gobi",
+    "Kalahari",
+    "Mojave"
+   ],
+   "areas": [],
+   "right": 0,
+   "answer": "Sahara",
+   "fact": "Almost as big as the United States",
+   "map": "sahara"
+  },
+  {
+   "kind": "choice",
+   "start": 83.56,
+   "end": 93.484,
+   "count": 87.284,
+   "reveal": 91.284,
+   "secs": 4,
+   "level": 1,
+   "n": 7,
+   "k": 6,
+   "question": "Which country gave America the Statue of Liberty?",
+   "emoji": "🗽",
+   "options": [
+    "Italy",
+    "UK",
+    "France",
+    "Spain"
+   ],
+   "areas": [],
+   "right": 2,
+   "answer": "France",
+   "fact": "",
+   "map": "france"
+  },
+  {
+   "kind": "choice",
+   "start": 93.484,
+   "end": 104.353,
+   "count": 98.153,
+   "reveal": 102.153,
+   "secs": 4,
+   "level": 1,
+   "n": 8,
+   "k": 7,
+   "question": "Mount Everest sits on the border of China and which other country?",
+   "emoji": "🏔️",
+   "options": [
+    "India",
+    "Nepal",
+    "Bhutan",
+    "Pakistan"
+   ],
+   "areas": [],
+   "right": 1,
+   "answer": "Nepal",
+   "fact": "",
+   "map": "nepal"
+  },
+  {
+   "kind": "choice",
+   "start": 104.353,
+   "end": 115.444,
+   "count": 107.761,
+   "reveal": 111.761,
+   "secs": 4,
+   "level": 1,
+   "n": 9,
+   "k": 8,
+   "question": "Which is the largest state in the USA?",
+   "emoji": "🦅",
+   "options": [
+    "Texas",
+    "California",
+    "Montana",
+    "Alaska"
+   ],
+   "areas": [],
+   "right": 3,
+   "answer": "Alaska",
+   "fact": "More than twice the size of Texas",
+   "map": "alaska"
+  },
+  {
+   "kind": "choice",
+   "start": 115.444,
+   "end": 126.79,
+   "count": 118.653,
+   "reveal": 122.653,
+   "secs": 4,
+   "level": 1,
+   "n": 10,
+   "k": 9,
+   "question": "On which continent is most of Egypt?",
+   "emoji": "🐫",
+   "options": [
+    "Asia",
+    "Africa",
+    "Europe"
+   ],
+   "areas": [],
+   "right": 1,
+   "answer": "Africa",
+   "fact": "One part, the Sinai, is in Asia",
+   "map": "egypt"
+  },
+  {
+   "kind": "message",
+   "start": 126.79,
+   "end": 130.341,
+   "marks": [
+    0.35
+   ],
+   "text": "10 questions done!",
+   "sub": "Now it gets tricky.",
+   "emoji": "🎉"
+  },
+  {
+   "kind": "level",
+   "start": 130.341,
+   "end": 133.247,
+   "marks": [
+    0.35
+   ],
+   "level": 2
+  },
+  {
+   "kind": "tf",
+   "start": 133.247,
+   "end": 142.457,
+   "count": 136.077,
+   "reveal": 139.077,
+   "secs": 3,
+   "level": 2,
+   "n": 11,
+   "k": 0,
+   "question": "Australia is wider than the Moon.",
+   "emoji": "🌕",
+   "options": [
+    "TRUE",
+    "FALSE"
+   ],
+   "areas": [],
+   "right": 0,
+   "answer": "True",
+   "fact": "By more than 300 miles",
+   "map": "moon"
+  },
+  {
+   "kind": "tf",
+   "start": 142.457,
+   "end": 150.714,
+   "count": 145.476,
+   "reveal": 148.476,
+   "secs": 3,
+   "level": 2,
+   "n": 12,
+   "k": 1,
+   "question": "Sydney is the capital of Australia.",
+   "emoji": "🦘",
+   "options": [
+    "TRUE",
+    "FALSE"
+   ],
+   "areas": [],
+   "right": 1,
+   "answer": "False",
+   "fact": "It's Canberra",
+   "map": "canberra"
+  },
+  {
+   "kind": "tf",
+   "start": 150.714,
+   "end": 159.721,
+   "count": 154.474,
+   "reveal": 157.474,
+   "secs": 3,
+   "level": 2,
+   "n": 13,
+   "k": 2,
+   "question": "You can easily see the Great Wall of China from the Moon.",
+   "emoji": "🧱",
+   "options": [
+    "TRUE",
+    "FALSE"
+   ],
+   "areas": [],
+   "right": 1,
+   "answer": "False",
+   "fact": "That's a myth",
+   "map": "wall"
+  },
+  {
+   "kind": "tf",
+   "start": 159.721,
+   "end": 169.006,
+   "count": 162.831,
+   "reveal": 165.831,
+   "secs": 3,
+   "level": 2,
+   "n": 14,
+   "k": 3,
+   "question": "Africa has more countries than Asia.",
+   "emoji": "🌍",
+   "options": [
+    "TRUE",
+    "FALSE"
+   ],
+   "areas": [],
+   "right": 0,
+   "answer": "True",
+   "fact": "Africa has 54",
+   "map": "africa"
+  },
+  {
+   "kind": "tf",
+   "start": 169.006,
+   "end": 181.043,
+   "count": 173.137,
+   "reveal": 176.137,
+   "secs": 3,
+   "level": 2,
+   "n": 15,
+   "k": 4,
+   "question": "Russia and the United States are less than three miles apart.",
+   "emoji": "🤝",
+   "options": [
+    "TRUE",
+    "FALSE"
+   ],
+   "areas": [],
+   "right": 0,
+   "answer": "True",
+   "fact": "Two small islands sit between them",
+   "map": "bering"
+  },
+  {
+   "kind": "tf",
+   "start": 181.043,
+   "end": 189.339,
+   "count": 183.953,
+   "reveal": 186.953,
+   "secs": 3,
+   "level": 2,
+   "n": 16,
+   "k": 5,
+   "question": "Iceland has more ice than Greenland.",
+   "emoji": "🧊",
+   "options": [
+    "TRUE",
+    "FALSE"
+   ],
+   "areas": [],
+   "right": 1,
+   "answer": "False",
+   "fact": "The names are misleading",
+   "map": "greenland"
+  },
+  {
+   "kind": "tf",
+   "start": 189.339,
+   "end": 198.904,
+   "count": 193.704,
+   "reveal": 196.704,
+   "secs": 3,
+   "level": 2,
+   "n": 17,
+   "k": 6,
+   "question": "Reno, Nevada, is further west than Los Angeles.",
+   "emoji": "🎰",
+   "options": [
+    "TRUE",
+    "FALSE"
+   ],
+   "areas": [],
+   "right": 0,
+   "answer": "True",
+   "fact": "Check the map!",
+   "map": "reno"
+  },
+  {
+   "kind": "tf",
+   "start": 198.904,
+   "end": 207.537,
+   "count": 202.004,
+   "reveal": 205.004,
+   "secs": 3,
+   "level": 2,
+   "n": 18,
+   "k": 7,
+   "question": "Istanbul lies on two continents.",
+   "emoji": "🕌",
+   "options": [
+    "TRUE",
+    "FALSE"
+   ],
+   "areas": [],
+   "right": 0,
+   "answer": "True",
+   "fact": "Europe and Asia",
+   "map": "istanbul"
+  },
+  {
+   "kind": "tf",
+   "start": 207.537,
+   "end": 216.64,
+   "count": 210.673,
+   "reveal": 213.673,
+   "secs": 3,
+   "level": 2,
+   "n": 19,
+   "k": 8,
+   "question": "Venice is built on one big island.",
+   "emoji": "🛶",
+   "options": [
+    "TRUE",
+    "FALSE"
+   ],
+   "areas": [],
+   "right": 1,
+   "answer": "False",
+   "fact": "More than 100 small islands",
+   "map": "venice"
+  },
+  {
+   "kind": "tf",
+   "start": 216.64,
+   "end": 224.621,
+   "count": 219.148,
+   "reveal": 222.148,
+   "secs": 3,
+   "level": 2,
+   "n": 20,
+   "k": 9,
+   "question": "The Dead Sea is actually a lake.",
+   "emoji": "🧂",
+   "options": [
+    "TRUE",
+    "FALSE"
+   ],
+   "areas": [],
+   "right": 0,
+   "answer": "True",
+   "fact": "A very salty one",
+   "map": "deadsea"
+  },
+  {
+   "kind": "level",
+   "start": 224.621,
+   "end": 228.155,
+   "marks": [
+    0.35
+   ],
+   "level": 3
+  },
+  {
+   "kind": "size",
+   "start": 228.155,
+   "end": 235.627,
+   "count": 230.027,
+   "reveal": 233.027,
+   "secs": 3,
+   "level": 3,
+   "n": 21,
+   "k": 0,
+   "question": "Texas, or France?",
+   "emoji": "",
+   "options": [
+    "Texas",
+    "France"
+   ],
+   "areas": [
+    "268,600",
+    "248,600"
+   ],
+   "right": 0,
+   "answer": "Texas",
+   "fact": "",
+   "map": ""
+  },
+  {
+   "kind": "size",
+   "start": 235.627,
+   "end": 243.476,
+   "count": 237.876,
+   "reveal": 240.876,
+   "secs": 3,
+   "level": 3,
+   "n": 22,
+   "k": 1,
+   "question": "Alaska, or Mexico?",
+   "emoji": "",
+   "options": [
+    "Alaska",
+    "Mexico"
+   ],
+   "areas": [
+    "665,400",
+    "758,400"
+   ],
+   "right": 1,
+   "answer": "Mexico",
+   "fact": "",
+   "map": ""
+  },
+  {
+   "kind": "size",
+   "start": 243.476,
+   "end": 251.05,
+   "count": 245.45,
+   "reveal": 248.45,
+   "secs": 3,
+   "level": 3,
+   "n": 23,
+   "k": 2,
+   "question": "Japan, or Germany?",
+   "emoji": "",
+   "options": [
+    "Japan",
+    "Germany"
+   ],
+   "areas": [
+    "145,900",
+    "137,800"
+   ],
+   "right": 0,
+   "answer": "Japan",
+   "fact": "Surprised?",
+   "map": ""
+  },
+  {
+   "kind": "size",
+   "start": 251.05,
+   "end": 258.968,
+   "count": 253.368,
+   "reveal": 256.368,
+   "secs": 3,
+   "level": 3,
+   "n": 24,
+   "k": 3,
+   "question": "The United Kingdom, or Italy?",
+   "emoji": "",
+   "options": [
+    "UK",
+    "Italy"
+   ],
+   "areas": [
+    "94,100",
+    "116,300"
+   ],
+   "right": 1,
+   "answer": "Italy",
+   "fact": "",
+   "map": ""
+  },
+  {
+   "kind": "size",
+   "start": 258.968,
+   "end": 266.799,
+   "count": 261.199,
+   "reveal": 264.199,
+   "secs": 3,
+   "level": 3,
+   "n": 25,
+   "k": 4,
+   "question": "California, or Spain?",
+   "emoji": "",
+   "options": [
+    "California",
+    "Spain"
+   ],
+   "areas": [
+    "163,700",
+    "195,100"
+   ],
+   "right": 1,
+   "answer": "Spain",
+   "fact": "",
+   "map": ""
+  },
+  {
+   "kind": "size",
+   "start": 266.799,
+   "end": 276.347,
+   "count": 269.198,
+   "reveal": 272.198,
+   "secs": 3,
+   "level": 3,
+   "n": 26,
+   "k": 5,
+   "question": "Lake Superior, or Switzerland?",
+   "emoji": "",
+   "options": [
+    "Lake Superior",
+    "Switzerland"
+   ],
+   "areas": [
+    "31,700",
+    "15,900"
+   ],
+   "right": 0,
+   "answer": "Lake Superior",
+   "fact": "Yes, a lake!",
+   "map": ""
+  },
+  {
+   "kind": "size",
+   "start": 276.347,
+   "end": 283.994,
+   "count": 278.394,
+   "reveal": 281.394,
+   "secs": 3,
+   "level": 3,
+   "n": 27,
+   "k": 6,
+   "question": "Brazil, or Australia?",
+   "emoji": "",
+   "options": [
+    "Brazil",
+    "Australia"
+   ],
+   "areas": [
+    "3,288,000",
+    "2,989,000"
+   ],
+   "right": 0,
+   "answer": "Brazil",
+   "fact": "",
+   "map": ""
+  },
+  {
+   "kind": "size",
+   "start": 283.994,
+   "end": 291.635,
+   "count": 286.035,
+   "reveal": 289.035,
+   "secs": 3,
+   "level": 3,
+   "n": 28,
+   "k": 7,
+   "question": "Argentina, or India?",
+   "emoji": "",
+   "options": [
+    "Argentina",
+    "India"
+   ],
+   "areas": [
+    "1,073,500",
+    "1,269,200"
+   ],
+   "right": 1,
+   "answer": "India",
+   "fact": "",
+   "map": ""
+  },
+  {
+   "kind": "size",
+   "start": 291.635,
+   "end": 299.549,
+   "count": 293.949,
+   "reveal": 296.949,
+   "secs": 3,
+   "level": 3,
+   "n": 29,
+   "k": 8,
+   "question": "Canada, or the United States?",
+   "emoji": "",
+   "options": [
+    "Canada",
+    "USA"
+   ],
+   "areas": [
+    "3,855,100",
+    "3,796,700"
+   ],
+   "right": 0,
+   "answer": "Canada",
+   "fact": "Only just!",
+   "map": ""
+  },
+  {
+   "kind": "size",
+   "start": 299.549,
+   "end": 310.483,
+   "count": 301.618,
+   "reveal": 304.618,
+   "secs": 3,
+   "level": 3,
+   "n": 30,
+   "k": 9,
+   "question": "Greenland, or Africa?",
+   "emoji": "",
+   "options": [
+    "Greenland",
+    "Africa"
+   ],
+   "areas": [
+    "836,300",
+    "11,700,000"
+   ],
+   "right": 1,
+   "answer": "Africa",
+   "fact": "About 14 times bigger",
+   "map": ""
+  },
+  {
+   "kind": "subscribe",
+   "start": 310.483,
+   "end": 315.012,
+   "marks": [
+    0.35
+   ],
+   "text": "Past halfway!",
+   "pct": 60
+  },
+  {
+   "kind": "level",
+   "start": 315.012,
+   "end": 317.304,
+   "marks": [
+    0.35
+   ],
+   "level": 4
+  },
+  {
+   "kind": "choice",
+   "start": 317.304,
+   "end": 326.104,
+   "count": 319.766,
+   "reveal": 323.766,
+   "secs": 4,
+   "level": 4,
+   "n": 31,
+   "k": 0,
+   "question": "What is the capital of New Zealand?",
+   "emoji": "🥝",
+   "options": [
+    "Auckland",
+    "Hamilton",
+    "Christchurch",
+    "Wellington"
+   ],
+   "areas": [],
+   "right": 3,
+   "answer": "Wellington",
+   "fact": "Not Auckland",
+   "map": "wellington"
+  },
+  {
+   "kind": "choice",
+   "start": 326.104,
+   "end": 336.58,
+   "count": 328.805,
+   "reveal": 332.805,
+   "secs": 4,
+   "level": 4,
+   "n": 32,
+   "k": 1,
+   "question": "What is the deepest lake in the world?",
+   "emoji": "🤿",
+   "options": [
+    "Lake Superior",
+    "Lake Baikal",
+    "Lake Victoria",
+    "Lake Titicaca"
+   ],
+   "areas": [],
+   "right": 1,
+   "answer": "Lake Baikal",
+   "fact": "More than a mile deep",
+   "map": "baikal"
+  },
+  {
+   "kind": "choice",
+   "start": 336.58,
+   "end": 346.445,
+   "count": 339.463,
+   "reveal": 343.463,
+   "secs": 4,
+   "level": 4,
+   "n": 33,
+   "k": 2,
+   "question": "Where is the highest waterfall on Earth?",
+   "emoji": "💦",
+   "options": [
+    "Canada",
+    "Zambia",
+    "Venezuela",
+    "Brazil"
+   ],
+   "areas": [],
+   "right": 2,
+   "answer": "Venezuela",
+   "fact": "It's called Angel Falls",
+   "map": "venezuela"
+  },
+  {
+   "kind": "choice",
+   "start": 346.445,
+   "end": 355.704,
+   "count": 349.504,
+   "reveal": 353.504,
+   "secs": 4,
+   "level": 4,
+   "n": 34,
+   "k": 3,
+   "question": "What is the longest mountain range on land?",
+   "emoji": "⛰️",
+   "options": [
+    "Himalayas",
+    "Rockies",
+    "Alps",
+    "Andes"
+   ],
+   "areas": [],
+   "right": 3,
+   "answer": "Andes",
+   "fact": "",
+   "map": "andes"
+  },
+  {
+   "kind": "choice",
+   "start": 355.704,
+   "end": 366.73,
+   "count": 358.83,
+   "reveal": 362.83,
+   "secs": 4,
+   "level": 4,
+   "n": 35,
+   "k": 4,
+   "question": "Which strait separates Spain and Morocco?",
+   "emoji": "⛴️",
+   "options": [
+    "Gibraltar",
+    "Bosphorus",
+    "Hormuz",
+    "Malacca"
+   ],
+   "areas": [],
+   "right": 0,
+   "answer": "Gibraltar",
+   "fact": "Only about 9 miles wide",
+   "map": "gibraltar"
+  },
+  {
+   "kind": "choice",
+   "start": 366.73,
+   "end": 375.702,
+   "count": 369.502,
+   "reveal": 373.502,
+   "secs": 4,
+   "level": 4,
+   "n": 36,
+   "k": 5,
+   "question": "Which country was once called Abyssinia?",
+   "emoji": "📜",
+   "options": [
+    "Iran",
+    "Ethiopia",
+    "Sudan",
+    "Turkey"
+   ],
+   "areas": [],
+   "right": 1,
+   "answer": "Ethiopia",
+   "fact": "",
+   "map": "ethiopia"
+  },
+  {
+   "kind": "choice",
+   "start": 375.702,
+   "end": 386.475,
+   "count": 378.599,
+   "reveal": 382.599,
+   "secs": 4,
+   "level": 4,
+   "n": 37,
+   "k": 6,
+   "question": "Which sea has no coast at all?",
+   "emoji": "🌿",
+   "options": [
+    "Sargasso Sea",
+    "Coral Sea",
+    "Aral Sea",
+    "Tasman Sea"
+   ],
+   "areas": [],
+   "right": 0,
+   "answer": "Sargasso Sea",
+   "fact": "Surrounded only by ocean currents",
+   "map": "sargasso"
+  },
+  {
+   "kind": "choice",
+   "start": 386.475,
+   "end": 398.544,
+   "count": 391.143,
+   "reveal": 395.143,
+   "secs": 4,
+   "level": 4,
+   "n": 38,
+   "k": 7,
+   "question": "With its overseas territories, which country has the most time zones?",
+   "emoji": "🕐",
+   "options": [
+    "Russia",
+    "USA",
+    "France",
+    "UK"
+   ],
+   "areas": [],
+   "right": 2,
+   "answer": "France",
+   "fact": "12 of them, one more than Russia",
+   "map": "france"
+  },
+  {
+   "kind": "choice",
+   "start": 398.544,
+   "end": 407.592,
+   "count": 401.392,
+   "reveal": 405.392,
+   "secs": 4,
+   "level": 4,
+   "n": 39,
+   "k": 8,
+   "question": "Which of these countries has no coastline?",
+   "emoji": "🏖️",
+   "options": [
+    "Uruguay",
+    "Ecuador",
+    "Paraguay",
+    "Guyana"
+   ],
+   "areas": [],
+   "right": 2,
+   "answer": "Paraguay",
+   "fact": "",
+   "map": "paraguay"
+  },
+  {
+   "kind": "choice",
+   "start": 407.592,
+   "end": 418.592,
+   "count": 411.792,
+   "reveal": 415.792,
+   "secs": 4,
+   "level": 4,
+   "n": 40,
+   "k": 9,
+   "question": "What is the driest desert outside the polar regions?",
+   "emoji": "🌵",
+   "options": [
+    "Sahara",
+    "Gobi",
+    "Namib",
+    "Atacama"
+   ],
+   "areas": [],
+   "right": 3,
+   "answer": "Atacama",
+   "fact": "It's in Chile",
+   "map": "atacama"
+  },
+  {
+   "kind": "message",
+   "start": 418.592,
+   "end": 423.807,
+   "marks": [
+    0.35
+   ],
+   "text": "40 questions done!",
+   "sub": "30 points or more? You're doing great.",
+   "emoji": "💪"
+  },
+  {
+   "kind": "level",
+   "start": 423.807,
+   "end": 429.469,
+   "marks": [
+    0.35
+   ],
+   "level": 5
+  },
+  {
+   "kind": "open",
+   "start": 429.469,
+   "end": 439.699,
+   "count": 432.499,
+   "reveal": 437.499,
+   "secs": 5,
+   "level": 5,
+   "n": 41,
+   "k": 0,
+   "question": "What is the capital of Kazakhstan?",
+   "emoji": "🏙️",
+   "options": [],
+   "areas": [],
+   "right": -1,
+   "answer": "Astana",
+   "fact": "",
+   "map": "astana"
+  },
+  {
+   "kind": "open",
+   "start": 439.699,
+   "end": 451.899,
+   "count": 443.526,
+   "reveal": 448.526,
+   "secs": 5,
+   "level": 5,
+   "n": 42,
+   "k": 1,
+   "question": "Which US state borders only one other state?",
+   "emoji": "🗺️",
+   "options": [],
+   "areas": [],
+   "right": -1,
+   "answer": "Maine",
+   "fact": "Its only neighbor is New Hampshire",
+   "map": "maine"
+  },
+  {
+   "kind": "open",
+   "start": 451.899,
+   "end": 463.008,
+   "count": 455.808,
+   "reveal": 460.808,
+   "secs": 5,
+   "level": 5,
+   "n": 43,
+   "k": 2,
+   "question": "What is the smallest country on the African mainland?",
+   "emoji": "🔎",
+   "options": [],
+   "areas": [],
+   "right": -1,
+   "answer": "The Gambia",
+   "fact": "",
+   "map": "gambia"
+  },
+  {
+   "kind": "open",
+   "start": 463.008,
+   "end": 473.817,
+   "count": 466.617,
+   "reveal": 471.617,
+   "secs": 5,
+   "level": 5,
+   "n": 44,
+   "k": 3,
+   "question": "How many countries share a border with Germany?",
+   "emoji": "🥨",
+   "options": [],
+   "areas": [],
+   "right": -1,
+   "answer": "Nine",
+   "fact": "",
+   "map": "germany"
+  },
+  {
+   "kind": "open",
+   "start": 473.817,
+   "end": 484.057,
+   "count": 476.857,
+   "reveal": 481.857,
+   "secs": 5,
+   "level": 5,
+   "n": 45,
+   "k": 4,
+   "question": "Which country completely surrounds Lesotho?",
+   "emoji": "⭕",
+   "options": [],
+   "areas": [],
+   "right": -1,
+   "answer": "South Africa",
+   "fact": "",
+   "map": "lesotho"
+  },
+  {
+   "kind": "open",
+   "start": 484.057,
+   "end": 495.946,
+   "count": 486.758,
+   "reveal": 491.758,
+   "secs": 5,
+   "level": 5,
+   "n": 46,
+   "k": 5,
+   "question": "What is the capital of Mongolia?",
+   "emoji": "🥶",
+   "options": [],
+   "areas": [],
+   "right": -1,
+   "answer": "Ulaanbaatar",
+   "fact": "The coldest capital city in the world",
+   "map": "mongolia"
+  },
+  {
+   "kind": "open",
+   "start": 495.946,
+   "end": 508.055,
+   "count": 500.855,
+   "reveal": 505.855,
+   "secs": 5,
+   "level": 5,
+   "n": 47,
+   "k": 6,
+   "question": "Which country touches both the Caspian Sea and the Persian Gulf?",
+   "emoji": "🌊",
+   "options": [],
+   "areas": [],
+   "right": -1,
+   "answer": "Iran",
+   "fact": "",
+   "map": "iran"
+  },
+  {
+   "kind": "open",
+   "start": 508.055,
+   "end": 520.876,
+   "count": 512.091,
+   "reveal": 517.091,
+   "secs": 5,
+   "level": 5,
+   "n": 48,
+   "k": 7,
+   "question": "Which two countries in South America have no coastline?",
+   "emoji": "🏖️",
+   "options": [],
+   "areas": [],
+   "right": -1,
+   "answer": "Bolivia & Paraguay",
+   "fact": "You saw one of them earlier",
+   "map": "bolivia"
+  },
+  {
+   "kind": "open",
+   "start": 520.876,
+   "end": 531.277,
+   "count": 523.85,
+   "reveal": 528.85,
+   "secs": 5,
+   "level": 5,
+   "n": 49,
+   "k": 8,
+   "question": "Which river flows through the most countries?",
+   "emoji": "🚢",
+   "options": [],
+   "areas": [],
+   "right": -1,
+   "answer": "Danube",
+   "fact": "It flows through 10 countries",
+   "map": "danube"
+  },
+  {
+   "kind": "open",
+   "start": 531.277,
+   "end": 548.085,
+   "count": 538.349,
+   "reveal": 543.349,
+   "secs": 5,
+   "level": 5,
+   "n": 50,
+   "k": 9,
+   "question": "Two countries are surrounded only by landlocked countries. Which two?",
+   "emoji": "🔒",
+   "options": [],
+   "areas": [],
+   "right": -1,
+   "answer": "Liechtenstein & Uzbekistan",
+   "fact": "Knew both? Amazing!",
+   "map": "double"
+  },
+  {
+   "kind": "scores",
+   "start": 548.085,
+   "end": 564.329,
+   "marks": [
+    0.35,
+    3.156,
+    6.166,
+    8.782,
+    12.497
+   ]
+  },
+  {
+   "kind": "bonus",
+   "start": 564.329,
+   "end": 579.199,
+   "marks": [
+    0.35,
+    9.72
+   ]
+  },
+  {
+   "kind": "end",
+   "start": 579.199,
+   "end": 593.039,
+   "marks": [
+    0.35
+   ]
+  }
+ ]
+}

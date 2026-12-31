@@ -13,7 +13,7 @@ def mix(raw, voice, sfx, T, folder):
     v = np.zeros(N)
     voice.sort(key=lambda x: x[2])
     for (a, b, at), nx in zip(voice, voice[1:] + [None]):
-        pre = min(.04, a); a -= pre; b += .07; at -= pre
+        pre = min(.12, a); a -= pre; b += .1; at -= pre
         if nx: assert at + b - a <= nx[2], (a, b, at, nx)
         x = raw[int(a*SR):int(b*SR)].copy(); f = int(.015*SR)
         x[:f] *= np.linspace(0, 1, f); x[-3*f:] *= np.linspace(1, 0, 3*f)

@@ -57,6 +57,7 @@ export type Part = {
   text?: string;
   sub?: string;
   emoji?: string;
+  pct?: number;
 };
 const scenes = data.scenes as (Round | Part)[];
 export const QUIZ01_SECONDS = data.duration;
@@ -514,7 +515,7 @@ export const Subscribe: React.FC<{ s: Part; t: number }> = ({ s, t }) => {
   return (
     <Center gap={56}>
       <Title size={150} style={{ scale: String(pop(t, s.start + 0.1)) }}>
-        Halfway there!
+        {s.text ?? "Halfway there!"}
       </Title>
       <div
         style={{
@@ -528,7 +529,7 @@ export const Subscribe: React.FC<{ s: Part; t: number }> = ({ s, t }) => {
       >
         <div
           style={{
-            width: `${50 * ease(t, s.start + 0.3, s.start + 1.3)}%`,
+            width: `${(s.pct ?? 50) * ease(t, s.start + 0.3, s.start + 1.3)}%`,
             height: "100%",
             background: YELLOW,
           }}
