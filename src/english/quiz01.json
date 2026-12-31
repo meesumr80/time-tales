@@ -1,0 +1,1096 @@
+{
+ "duration": 485.16,
+ "scenes": [
+  {
+   "kind": "intro",
+   "start": 0.0,
+   "end": 20.02,
+   "marks": [
+    0.25,
+    2.57,
+    5.4,
+    8.59,
+    12.0,
+    18.08
+   ]
+  },
+  {
+   "kind": "level",
+   "start": 20.02,
+   "end": 23.31,
+   "marks": [
+    0.35
+   ],
+   "level": 1
+  },
+  {
+   "kind": "round",
+   "start": 23.31,
+   "end": 34.89,
+   "level": 1,
+   "n": 1,
+   "letters": "FR",
+   "clue": "Croissants, baguettes, and a very famous tower.",
+   "emoji": "🥐 🥖 🧀",
+   "clueAt": 23.81,
+   "count": 27.05,
+   "secs": 3,
+   "reveal": 30.05,
+   "fact": "The French call it the Hexagon, because of its shape.",
+   "answers": [
+    {
+     "code": "fr",
+     "name": "France",
+     "at": 30.05
+    }
+   ],
+   "factAt": 30.95
+  },
+  {
+   "kind": "round",
+   "start": 34.89,
+   "end": 42.17,
+   "level": 1,
+   "n": 2,
+   "letters": "SP",
+   "clue": "Flamenco was born here.",
+   "emoji": "💃 🎶 👏",
+   "clueAt": 35.39,
+   "count": 36.87,
+   "secs": 3,
+   "reveal": 39.87,
+   "fact": "",
+   "answers": [
+    {
+     "code": "es",
+     "name": "Spain",
+     "at": 39.870000000000005
+    }
+   ],
+   "factAt": 40.77
+  },
+  {
+   "kind": "round",
+   "start": 42.17,
+   "end": 49.5,
+   "level": 1,
+   "n": 3,
+   "letters": "ME",
+   "clue": "Where do tacos come from?",
+   "emoji": "🌮 🌶️ 🥑",
+   "clueAt": 42.67,
+   "count": 44.2,
+   "secs": 3,
+   "reveal": 47.2,
+   "fact": "",
+   "answers": [
+    {
+     "code": "mx",
+     "name": "Mexico",
+     "at": 47.20000000000001
+    }
+   ],
+   "factAt": 48.1
+  },
+  {
+   "kind": "round",
+   "start": 49.5,
+   "end": 60.69,
+   "level": 1,
+   "n": 4,
+   "letters": "IT",
+   "clue": "On the map, it looks like a boot.",
+   "emoji": "👢 🗺️",
+   "clueAt": 50.0,
+   "count": 52.24,
+   "secs": 3,
+   "reveal": 55.24,
+   "fact": "It has two smaller countries inside it: San Marino and Vatican City.",
+   "answers": [
+    {
+     "code": "it",
+     "name": "Italy",
+     "at": 55.24
+    }
+   ],
+   "factAt": 56.14
+  },
+  {
+   "kind": "round",
+   "start": 60.69,
+   "end": 69.76,
+   "level": 1,
+   "n": 5,
+   "letters": "EG",
+   "clue": "Pharaohs once ruled here.",
+   "emoji": "👑 🐫 🏜️",
+   "clueAt": 61.19,
+   "count": 63.11,
+   "secs": 3,
+   "reveal": 66.11,
+   "fact": "But Sudan actually has more pyramids.",
+   "answers": [
+    {
+     "code": "eg",
+     "name": "Egypt",
+     "at": 66.11000000000001
+    }
+   ],
+   "factAt": 67.01
+  },
+  {
+   "kind": "round",
+   "start": 69.76,
+   "end": 77.08,
+   "level": 1,
+   "n": 6,
+   "letters": "TH",
+   "clue": "Its capital is Bangkok.",
+   "emoji": "🏙️ 🛺 🛕",
+   "clueAt": 70.26,
+   "count": 71.78,
+   "secs": 3,
+   "reveal": 74.78,
+   "fact": "",
+   "answers": [
+    {
+     "code": "th",
+     "name": "Thailand",
+     "at": 74.78000000000003
+    }
+   ],
+   "factAt": 75.68
+  },
+  {
+   "kind": "round",
+   "start": 77.08,
+   "end": 86.94,
+   "level": 1,
+   "n": 7,
+   "letters": "CU",
+   "clue": "Famous for cigars, salsa, and classic cars.",
+   "emoji": "🎺 💃 🚗",
+   "clueAt": 77.58,
+   "count": 80.76,
+   "secs": 3,
+   "reveal": 83.76,
+   "fact": "The largest island in the Caribbean.",
+   "answers": [
+    {
+     "code": "cu",
+     "name": "Cuba",
+     "at": 83.76000000000003
+    }
+   ],
+   "factAt": 84.66
+  },
+  {
+   "kind": "round",
+   "start": 86.94,
+   "end": 97.03,
+   "level": 1,
+   "n": 8,
+   "letters": "RU",
+   "clue": "It's the biggest country on Earth.",
+   "emoji": "🌍 📏 🥇",
+   "clueAt": 87.44,
+   "count": 90.65,
+   "secs": 3,
+   "reveal": 93.65,
+   "fact": "It has 11 time zones.",
+   "answers": [
+    {
+     "code": "ru",
+     "name": "Russia",
+     "at": 93.65000000000006
+    }
+   ],
+   "factAt": 94.55
+  },
+  {
+   "kind": "round",
+   "start": 97.03,
+   "end": 106.46,
+   "level": 1,
+   "n": 9,
+   "letters": "IC",
+   "clue": "Volcanoes, glaciers, and hot springs, all on one island.",
+   "emoji": "🌋 🧊 ♨️",
+   "clueAt": 97.53,
+   "count": 101.16,
+   "secs": 3,
+   "reveal": 104.16,
+   "fact": "",
+   "answers": [
+    {
+     "code": "is",
+     "name": "Iceland",
+     "at": 104.16000000000007
+    }
+   ],
+   "factAt": 105.06
+  },
+  {
+   "kind": "round",
+   "start": 106.46,
+   "end": 117.44,
+   "level": 1,
+   "n": 10,
+   "letters": "UK",
+   "clue": "Careful. This one is a trap.",
+   "emoji": "⚠️ 🤔 ⚠️",
+   "clueAt": 106.96,
+   "count": 108.57,
+   "secs": 3,
+   "reveal": 111.57,
+   "fact": "The United Kingdom starts with UN.",
+   "answers": [
+    {
+     "code": "ua",
+     "name": "Ukraine",
+     "at": 111.57000000000005
+    }
+   ],
+   "factAt": 112.47
+  },
+  {
+   "kind": "message",
+   "start": 117.44,
+   "end": 121.95,
+   "marks": [
+    0.35
+   ],
+   "text": "Level 1 done!",
+   "sub": "10 out of 10? Then level 2 is for you.",
+   "emoji": "🎉"
+  },
+  {
+   "kind": "level",
+   "start": 121.95,
+   "end": 125.48,
+   "marks": [
+    0.35
+   ],
+   "level": 2
+  },
+  {
+   "kind": "round",
+   "start": 125.48,
+   "end": 133.72,
+   "level": 2,
+   "n": 11,
+   "letters": "VI",
+   "clue": "This country is shaped like a long letter S.",
+   "emoji": "🗺️ 🐍",
+   "clueAt": 125.98,
+   "count": 128.42,
+   "secs": 3,
+   "reveal": 131.42,
+   "fact": "",
+   "answers": [
+    {
+     "code": "vn",
+     "name": "Vietnam",
+     "at": 131.42000000000002
+    }
+   ],
+   "factAt": 132.32
+  },
+  {
+   "kind": "round",
+   "start": 133.72,
+   "end": 143.04,
+   "level": 2,
+   "n": 12,
+   "letters": "PE",
+   "clue": "The Incas built a city here, high in the mountains.",
+   "emoji": "🏔️ 🦙 🏛️",
+   "clueAt": 134.22,
+   "count": 136.91,
+   "secs": 3,
+   "reveal": 139.91,
+   "fact": "That city is Machu Picchu.",
+   "answers": [
+    {
+     "code": "pe",
+     "name": "Peru",
+     "at": 139.91000000000003
+    }
+   ],
+   "factAt": 140.81
+  },
+  {
+   "kind": "round",
+   "start": 143.04,
+   "end": 151.52,
+   "level": 2,
+   "n": 13,
+   "letters": "KE",
+   "clue": "Many of the world's best marathon runners come from here.",
+   "emoji": "🏃 🏃‍♀️ 🥇",
+   "clueAt": 143.54,
+   "count": 146.22,
+   "secs": 3,
+   "reveal": 149.22,
+   "fact": "",
+   "answers": [
+    {
+     "code": "ke",
+     "name": "Kenya",
+     "at": 149.22000000000003
+    }
+   ],
+   "factAt": 150.12
+  },
+  {
+   "kind": "round",
+   "start": 151.52,
+   "end": 162.08,
+   "level": 2,
+   "n": 14,
+   "letters": "PH",
+   "clue": "When this country is at war, it flies its flag upside down.",
+   "emoji": "🚩 🙃",
+   "clueAt": 152.02,
+   "count": 155.24,
+   "secs": 3,
+   "reveal": 158.24,
+   "fact": "It has more than 7,000 islands.",
+   "answers": [
+    {
+     "code": "ph",
+     "name": "Philippines",
+     "at": 158.24000000000007
+    }
+   ],
+   "factAt": 159.14
+  },
+  {
+   "kind": "round",
+   "start": 162.08,
+   "end": 172.79,
+   "level": 2,
+   "n": 15,
+   "letters": "HU",
+   "clue": "Its capital was once separate cities, on two sides of the Danube.",
+   "emoji": "🏙️ 🌉 🏙️",
+   "clueAt": 162.58,
+   "count": 166.17,
+   "secs": 3,
+   "reveal": 169.17,
+   "fact": "Buda and Pest became Budapest.",
+   "answers": [
+    {
+     "code": "hu",
+     "name": "Hungary",
+     "at": 169.1700000000001
+    }
+   ],
+   "factAt": 170.07
+  },
+  {
+   "kind": "round",
+   "start": 172.79,
+   "end": 183.6,
+   "level": 2,
+   "n": 16,
+   "letters": "JO",
+   "clue": "An ancient city here is carved into pink rock.",
+   "emoji": "🏛️ 🪨 🏜️",
+   "clueAt": 173.29,
+   "count": 177.32,
+   "secs": 3,
+   "reveal": 180.32,
+   "fact": "That city is Petra.",
+   "answers": [
+    {
+     "code": "jo",
+     "name": "Jordan",
+     "at": 180.3200000000001
+    }
+   ],
+   "factAt": 181.22
+  },
+  {
+   "kind": "round",
+   "start": 183.6,
+   "end": 194.44,
+   "level": 2,
+   "n": 17,
+   "letters": "CR",
+   "clue": "Its coast has more than a thousand islands.",
+   "emoji": "🏝️ 🌊 ⛵",
+   "clueAt": 184.1,
+   "count": 187.18,
+   "secs": 3,
+   "reveal": 190.18,
+   "fact": "The word cravat comes from the Croats.",
+   "answers": [
+    {
+     "code": "hr",
+     "name": "Croatia",
+     "at": 190.18000000000012
+    }
+   ],
+   "factAt": 191.08
+  },
+  {
+   "kind": "round",
+   "start": 194.44,
+   "end": 203.49,
+   "level": 2,
+   "n": 18,
+   "letters": "UG",
+   "clue": "The equator runs through it, and so does the Nile.",
+   "emoji": "🌐 🌊 🐊",
+   "clueAt": 194.94,
+   "count": 198.19,
+   "secs": 3,
+   "reveal": 201.19,
+   "fact": "",
+   "answers": [
+    {
+     "code": "ug",
+     "name": "Uganda",
+     "at": 201.1900000000001
+    }
+   ],
+   "factAt": 202.09
+  },
+  {
+   "kind": "round",
+   "start": 203.49,
+   "end": 214.3,
+   "level": 2,
+   "n": 19,
+   "letters": "RO",
+   "clue": "Count Dracula had his castle here. At least in the story.",
+   "emoji": "🧛 🏰 🦇",
+   "clueAt": 203.99,
+   "count": 208.02,
+   "secs": 3,
+   "reveal": 211.02,
+   "fact": "The home of Transylvania.",
+   "answers": [
+    {
+     "code": "ro",
+     "name": "Romania",
+     "at": 211.02000000000007
+    }
+   ],
+   "factAt": 211.92
+  },
+  {
+   "kind": "round",
+   "start": 214.3,
+   "end": 225.34,
+   "level": 2,
+   "n": 20,
+   "letters": "ET",
+   "clue": "The coffee plant comes from here.",
+   "emoji": "☕ 🌱",
+   "clueAt": 214.8,
+   "count": 218.41,
+   "secs": 3,
+   "reveal": 221.41,
+   "fact": "Its calendar has 13 months.",
+   "answers": [
+    {
+     "code": "et",
+     "name": "Ethiopia",
+     "at": 221.41000000000005
+    }
+   ],
+   "factAt": 222.31
+  },
+  {
+   "kind": "subscribe",
+   "start": 225.34,
+   "end": 230.02,
+   "marks": [
+    0.35
+   ]
+  },
+  {
+   "kind": "level",
+   "start": 230.02,
+   "end": 234.77,
+   "marks": [
+    0.35
+   ],
+   "level": 3
+  },
+  {
+   "kind": "round",
+   "start": 234.77,
+   "end": 245.66,
+   "level": 3,
+   "n": 21,
+   "letters": "UR",
+   "clue": "A small country between two football giants.",
+   "emoji": "⚽ 🤏 ⚽",
+   "clueAt": 235.27,
+   "count": 238.34,
+   "secs": 3,
+   "reveal": 241.34,
+   "fact": "It won the very first World Cup, in 1930.",
+   "answers": [
+    {
+     "code": "uy",
+     "name": "Uruguay",
+     "at": 241.3400000000001
+    }
+   ],
+   "factAt": 242.24
+  },
+  {
+   "kind": "round",
+   "start": 245.66,
+   "end": 257.38,
+   "level": 3,
+   "n": 22,
+   "letters": "LU",
+   "clue": "It's tiny, it's rich, and its buses and trains are free.",
+   "emoji": "💰 🚌 🚆",
+   "clueAt": 246.16,
+   "count": 250.16,
+   "secs": 3,
+   "reveal": 253.16,
+   "fact": "The last grand duchy in the world.",
+   "answers": [
+    {
+     "code": "lu",
+     "name": "Luxembourg",
+     "at": 253.1600000000001
+    }
+   ],
+   "factAt": 254.06
+  },
+  {
+   "kind": "round",
+   "start": 257.38,
+   "end": 265.93,
+   "level": 3,
+   "n": 23,
+   "letters": "SR",
+   "clue": "An island famous for its tea.",
+   "emoji": "🏝️ 🍵",
+   "clueAt": 257.88,
+   "count": 259.85,
+   "secs": 3,
+   "reveal": 262.85,
+   "fact": "It used to be called Ceylon.",
+   "answers": [
+    {
+     "code": "lk",
+     "name": "Sri Lanka",
+     "at": 262.8500000000001
+    }
+   ],
+   "factAt": 263.75
+  },
+  {
+   "kind": "round",
+   "start": 265.93,
+   "end": 276.35,
+   "level": 3,
+   "n": 24,
+   "letters": "ZI",
+   "clue": "It once printed a $100 trillion note.",
+   "emoji": "💵 🤯",
+   "clueAt": 266.43,
+   "count": 269.56,
+   "secs": 3,
+   "reveal": 272.56,
+   "fact": "That note was still worth very little.",
+   "answers": [
+    {
+     "code": "zw",
+     "name": "Zimbabwe",
+     "at": 272.56
+    }
+   ],
+   "factAt": 273.46
+  },
+  {
+   "kind": "round",
+   "start": 276.35,
+   "end": 286.0,
+   "level": 3,
+   "n": 25,
+   "letters": "AZ",
+   "clue": "Its capital city lies below sea level.",
+   "emoji": "🏙️ ⬇️ 🌊",
+   "clueAt": 276.85,
+   "count": 280.01,
+   "secs": 3,
+   "reveal": 283.01,
+   "fact": "That city is Baku.",
+   "answers": [
+    {
+     "code": "az",
+     "name": "Azerbaijan",
+     "at": 283.00999999999993
+    }
+   ],
+   "factAt": 283.91
+  },
+  {
+   "kind": "round",
+   "start": 286.0,
+   "end": 295.59,
+   "level": 3,
+   "n": 26,
+   "letters": "RW",
+   "clue": "You can meet wild mountain gorillas here.",
+   "emoji": "🦍 ⛰️ 🌿",
+   "clueAt": 286.5,
+   "count": 289.22,
+   "secs": 3,
+   "reveal": 292.22,
+   "fact": "The land of a thousand hills.",
+   "answers": [
+    {
+     "code": "rw",
+     "name": "Rwanda",
+     "at": 292.21999999999986
+    }
+   ],
+   "factAt": 293.12
+  },
+  {
+   "kind": "round",
+   "start": 295.59,
+   "end": 304.78,
+   "level": 3,
+   "n": 27,
+   "letters": "BH",
+   "clue": "This country has a dragon on its flag.",
+   "emoji": "🐉 🚩",
+   "clueAt": 296.09,
+   "count": 298.52,
+   "secs": 3,
+   "reveal": 301.52,
+   "fact": "It sits high in the Himalayas.",
+   "answers": [
+    {
+     "code": "bt",
+     "name": "Bhutan",
+     "at": 301.5199999999998
+    }
+   ],
+   "factAt": 302.42
+  },
+  {
+   "kind": "round",
+   "start": 304.78,
+   "end": 315.46,
+   "level": 3,
+   "n": 28,
+   "letters": "DJ",
+   "clue": "A tiny country where the Red Sea meets the Gulf of Aden.",
+   "emoji": "🌊 🤝 🌊",
+   "clueAt": 305.28,
+   "count": 308.49,
+   "secs": 3,
+   "reveal": 311.49,
+   "fact": "It has the lowest point in all of Africa.",
+   "answers": [
+    {
+     "code": "dj",
+     "name": "Djibouti",
+     "at": 311.4899999999997
+    }
+   ],
+   "factAt": 312.39
+  },
+  {
+   "kind": "round",
+   "start": 315.46,
+   "end": 326.33,
+   "level": 3,
+   "n": 29,
+   "letters": "KY",
+   "clue": "Out of A, E, I, O, and U, this name uses only one.",
+   "emoji": "🔤 ☝️",
+   "clueAt": 315.96,
+   "count": 320.38,
+   "secs": 3,
+   "reveal": 323.38,
+   "fact": "Good luck spelling that one!",
+   "answers": [
+    {
+     "code": "kg",
+     "name": "Kyrgyzstan",
+     "at": 323.3799999999997
+    }
+   ],
+   "factAt": 324.28
+  },
+  {
+   "kind": "round",
+   "start": 326.33,
+   "end": 336.59,
+   "level": 3,
+   "n": 30,
+   "letters": "KI",
+   "clue": "These islands lie in all four hemispheres.",
+   "emoji": "🏝️ 🧭 🌏",
+   "clueAt": 326.83,
+   "count": 329.96,
+   "secs": 3,
+   "reveal": 332.96,
+   "fact": "The people there say “Kiri-bass”.",
+   "answers": [
+    {
+     "code": "ki",
+     "name": "Kiribati",
+     "at": 332.9599999999996
+    }
+   ],
+   "factAt": 333.86
+  },
+  {
+   "kind": "message",
+   "start": 336.59,
+   "end": 340.41,
+   "marks": [
+    0.35
+   ],
+   "text": "Still here? Great!",
+   "sub": "Now it gets really difficult.",
+   "emoji": "💪"
+  },
+  {
+   "kind": "level",
+   "start": 340.41,
+   "end": 347.54,
+   "marks": [
+    0.35
+   ],
+   "level": 4
+  },
+  {
+   "kind": "round",
+   "start": 347.54,
+   "end": 356.23,
+   "level": 4,
+   "n": 31,
+   "letters": "AU",
+   "clue": "",
+   "emoji": "",
+   "clueAt": 348.04,
+   "count": 348.34,
+   "secs": 5,
+   "reveal": 353.34,
+   "fact": "",
+   "answers": [
+    {
+     "code": "au",
+     "name": "Australia",
+     "at": 353.43999999999977
+    },
+    {
+     "code": "at",
+     "name": "Austria",
+     "at": 354.9199999999998
+    }
+   ],
+   "factAt": 354.24
+  },
+  {
+   "kind": "round",
+   "start": 356.23,
+   "end": 364.79,
+   "level": 4,
+   "n": 32,
+   "letters": "JA",
+   "clue": "",
+   "emoji": "",
+   "clueAt": 356.73,
+   "count": 357.03,
+   "secs": 5,
+   "reveal": 362.03,
+   "fact": "",
+   "answers": [
+    {
+     "code": "jp",
+     "name": "Japan",
+     "at": 362.12999999999977
+    },
+    {
+     "code": "jm",
+     "name": "Jamaica",
+     "at": 362.9799999999997
+    }
+   ],
+   "factAt": 362.93
+  },
+  {
+   "kind": "round",
+   "start": 364.79,
+   "end": 373.3,
+   "level": 4,
+   "n": 33,
+   "letters": "PO",
+   "clue": "",
+   "emoji": "",
+   "clueAt": 365.29,
+   "count": 365.59,
+   "secs": 5,
+   "reveal": 370.59,
+   "fact": "",
+   "answers": [
+    {
+     "code": "pl",
+     "name": "Poland",
+     "at": 370.68999999999977
+    },
+    {
+     "code": "pt",
+     "name": "Portugal",
+     "at": 371.4899999999997
+    }
+   ],
+   "factAt": 371.49
+  },
+  {
+   "kind": "round",
+   "start": 373.3,
+   "end": 381.83,
+   "level": 4,
+   "n": 34,
+   "letters": "GE",
+   "clue": "",
+   "emoji": "",
+   "clueAt": 373.8,
+   "count": 374.1,
+   "secs": 5,
+   "reveal": 379.1,
+   "fact": "",
+   "answers": [
+    {
+     "code": "de",
+     "name": "Germany",
+     "at": 379.1999999999997
+    },
+    {
+     "code": "ge",
+     "name": "Georgia",
+     "at": 380.0399999999997
+    }
+   ],
+   "factAt": 380.0
+  },
+  {
+   "kind": "round",
+   "start": 381.83,
+   "end": 390.33,
+   "level": 4,
+   "n": 35,
+   "letters": "FI",
+   "clue": "",
+   "emoji": "",
+   "clueAt": 382.33,
+   "count": 382.63,
+   "secs": 5,
+   "reveal": 387.63,
+   "fact": "",
+   "answers": [
+    {
+     "code": "fi",
+     "name": "Finland",
+     "at": 387.7299999999997
+    },
+    {
+     "code": "fj",
+     "name": "Fiji",
+     "at": 388.6199999999996
+    }
+   ],
+   "factAt": 388.53
+  },
+  {
+   "kind": "message",
+   "start": 390.33,
+   "end": 393.87,
+   "marks": [
+    0.35
+   ],
+   "text": "5 down, 5 to go!",
+   "sub": "Are you still counting?",
+   "emoji": "✍️"
+  },
+  {
+   "kind": "round",
+   "start": 393.87,
+   "end": 405.64,
+   "level": 4,
+   "n": 36,
+   "letters": "SL",
+   "clue": "",
+   "emoji": "",
+   "clueAt": 394.37,
+   "count": 394.67,
+   "secs": 5,
+   "reveal": 399.67,
+   "fact": "People mix them up all the time.",
+   "answers": [
+    {
+     "code": "sk",
+     "name": "Slovakia",
+     "at": 399.76999999999964
+    },
+    {
+     "code": "si",
+     "name": "Slovenia",
+     "at": 400.70999999999964
+    }
+   ],
+   "factAt": 402.31
+  },
+  {
+   "kind": "round",
+   "start": 405.64,
+   "end": 414.52,
+   "level": 4,
+   "n": 37,
+   "letters": "AR",
+   "clue": "",
+   "emoji": "",
+   "clueAt": 406.14,
+   "count": 406.44,
+   "secs": 5,
+   "reveal": 411.44,
+   "fact": "",
+   "answers": [
+    {
+     "code": "ar",
+     "name": "Argentina",
+     "at": 411.5399999999996
+    },
+    {
+     "code": "am",
+     "name": "Armenia",
+     "at": 412.7199999999995
+    }
+   ],
+   "factAt": 412.34
+  },
+  {
+   "kind": "round",
+   "start": 414.52,
+   "end": 423.75,
+   "level": 4,
+   "n": 38,
+   "letters": "SI",
+   "clue": "",
+   "emoji": "",
+   "clueAt": 415.02,
+   "count": 415.32,
+   "secs": 5,
+   "reveal": 420.32,
+   "fact": "",
+   "answers": [
+    {
+     "code": "sg",
+     "name": "Singapore",
+     "at": 420.4199999999996
+    },
+    {
+     "code": "sl",
+     "name": "Sierra Leone",
+     "at": 421.4699999999996
+    }
+   ],
+   "factAt": 421.22
+  },
+  {
+   "kind": "round",
+   "start": 423.75,
+   "end": 432.18,
+   "level": 4,
+   "n": 39,
+   "letters": "LA",
+   "clue": "",
+   "emoji": "",
+   "clueAt": 424.25,
+   "count": 424.55,
+   "secs": 5,
+   "reveal": 429.55,
+   "fact": "",
+   "answers": [
+    {
+     "code": "la",
+     "name": "Laos",
+     "at": 429.6499999999996
+    },
+    {
+     "code": "lv",
+     "name": "Latvia",
+     "at": 430.48999999999944
+    }
+   ],
+   "factAt": 430.45
+  },
+  {
+   "kind": "round",
+   "start": 432.18,
+   "end": 441.89,
+   "level": 4,
+   "n": 40,
+   "letters": "SU",
+   "clue": "",
+   "emoji": "",
+   "clueAt": 432.68,
+   "count": 434.02,
+   "secs": 5,
+   "reveal": 439.02,
+   "fact": "",
+   "answers": [
+    {
+     "code": "sd",
+     "name": "Sudan",
+     "at": 439.11999999999955
+    },
+    {
+     "code": "sr",
+     "name": "Suriname",
+     "at": 440.0899999999995
+    }
+   ],
+   "factAt": 439.92
+  },
+  {
+   "kind": "scores",
+   "start": 441.89,
+   "end": 458.26,
+   "marks": [
+    0.35,
+    2.88,
+    6.66,
+    9.58,
+    12.55
+   ]
+  },
+  {
+   "kind": "bonus",
+   "start": 458.26,
+   "end": 471.13,
+   "marks": [
+    0.35,
+    2.42,
+    3.99,
+    7.65
+   ]
+  },
+  {
+   "kind": "end",
+   "start": 471.13,
+   "end": 485.16,
+   "marks": [
+    0.35
+   ]
+  }
+ ]
+}
