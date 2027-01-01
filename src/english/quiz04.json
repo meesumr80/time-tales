@@ -1,0 +1,1084 @@
+{
+ "duration": 539.265,
+ "scenes": [
+  {
+   "kind": "intro",
+   "start": 0.0,
+   "end": 19.405,
+   "marks": [
+    0.25,
+    5.632,
+    10.888,
+    17.299
+   ]
+  },
+  {
+   "kind": "level",
+   "start": 19.405,
+   "end": 23.039,
+   "marks": [
+    0.35
+   ],
+   "level": 1
+  },
+  {
+   "kind": "flag",
+   "start": 23.039,
+   "end": 30.188,
+   "count": 23.489,
+   "reveal": 26.489,
+   "secs": 3,
+   "level": 1,
+   "n": 1,
+   "k": 0,
+   "code": "us",
+   "name": "United States",
+   "fact": "50 stars for 50 states",
+   "like": []
+  },
+  {
+   "kind": "flag",
+   "start": 30.188,
+   "end": 37.033,
+   "count": 30.638,
+   "reveal": 33.638,
+   "secs": 3,
+   "level": 1,
+   "n": 2,
+   "k": 1,
+   "code": "ca",
+   "name": "Canada",
+   "fact": "The maple leaf has 11 points",
+   "like": []
+  },
+  {
+   "kind": "flag",
+   "start": 37.033,
+   "end": 42.383,
+   "count": 37.483,
+   "reveal": 40.483,
+   "secs": 3,
+   "level": 1,
+   "n": 3,
+   "k": 2,
+   "code": "jp",
+   "name": "Japan",
+   "fact": "",
+   "like": []
+  },
+  {
+   "kind": "flag",
+   "start": 42.383,
+   "end": 47.733,
+   "count": 42.833,
+   "reveal": 45.833,
+   "secs": 3,
+   "level": 1,
+   "n": 4,
+   "k": 3,
+   "code": "gb",
+   "name": "United Kingdom",
+   "fact": "",
+   "like": []
+  },
+  {
+   "kind": "flag",
+   "start": 47.733,
+   "end": 55.115,
+   "count": 48.183,
+   "reveal": 51.183,
+   "secs": 3,
+   "level": 1,
+   "n": 5,
+   "k": 4,
+   "code": "br",
+   "name": "Brazil",
+   "fact": "27 stars in the blue circle",
+   "like": []
+  },
+  {
+   "kind": "flag",
+   "start": 55.115,
+   "end": 60.465,
+   "count": 55.565,
+   "reveal": 58.565,
+   "secs": 3,
+   "level": 1,
+   "n": 6,
+   "k": 5,
+   "code": "fr",
+   "name": "France",
+   "fact": "",
+   "like": []
+  },
+  {
+   "kind": "flag",
+   "start": 60.465,
+   "end": 65.815,
+   "count": 60.915,
+   "reveal": 63.915,
+   "secs": 3,
+   "level": 1,
+   "n": 7,
+   "k": 6,
+   "code": "it",
+   "name": "Italy",
+   "fact": "",
+   "like": []
+  },
+  {
+   "kind": "flag",
+   "start": 65.815,
+   "end": 71.165,
+   "count": 66.265,
+   "reveal": 69.265,
+   "secs": 3,
+   "level": 1,
+   "n": 8,
+   "k": 7,
+   "code": "de",
+   "name": "Germany",
+   "fact": "",
+   "like": []
+  },
+  {
+   "kind": "flag",
+   "start": 71.165,
+   "end": 76.515,
+   "count": 71.615,
+   "reveal": 74.615,
+   "secs": 3,
+   "level": 1,
+   "n": 9,
+   "k": 8,
+   "code": "cn",
+   "name": "China",
+   "fact": "",
+   "like": []
+  },
+  {
+   "kind": "flag",
+   "start": 76.515,
+   "end": 83.458,
+   "count": 76.965,
+   "reveal": 79.965,
+   "secs": 3,
+   "level": 1,
+   "n": 10,
+   "k": 9,
+   "code": "mx",
+   "name": "Mexico",
+   "fact": "An eagle eating a snake",
+   "like": []
+  },
+  {
+   "kind": "flag",
+   "start": 83.458,
+   "end": 88.808,
+   "count": 83.908,
+   "reveal": 86.908,
+   "secs": 3,
+   "level": 1,
+   "n": 11,
+   "k": 10,
+   "code": "au",
+   "name": "Australia",
+   "fact": "",
+   "like": []
+  },
+  {
+   "kind": "flag",
+   "start": 88.808,
+   "end": 95.541,
+   "count": 89.258,
+   "reveal": 92.258,
+   "secs": 3,
+   "level": 1,
+   "n": 12,
+   "k": 11,
+   "code": "in",
+   "name": "India",
+   "fact": "The wheel has 24 spokes",
+   "like": []
+  },
+  {
+   "kind": "flag",
+   "start": 95.541,
+   "end": 100.891,
+   "count": 95.991,
+   "reveal": 98.991,
+   "secs": 3,
+   "level": 1,
+   "n": 13,
+   "k": 12,
+   "code": "es",
+   "name": "Spain",
+   "fact": "",
+   "like": []
+  },
+  {
+   "kind": "flag",
+   "start": 100.891,
+   "end": 106.241,
+   "count": 101.341,
+   "reveal": 104.341,
+   "secs": 3,
+   "level": 1,
+   "n": 14,
+   "k": 13,
+   "code": "kr",
+   "name": "South Korea",
+   "fact": "",
+   "like": []
+  },
+  {
+   "kind": "flag",
+   "start": 106.241,
+   "end": 113.664,
+   "count": 106.691,
+   "reveal": 109.691,
+   "secs": 3,
+   "level": 1,
+   "n": 15,
+   "k": 14,
+   "code": "ch",
+   "name": "Switzerland",
+   "fact": "Yes, the flag is a square",
+   "like": []
+  },
+  {
+   "kind": "message",
+   "start": 113.664,
+   "end": 117.966,
+   "marks": [
+    0.35
+   ],
+   "text": "15 down!",
+   "sub": "Don't celebrate yet.",
+   "emoji": "🎉"
+  },
+  {
+   "kind": "level",
+   "start": 117.966,
+   "end": 120.177,
+   "marks": [
+    0.35
+   ],
+   "level": 2
+  },
+  {
+   "kind": "flag",
+   "start": 120.177,
+   "end": 125.527,
+   "count": 120.627,
+   "reveal": 123.627,
+   "secs": 3,
+   "level": 2,
+   "n": 16,
+   "k": 0,
+   "code": "se",
+   "name": "Sweden",
+   "fact": "",
+   "like": []
+  },
+  {
+   "kind": "flag",
+   "start": 125.527,
+   "end": 132.36,
+   "count": 125.977,
+   "reveal": 128.977,
+   "secs": 3,
+   "level": 2,
+   "n": 17,
+   "k": 1,
+   "code": "ar",
+   "name": "Argentina",
+   "fact": "The sun has a face",
+   "like": []
+  },
+  {
+   "kind": "flag",
+   "start": 132.36,
+   "end": 138.563,
+   "count": 132.81,
+   "reveal": 135.81,
+   "secs": 3,
+   "level": 2,
+   "n": 18,
+   "k": 2,
+   "code": "gr",
+   "name": "Greece",
+   "fact": "9 stripes",
+   "like": []
+  },
+  {
+   "kind": "flag",
+   "start": 138.563,
+   "end": 143.913,
+   "count": 139.013,
+   "reveal": 142.013,
+   "secs": 3,
+   "level": 2,
+   "n": 19,
+   "k": 3,
+   "code": "tr",
+   "name": "Turkey",
+   "fact": "",
+   "like": []
+  },
+  {
+   "kind": "flag",
+   "start": 143.913,
+   "end": 151.266,
+   "count": 144.363,
+   "reveal": 147.363,
+   "secs": 3,
+   "level": 2,
+   "n": 20,
+   "k": 4,
+   "code": "jm",
+   "name": "Jamaica",
+   "fact": "No red, no white, no blue",
+   "like": []
+  },
+  {
+   "kind": "flag",
+   "start": 151.266,
+   "end": 156.616,
+   "count": 151.716,
+   "reveal": 154.716,
+   "secs": 3,
+   "level": 2,
+   "n": 21,
+   "k": 5,
+   "code": "ie",
+   "name": "Ireland",
+   "fact": "",
+   "like": []
+  },
+  {
+   "kind": "flag",
+   "start": 156.616,
+   "end": 161.966,
+   "count": 157.066,
+   "reveal": 160.066,
+   "secs": 3,
+   "level": 2,
+   "n": 22,
+   "k": 6,
+   "code": "pt",
+   "name": "Portugal",
+   "fact": "",
+   "like": []
+  },
+  {
+   "kind": "flag",
+   "start": 161.966,
+   "end": 169.23,
+   "count": 162.416,
+   "reveal": 165.416,
+   "secs": 3,
+   "level": 2,
+   "n": 23,
+   "k": 7,
+   "code": "za",
+   "name": "South Africa",
+   "fact": "6 colors in one flag",
+   "like": []
+  },
+  {
+   "kind": "flag",
+   "start": 169.23,
+   "end": 176.507,
+   "count": 169.68,
+   "reveal": 172.68,
+   "secs": 3,
+   "level": 2,
+   "n": 24,
+   "k": 8,
+   "code": "ua",
+   "name": "Ukraine",
+   "fact": "Blue sky over yellow wheat fields",
+   "like": []
+  },
+  {
+   "kind": "flag",
+   "start": 176.507,
+   "end": 181.857,
+   "count": 176.957,
+   "reveal": 179.957,
+   "secs": 3,
+   "level": 2,
+   "n": 25,
+   "k": 9,
+   "code": "vn",
+   "name": "Vietnam",
+   "fact": "",
+   "like": []
+  },
+  {
+   "kind": "flag",
+   "start": 181.857,
+   "end": 189.26,
+   "count": 182.307,
+   "reveal": 185.307,
+   "secs": 3,
+   "level": 2,
+   "n": 26,
+   "k": 10,
+   "code": "sa",
+   "name": "Saudi Arabia",
+   "fact": "Never flown at half-mast",
+   "like": []
+  },
+  {
+   "kind": "flag",
+   "start": 189.26,
+   "end": 195.46,
+   "count": 189.71,
+   "reveal": 192.71,
+   "secs": 3,
+   "level": 2,
+   "n": 27,
+   "k": 11,
+   "code": "nl",
+   "name": "Netherlands",
+   "fact": "Remember this one!",
+   "like": []
+  },
+  {
+   "kind": "flag",
+   "start": 195.46,
+   "end": 203.693,
+   "count": 195.91,
+   "reveal": 198.91,
+   "secs": 3,
+   "level": 2,
+   "n": 28,
+   "k": 12,
+   "code": "np",
+   "name": "Nepal",
+   "fact": "The only one that isn't a rectangle or a square",
+   "like": []
+  },
+  {
+   "kind": "flag",
+   "start": 203.693,
+   "end": 209.043,
+   "count": 204.143,
+   "reveal": 207.143,
+   "secs": 3,
+   "level": 2,
+   "n": 29,
+   "k": 13,
+   "code": "no",
+   "name": "Norway",
+   "fact": "",
+   "like": []
+  },
+  {
+   "kind": "flag",
+   "start": 209.043,
+   "end": 216.762,
+   "count": 209.493,
+   "reveal": 212.493,
+   "secs": 3,
+   "level": 2,
+   "n": 30,
+   "k": 14,
+   "code": "nz",
+   "name": "New Zealand",
+   "fact": "Look for the red stars",
+   "like": [
+    [
+     "au",
+     "Australia"
+    ]
+   ]
+  },
+  {
+   "kind": "subscribe",
+   "start": 216.762,
+   "end": 221.614,
+   "marks": [
+    0.35
+   ]
+  },
+  {
+   "kind": "level",
+   "start": 221.614,
+   "end": 226.995,
+   "marks": [
+    0.35
+   ],
+   "level": 3
+  },
+  {
+   "kind": "flag",
+   "start": 226.995,
+   "end": 235.92,
+   "count": 227.445,
+   "reveal": 231.445,
+   "secs": 4,
+   "level": 3,
+   "n": 31,
+   "k": 0,
+   "code": "pl",
+   "name": "Poland",
+   "fact": "Upside down, it's another country",
+   "like": [
+    [
+     "id",
+     "Indonesia"
+    ],
+    [
+     "mc",
+     "Monaco"
+    ]
+   ]
+  },
+  {
+   "kind": "flag",
+   "start": 235.92,
+   "end": 242.97,
+   "count": 236.37,
+   "reveal": 240.37,
+   "secs": 4,
+   "level": 3,
+   "n": 32,
+   "k": 1,
+   "code": "cl",
+   "name": "Chile",
+   "fact": "Sorry, Texas!",
+   "like": []
+  },
+  {
+   "kind": "flag",
+   "start": 242.97,
+   "end": 251.398,
+   "count": 243.42,
+   "reveal": 247.42,
+   "secs": 4,
+   "level": 3,
+   "n": 33,
+   "k": 2,
+   "code": "is",
+   "name": "Iceland",
+   "fact": "Swap red and blue, and it's Norway",
+   "like": [
+    [
+     "no",
+     "Norway"
+    ]
+   ]
+  },
+  {
+   "kind": "flag",
+   "start": 251.398,
+   "end": 259.77,
+   "count": 251.848,
+   "reveal": 255.848,
+   "secs": 4,
+   "level": 3,
+   "n": 34,
+   "k": 3,
+   "code": "cu",
+   "name": "Cuba",
+   "fact": "Swap red and blue, and it's Puerto Rico",
+   "like": [
+    [
+     "pr",
+     "Puerto Rico"
+    ]
+   ]
+  },
+  {
+   "kind": "flag",
+   "start": 259.77,
+   "end": 267.713,
+   "count": 260.22,
+   "reveal": 264.22,
+   "secs": 4,
+   "level": 3,
+   "n": 35,
+   "k": 4,
+   "code": "hu",
+   "name": "Hungary",
+   "fact": "The colors of Italy, lying down",
+   "like": [
+    [
+     "it",
+     "Italy"
+    ]
+   ]
+  },
+  {
+   "kind": "flag",
+   "start": 267.713,
+   "end": 275.706,
+   "count": 268.163,
+   "reveal": 272.163,
+   "secs": 4,
+   "level": 3,
+   "n": 36,
+   "k": 5,
+   "code": "ci",
+   "name": "Ivory Coast",
+   "fact": "Ireland in reverse",
+   "like": [
+    [
+     "ie",
+     "Ireland"
+    ]
+   ]
+  },
+  {
+   "kind": "flag",
+   "start": 275.706,
+   "end": 283.823,
+   "count": 276.156,
+   "reveal": 280.156,
+   "secs": 4,
+   "level": 3,
+   "n": 37,
+   "k": 6,
+   "code": "at",
+   "name": "Austria",
+   "fact": "Latvia's red is much darker",
+   "like": [
+    [
+     "lv",
+     "Latvia"
+    ]
+   ]
+  },
+  {
+   "kind": "flag",
+   "start": 283.823,
+   "end": 292.158,
+   "count": 284.273,
+   "reveal": 288.273,
+   "secs": 4,
+   "level": 3,
+   "n": 38,
+   "k": 7,
+   "code": "lu",
+   "name": "Luxembourg",
+   "fact": "The Netherlands has a darker blue",
+   "like": [
+    [
+     "nl",
+     "Netherlands"
+    ]
+   ]
+  },
+  {
+   "kind": "flag",
+   "start": 292.158,
+   "end": 298.508,
+   "count": 292.608,
+   "reveal": 296.608,
+   "secs": 4,
+   "level": 3,
+   "n": 39,
+   "k": 8,
+   "code": "co",
+   "name": "Colombia",
+   "fact": "",
+   "like": []
+  },
+  {
+   "kind": "flag",
+   "start": 298.508,
+   "end": 306.718,
+   "count": 298.958,
+   "reveal": 302.958,
+   "secs": 4,
+   "level": 3,
+   "n": 40,
+   "k": 9,
+   "code": "ec",
+   "name": "Ecuador",
+   "fact": "Look for the coat of arms",
+   "like": [
+    [
+     "co",
+     "Colombia"
+    ]
+   ]
+  },
+  {
+   "kind": "flag",
+   "start": 306.718,
+   "end": 315.144,
+   "count": 307.168,
+   "reveal": 311.168,
+   "secs": 4,
+   "level": 3,
+   "n": 41,
+   "k": 10,
+   "code": "bd",
+   "name": "Bangladesh",
+   "fact": "Not Japan, and not Palau",
+   "like": [
+    [
+     "jp",
+     "Japan"
+    ],
+    [
+     "pw",
+     "Palau"
+    ]
+   ]
+  },
+  {
+   "kind": "flag",
+   "start": 315.144,
+   "end": 323.507,
+   "count": 315.594,
+   "reveal": 319.594,
+   "secs": 4,
+   "level": 3,
+   "n": 42,
+   "k": 11,
+   "code": "qa",
+   "name": "Qatar",
+   "fact": "Bahrain's flag is bright red",
+   "like": [
+    [
+     "bh",
+     "Bahrain"
+    ]
+   ]
+  },
+  {
+   "kind": "flag",
+   "start": 323.507,
+   "end": 332.169,
+   "count": 323.957,
+   "reveal": 327.957,
+   "secs": 4,
+   "level": 3,
+   "n": 43,
+   "k": 12,
+   "code": "sk",
+   "name": "Slovakia",
+   "fact": "Look for the double cross",
+   "like": [
+    [
+     "si",
+     "Slovenia"
+    ]
+   ]
+  },
+  {
+   "kind": "flag",
+   "start": 332.169,
+   "end": 340.164,
+   "count": 332.619,
+   "reveal": 336.619,
+   "secs": 4,
+   "level": 3,
+   "n": 44,
+   "k": 13,
+   "code": "ml",
+   "name": "Mali",
+   "fact": "With a green star, it's Senegal",
+   "like": [
+    [
+     "sn",
+     "Senegal"
+    ]
+   ]
+  },
+  {
+   "kind": "flag",
+   "start": 340.164,
+   "end": 348.754,
+   "count": 340.614,
+   "reveal": 344.614,
+   "secs": 4,
+   "level": 3,
+   "n": 45,
+   "k": 14,
+   "code": "hn",
+   "name": "Honduras",
+   "fact": "5 stars and 2 blue stripes",
+   "like": []
+  },
+  {
+   "kind": "message",
+   "start": 348.754,
+   "end": 353.192,
+   "marks": [
+    0.35
+   ],
+   "text": "Still here?",
+   "sub": "Almost nobody knows the next ones.",
+   "emoji": "💪"
+  },
+  {
+   "kind": "level",
+   "start": 353.192,
+   "end": 357.305,
+   "marks": [
+    0.35
+   ],
+   "level": 4
+  },
+  {
+   "kind": "flag",
+   "start": 357.305,
+   "end": 366.15,
+   "count": 357.755,
+   "reveal": 362.755,
+   "secs": 5,
+   "level": 4,
+   "n": 46,
+   "k": 0,
+   "code": "lk",
+   "name": "Sri Lanka",
+   "fact": "A lion holding a sword",
+   "like": []
+  },
+  {
+   "kind": "flag",
+   "start": 366.15,
+   "end": 375.206,
+   "count": 366.6,
+   "reveal": 371.6,
+   "secs": 5,
+   "level": 4,
+   "n": 47,
+   "k": 1,
+   "code": "bt",
+   "name": "Bhutan",
+   "fact": "The land of the thunder dragon",
+   "like": []
+  },
+  {
+   "kind": "flag",
+   "start": 375.206,
+   "end": 384.021,
+   "count": 375.656,
+   "reveal": 380.656,
+   "secs": 5,
+   "level": 4,
+   "n": 48,
+   "k": 2,
+   "code": "pg",
+   "name": "Papua New Guinea",
+   "fact": "A bird of paradise",
+   "like": []
+  },
+  {
+   "kind": "flag",
+   "start": 384.021,
+   "end": 393.119,
+   "count": 384.471,
+   "reveal": 389.471,
+   "secs": 5,
+   "level": 4,
+   "n": 49,
+   "k": 3,
+   "code": "mz",
+   "name": "Mozambique",
+   "fact": "Yes, that's a rifle",
+   "like": []
+  },
+  {
+   "kind": "flag",
+   "start": 393.119,
+   "end": 400.469,
+   "count": 393.569,
+   "reveal": 398.569,
+   "secs": 5,
+   "level": 4,
+   "n": 50,
+   "k": 4,
+   "code": "sc",
+   "name": "Seychelles",
+   "fact": "",
+   "like": []
+  },
+  {
+   "kind": "flag",
+   "start": 400.469,
+   "end": 409.425,
+   "count": 400.919,
+   "reveal": 405.919,
+   "secs": 5,
+   "level": 4,
+   "n": 51,
+   "k": 5,
+   "code": "ki",
+   "name": "Kiribati",
+   "fact": "A bird flying over the ocean",
+   "like": []
+  },
+  {
+   "kind": "flag",
+   "start": 409.425,
+   "end": 417.651,
+   "count": 409.875,
+   "reveal": 414.875,
+   "secs": 5,
+   "level": 4,
+   "n": 52,
+   "k": 6,
+   "code": "ls",
+   "name": "Lesotho",
+   "fact": "A traditional hat",
+   "like": []
+  },
+  {
+   "kind": "flag",
+   "start": 417.651,
+   "end": 426.844,
+   "count": 418.101,
+   "reveal": 423.101,
+   "secs": 5,
+   "level": 4,
+   "n": 53,
+   "k": 7,
+   "code": "bz",
+   "name": "Belize",
+   "fact": "Two men standing under a tree",
+   "like": []
+  },
+  {
+   "kind": "flag",
+   "start": 426.844,
+   "end": 435.788,
+   "count": 427.294,
+   "reveal": 432.294,
+   "secs": 5,
+   "level": 4,
+   "n": 54,
+   "k": 8,
+   "code": "kg",
+   "name": "Kyrgyzstan",
+   "fact": "The middle shows the roof of a yurt",
+   "like": []
+  },
+  {
+   "kind": "flag",
+   "start": 435.788,
+   "end": 444.626,
+   "count": 436.238,
+   "reveal": 441.238,
+   "secs": 5,
+   "level": 4,
+   "n": 55,
+   "k": 9,
+   "code": "tm",
+   "name": "Turkmenistan",
+   "fact": "Real carpet patterns",
+   "like": []
+  },
+  {
+   "kind": "flag",
+   "start": 444.626,
+   "end": 453.368,
+   "count": 445.076,
+   "reveal": 450.076,
+   "secs": 5,
+   "level": 4,
+   "n": 56,
+   "k": 10,
+   "code": "sz",
+   "name": "Eswatini",
+   "fact": "A shield and two spears",
+   "like": []
+  },
+  {
+   "kind": "flag",
+   "start": 453.368,
+   "end": 461.996,
+   "count": 453.818,
+   "reveal": 458.818,
+   "secs": 5,
+   "level": 4,
+   "n": 57,
+   "k": 11,
+   "code": "vu",
+   "name": "Vanuatu",
+   "fact": "A pig's tusk",
+   "like": []
+  },
+  {
+   "kind": "flag",
+   "start": 461.996,
+   "end": 473.653,
+   "count": 462.446,
+   "reveal": 467.446,
+   "secs": 5,
+   "level": 4,
+   "n": 58,
+   "k": 12,
+   "code": "nr",
+   "name": "Nauru",
+   "fact": "The star is just below the line, like Nauru below the equator",
+   "like": []
+  },
+  {
+   "kind": "flag",
+   "start": 473.653,
+   "end": 484.155,
+   "count": 474.103,
+   "reveal": 479.103,
+   "secs": 5,
+   "level": 4,
+   "n": 59,
+   "k": 13,
+   "code": "km",
+   "name": "Comoros",
+   "fact": "4 stripes and 4 stars for 4 islands",
+   "like": []
+  },
+  {
+   "kind": "flag",
+   "start": 484.155,
+   "end": 494.252,
+   "count": 484.605,
+   "reveal": 489.605,
+   "secs": 5,
+   "level": 4,
+   "n": 60,
+   "k": 14,
+   "code": "dm",
+   "name": "Dominica",
+   "fact": "A purple parrot: very rare on a flag",
+   "like": []
+  },
+  {
+   "kind": "scores",
+   "start": 494.252,
+   "end": 509.738,
+   "marks": [
+    0.35,
+    3.197,
+    7.135,
+    9.817,
+    12.224
+   ]
+  },
+  {
+   "kind": "bonus",
+   "start": 509.738,
+   "end": 524.745,
+   "marks": [
+    0.35,
+    9.468
+   ]
+  },
+  {
+   "kind": "end",
+   "start": 524.745,
+   "end": 539.265,
+   "marks": [
+    0.35
+   ]
+  }
+ ]
+}

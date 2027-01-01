@@ -8,13 +8,15 @@ import { pathToFileURL } from "node:url";
 const req = createRequire(path.join(path.resolve(process.argv[3]), "x.js"));
 const d3 = await import(pathToFileURL(req.resolve("d3-geo")).href);
 export const W = 800, H = 560;
-const codes = "fr es mx it eg th cu ru is ua vn pe ke ph hu jo hr ug ro et uy lu lk zw az rw bt dj kg ki au at jp jm pl pt de ge fi fj sk si ar am sg sl la lv sd sr".split(" ");
+// Optional: [out file] [codes separated by commas]
+const outFile = process.argv[4] ?? "src/english/maps.json";
+const codes = process.argv[5]?.split(",") ?? "fr es mx it eg th cu ru is ua vn pe ke ph hu jo hr ug ro et uy lu lk zw az rw bt dj kg ki au at jp jm pl pt de ge fi fj sk si ar am sg sl la lv sd sr".split(" ");
 const feats = JSON.parse(readFileSync(process.argv[2])).features.filter((f) => f.geometry);
 for (const f of feats) if (d3.geoArea(f) > 2 * Math.PI) throw new Error("winding " + f.properties.ADMIN);
 // Overseas parts would zoom the map out, so these are framed on the mainland
-const MAIN = new Set(["fr", "es", "pt"]);
+const MAIN = new Set(["fr", "es", "pt", "nl", "ec", "au"]);
 // [centre longitude, latitude, visible height in degrees]
-const FIXED = { rw: [30, -4, 42], bt: [89, 24, 40], ug: [34, 0, 40], kg: [73, 40, 46], ki: [-172, 0, 62], ru: [98, 62, 68], fj: [178, -17.8, 26] };
+const FIXED = { rw: [30, -4, 42], bt: [89, 24, 40], ug: [34, 0, 40], kg: [73, 40, 46], ki: [-172, 0, 62], ru: [98, 62, 68], fj: [178, -17.8, 26], us: [-100, 45, 62], no: [14, 64, 30], nz: [172, -41, 26], cl: [-70, -37, 56], ec: [-78.5, -1.5, 22], km: [44, -13, 24], sc: [52, -6, 34], nr: [166, -3, 34], vu: [167.5, -16.5, 30], dm: [-61.4, 15.4, 12] };
 const thin = (d) =>
   d.split(/(?=M)/).map((ring) => {
     const pts = ring.slice(1).replace(/Z$/, "").split("L").map((p) => p.split(",").map(Number));
@@ -58,8 +60,8 @@ for (const code of codes) {
   maps[code] = {
     land: feats.filter((x) => x !== f).map((x) => p(x)).filter(Boolean).map(thin).join(""),
     shape: thin(p(f)),
-    ring: size < 90 || ["ki", "bt"].includes(code) ? (code === "ki" ? [400, 280, 235] : [Math.round((b[0][0] + b[1][0]) / 2), Math.round((b[0][1] + b[1][1]) / 2), 70]) : null,
+    ring: size < 90 || ["ki", "bt", "sc", "vu", "km"].includes(code) ? (code === "ki" ? [400, 280, 235] : code === "sc" ? [...pr([55.5, -4.6]).map(Math.round), 55] : [Math.round((b[0][0] + b[1][0]) / 2), Math.round((b[0][1] + b[1][1]) / 2), 70]) : null,
   };
 }
-writeFileSync("src/english/maps.json", JSON.stringify(maps));
+writeFileSync(outFile, JSON.stringify(maps));
 console.log(Object.entries(maps).map(([k, m]) => `${k}:${Math.round(m.land.length / 1024)}k/${Math.round(m.shape.length / 1024)}k${m.ring ? "*" : ""}`).join(" "));

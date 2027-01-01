@@ -86,7 +86,7 @@ const TopBar: React.FC<{ r: Round }> = ({ r }) => {
 };
 
 /** One tile per letter: empty first, then the first letter, then the whole name */
-const HintTiles: React.FC<{
+export const HintTiles: React.FC<{
   t: number;
   word: string;
   at: number;

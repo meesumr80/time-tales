@@ -3,10 +3,8 @@ import { AbsoluteFill, Img, staticFile } from "remotion";
 import maps from "./maps.json";
 import { CREAM, NAVY, YELLOW, body, display, emojiFont, pop } from "./theme";
 
-const MAPS = maps as unknown as Record<
-  string,
-  { land: string; shape: string; ring: number[] | null }
->;
+export type Locator = { land: string; shape: string; ring: number[] | null };
+const MAPS = maps as unknown as Record<string, Locator>;
 
 /** Moving stripes and dots in the level colour */
 export const Background: React.FC<{
@@ -132,11 +130,12 @@ export const Tiles: React.FC<{
   </div>
 );
 
-export const FlagPic: React.FC<{ code: string; w: number; h: number }> = ({
-  code,
-  w,
-  h,
-}) => (
+export const FlagPic: React.FC<{
+  code: string;
+  w: number;
+  h: number;
+  folder?: string;
+}> = ({ code, w, h, folder = "quiz01" }) => (
   <div
     style={{
       width: w,
@@ -147,7 +146,7 @@ export const FlagPic: React.FC<{ code: string; w: number; h: number }> = ({
     }}
   >
     <Img
-      src={staticFile(`quiz01/flags/${code}.svg`)}
+      src={staticFile(`${folder}/flags/${code}.svg`)}
       style={{
         maxWidth: "100%",
         maxHeight: "100%",
@@ -173,8 +172,9 @@ export const MapPic: React.FC<{
   color: string;
   t: number;
   at: number;
-}> = ({ code, w, color, t, at }) => {
-  const m = MAPS[code];
+  from?: Record<string, Locator>;
+}> = ({ code, w, color, t, at, from = MAPS }) => {
+  const m = from[code];
   const p = (t - at) % 1.2;
   return (
     <div
