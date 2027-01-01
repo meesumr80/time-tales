@@ -1,0 +1,1713 @@
+{
+ "duration": 896.25,
+ "scenes": [
+  {
+   "kind": "intro",
+   "start": 0.0,
+   "end": 20.958,
+   "marks": [
+    0.25,
+    4.838,
+    12.234,
+    18.914
+   ]
+  },
+  {
+   "kind": "level",
+   "start": 20.958,
+   "end": 23.196,
+   "marks": [
+    0.35
+   ],
+   "level": 1
+  },
+  {
+   "kind": "clue",
+   "start": 23.196,
+   "end": 38.644,
+   "count": 33.344,
+   "reveal": 36.344,
+   "level": 1,
+   "n": 1,
+   "k": 0,
+   "of": 12,
+   "state": "Texas",
+   "clues": [
+    [
+     "I was once my own country",
+     23.596,
+     25.5,
+     "🤠"
+    ],
+    [
+     "There's one single star on my flag",
+     27.5,
+     29.63,
+     "⭐"
+    ],
+    [
+     "Houston and Dallas are here",
+     31.63,
+     33.194,
+     "🏙️"
+    ]
+   ]
+  },
+  {
+   "kind": "clue",
+   "start": 38.644,
+   "end": 53.935,
+   "count": 48.635,
+   "reveal": 51.635,
+   "level": 1,
+   "n": 2,
+   "k": 1,
+   "of": 12,
+   "state": "Florida",
+   "clues": [
+    [
+     "Alligators and crocodiles both live here",
+     39.044,
+     41.182,
+     "🐊"
+    ],
+    [
+     "Rockets to the Moon took off from my coast",
+     43.182,
+     45.393,
+     "🚀"
+    ],
+    [
+     "Disney World is here",
+     47.393,
+     48.485,
+     "🏰"
+    ]
+   ]
+  },
+  {
+   "kind": "clue",
+   "start": 53.935,
+   "end": 68.983,
+   "count": 63.683,
+   "reveal": 66.683,
+   "level": 1,
+   "n": 3,
+   "k": 2,
+   "of": 12,
+   "state": "California",
+   "clues": [
+    [
+     "The lowest point in North America is here",
+     54.335,
+     56.612,
+     "📉"
+    ],
+    [
+     "The tallest trees in the world grow here",
+     58.612,
+     60.405,
+     "🌲"
+    ],
+    [
+     "Hollywood is here",
+     62.405,
+     63.533,
+     "🎬"
+    ]
+   ]
+  },
+  {
+   "kind": "clue",
+   "start": 68.983,
+   "end": 84.501,
+   "count": 79.201,
+   "reveal": 82.201,
+   "level": 1,
+   "n": 4,
+   "k": 3,
+   "of": 12,
+   "state": "Arizona",
+   "clues": [
+    [
+     "Most of me never changes the clocks",
+     69.383,
+     71.367,
+     "🕰️"
+    ],
+    [
+     "The giant saguaro cactus grows here",
+     73.367,
+     75.464,
+     "🌵"
+    ],
+    [
+     "I have the Grand Canyon",
+     77.464,
+     79.051,
+     "🏜️"
+    ]
+   ]
+  },
+  {
+   "kind": "clue",
+   "start": 84.501,
+   "end": 99.949,
+   "count": 94.649,
+   "reveal": 97.649,
+   "level": 1,
+   "n": 5,
+   "k": 4,
+   "of": 12,
+   "state": "Hawaii",
+   "clues": [
+    [
+     "My native alphabet has only 13 letters",
+     84.901,
+     87.735,
+     "🔤"
+    ],
+    [
+     "Pearl Harbor is here",
+     89.735,
+     90.844,
+     "⚓"
+    ],
+    [
+     "I'm made entirely of islands",
+     92.844,
+     94.499,
+     "🏝️"
+    ]
+   ]
+  },
+  {
+   "kind": "clue",
+   "start": 99.949,
+   "end": 116.898,
+   "count": 111.598,
+   "reveal": 114.598,
+   "level": 1,
+   "n": 6,
+   "k": 5,
+   "of": 12,
+   "state": "New York",
+   "clues": [
+    [
+     "I share a famous waterfall with Canada",
+     100.349,
+     102.765,
+     "💦"
+    ],
+    [
+     "My biggest city was once called New Amsterdam",
+     104.765,
+     107.367,
+     "🏙️"
+    ],
+    [
+     "Broadway and Times Square are here",
+     109.367,
+     111.448,
+     "🎭"
+    ]
+   ]
+  },
+  {
+   "kind": "clue",
+   "start": 116.898,
+   "end": 131.111,
+   "count": 125.811,
+   "reveal": 128.811,
+   "level": 1,
+   "n": 7,
+   "k": 6,
+   "of": 12,
+   "state": "Nevada",
+   "clues": [
+    [
+     "I'm the driest state of all",
+     117.298,
+     119.115,
+     "☀️"
+    ],
+    [
+     "Hoover Dam stands on my border",
+     121.115,
+     122.627,
+     "🌊"
+    ],
+    [
+     "Las Vegas is here",
+     124.627,
+     125.661,
+     "🎰"
+    ]
+   ]
+  },
+  {
+   "kind": "clue",
+   "start": 131.111,
+   "end": 146.775,
+   "count": 141.475,
+   "reveal": 144.475,
+   "level": 1,
+   "n": 8,
+   "k": 7,
+   "of": 12,
+   "state": "Alaska",
+   "clues": [
+    [
+     "America bought me for about 2 cents an acre",
+     131.511,
+     133.9,
+     "💰"
+    ],
+    [
+     "I have the highest mountain in North America",
+     135.9,
+     138.1,
+     "🏔️"
+    ],
+    [
+     "I'm the biggest state of all",
+     140.1,
+     141.325,
+     "📏"
+    ]
+   ]
+  },
+  {
+   "kind": "clue",
+   "start": 146.775,
+   "end": 161.514,
+   "count": 156.214,
+   "reveal": 159.214,
+   "level": 1,
+   "n": 9,
+   "k": 8,
+   "of": 12,
+   "state": "Louisiana",
+   "clues": [
+    [
+     "I have parishes instead of counties",
+     147.175,
+     149.094,
+     "⛪"
+    ],
+    [
+     "Jazz was born here",
+     151.094,
+     152.371,
+     "🎷"
+    ],
+    [
+     "Mardi Gras is my biggest party",
+     154.371,
+     156.064,
+     "🎉"
+    ]
+   ]
+  },
+  {
+   "kind": "clue",
+   "start": 161.514,
+   "end": 176.393,
+   "count": 171.093,
+   "reveal": 174.093,
+   "level": 1,
+   "n": 10,
+   "k": 9,
+   "of": 12,
+   "state": "Georgia",
+   "clues": [
+    [
+     "Martin Luther King Jr. was born here",
+     161.914,
+     163.988,
+     "✊"
+    ],
+    [
+     "I'm famous for my peaches",
+     165.988,
+     167.106,
+     "🍑"
+    ],
+    [
+     "Atlanta is my biggest city",
+     169.106,
+     170.943,
+     "✈️"
+    ]
+   ]
+  },
+  {
+   "kind": "clue",
+   "start": 176.393,
+   "end": 192.396,
+   "count": 187.096,
+   "reveal": 190.096,
+   "level": 1,
+   "n": 11,
+   "k": 10,
+   "of": 12,
+   "state": "Washington",
+   "clues": [
+    [
+     "I grow more apples than any other state",
+     176.793,
+     179.342,
+     "🍎"
+    ],
+    [
+     "Amazon and Starbucks both started here",
+     181.342,
+     183.273,
+     "☕"
+    ],
+    [
+     "I'm named after the first president",
+     185.273,
+     186.946,
+     "🎩"
+    ]
+   ]
+  },
+  {
+   "kind": "clue",
+   "start": 192.396,
+   "end": 206.636,
+   "count": 201.336,
+   "reveal": 204.336,
+   "level": 1,
+   "n": 12,
+   "k": 11,
+   "of": 12,
+   "state": "Tennessee",
+   "clues": [
+    [
+     "Eight other states touch my borders",
+     192.796,
+     194.286,
+     "🧩"
+    ],
+    [
+     "Dolly Parton was born here",
+     196.286,
+     197.496,
+     "🎤"
+    ],
+    [
+     "Elvis lived here, at Graceland",
+     199.496,
+     201.186,
+     "🕺"
+    ]
+   ]
+  },
+  {
+   "kind": "message",
+   "start": 206.636,
+   "end": 209.712,
+   "marks": [
+    0.35
+   ],
+   "text": "12 down!",
+   "sub": "How many points do you have?",
+   "emoji": "🎉"
+  },
+  {
+   "kind": "level",
+   "start": 209.712,
+   "end": 212.626,
+   "marks": [
+    0.35
+   ],
+   "level": 2
+  },
+  {
+   "kind": "clue",
+   "start": 212.626,
+   "end": 232.063,
+   "count": 226.763,
+   "reveal": 229.763,
+   "level": 2,
+   "n": 13,
+   "k": 0,
+   "of": 13,
+   "state": "Colorado",
+   "clues": [
+    [
+     "I won the Winter Olympics, and then said no",
+     213.026,
+     216.579,
+     "🏅"
+    ],
+    [
+     "More than 50 of my mountains are over 14,000 feet",
+     218.579,
+     222.69,
+     "🏔️"
+    ],
+    [
+     "Denver is my biggest city",
+     224.69,
+     226.613,
+     "🏙️"
+    ]
+   ]
+  },
+  {
+   "kind": "clue",
+   "start": 232.063,
+   "end": 249.729,
+   "count": 244.429,
+   "reveal": 247.429,
+   "level": 2,
+   "n": 14,
+   "k": 1,
+   "of": 13,
+   "state": "Illinois",
+   "clues": [
+    [
+     "Abraham Lincoln lived here before he became president",
+     232.463,
+     235.501,
+     "🎩"
+    ],
+    [
+     "The first skyscraper was built here",
+     237.501,
+     239.441,
+     "🏢"
+    ],
+    [
+     "My biggest city is called the Windy City",
+     241.441,
+     244.279,
+     "💨"
+    ]
+   ]
+  },
+  {
+   "kind": "clue",
+   "start": 249.729,
+   "end": 264.39,
+   "count": 259.09,
+   "reveal": 262.09,
+   "level": 2,
+   "n": 15,
+   "k": 2,
+   "of": 13,
+   "state": "Massachusetts",
+   "clues": [
+    [
+     "Basketball was invented here",
+     250.129,
+     251.604,
+     "🏀"
+    ],
+    [
+     "The Pilgrims settled here in 1620",
+     253.604,
+     256.041,
+     "⛵"
+    ],
+    [
+     "Harvard is here",
+     258.041,
+     258.94,
+     "🎓"
+    ]
+   ]
+  },
+  {
+   "kind": "clue",
+   "start": 264.39,
+   "end": 280.646,
+   "count": 275.346,
+   "reveal": 278.346,
+   "level": 2,
+   "n": 16,
+   "k": 3,
+   "of": 13,
+   "state": "Michigan",
+   "clues": [
+    [
+     "I touch four of the five Great Lakes",
+     264.79,
+     267.116,
+     "💧"
+    ],
+    [
+     "I'm made of two big peninsulas",
+     269.116,
+     271.107,
+     "🗺️"
+    ],
+    [
+     "Detroit, the Motor City, is here",
+     273.107,
+     275.196,
+     "🚗"
+    ]
+   ]
+  },
+  {
+   "kind": "clue",
+   "start": 280.646,
+   "end": 297.356,
+   "count": 292.056,
+   "reveal": 295.056,
+   "level": 2,
+   "n": 17,
+   "k": 4,
+   "of": 13,
+   "state": "Pennsylvania",
+   "clues": [
+    [
+     "Groundhog Day is celebrated here every year",
+     281.046,
+     283.804,
+     "🐹"
+    ],
+    [
+     "The Declaration of Independence was signed here",
+     285.804,
+     287.988,
+     "📜"
+    ],
+    [
+     "Philadelphia is my biggest city",
+     289.988,
+     291.906,
+     "🔔"
+    ]
+   ]
+  },
+  {
+   "kind": "clue",
+   "start": 297.356,
+   "end": 312.336,
+   "count": 307.036,
+   "reveal": 310.036,
+   "level": 2,
+   "n": 18,
+   "k": 5,
+   "of": 13,
+   "state": "Ohio",
+   "clues": [
+    [
+     "Neil Armstrong was born here",
+     297.756,
+     299.276,
+     "👨‍🚀"
+    ],
+    [
+     "The Rock and Roll Hall of Fame is here",
+     301.276,
+     303.007,
+     "🎸"
+    ],
+    [
+     "Cleveland and Cincinnati are here",
+     305.007,
+     306.886,
+     "🏙️"
+    ]
+   ]
+  },
+  {
+   "kind": "clue",
+   "start": 312.336,
+   "end": 329.537,
+   "count": 324.237,
+   "reveal": 327.237,
+   "level": 2,
+   "n": 19,
+   "k": 6,
+   "of": 13,
+   "state": "Utah",
+   "clues": [
+    [
+     "I have a lake that's much saltier than the ocean",
+     312.736,
+     315.322,
+     "🧂"
+    ],
+    [
+     "Zion and Arches are two of my national parks",
+     317.322,
+     320.178,
+     "🏜️"
+    ],
+    [
+     "Salt Lake City is my biggest city",
+     322.178,
+     324.087,
+     "🏙️"
+    ]
+   ]
+  },
+  {
+   "kind": "clue",
+   "start": 329.537,
+   "end": 346.722,
+   "count": 341.422,
+   "reveal": 344.422,
+   "level": 2,
+   "n": 20,
+   "k": 7,
+   "of": 13,
+   "state": "Kentucky",
+   "clues": [
+    [
+     "The longest known cave system in the world is here",
+     329.937,
+     332.947,
+     "🦇"
+    ],
+    [
+     "Most of the world's bourbon comes from here",
+     334.947,
+     336.681,
+     "🥃"
+    ],
+    [
+     "Every May, a famous horse race is held here",
+     338.681,
+     341.272,
+     "🏇"
+    ]
+   ]
+  },
+  {
+   "kind": "clue",
+   "start": 346.722,
+   "end": 362.421,
+   "count": 357.121,
+   "reveal": 360.121,
+   "level": 2,
+   "n": 21,
+   "k": 8,
+   "of": 13,
+   "state": "Minnesota",
+   "clues": [
+    [
+     "The Mississippi River starts here",
+     347.122,
+     349.31,
+     "🌊"
+    ],
+    [
+     "Prince was born here",
+     351.31,
+     352.302,
+     "🎵"
+    ],
+    [
+     "They call me the Land of 10,000 Lakes",
+     354.302,
+     356.971,
+     "🏞️"
+    ]
+   ]
+  },
+  {
+   "kind": "clue",
+   "start": 362.421,
+   "end": 377.414,
+   "count": 372.114,
+   "reveal": 375.114,
+   "level": 2,
+   "n": 22,
+   "k": 9,
+   "of": 13,
+   "state": "Wisconsin",
+   "clues": [
+    [
+     "Harley-Davidson started here",
+     362.821,
+     364.212,
+     "🏍️"
+    ],
+    [
+     "I make more cheese than any other state",
+     366.212,
+     368.564,
+     "🧀"
+    ],
+    [
+     "The Green Bay Packers play here",
+     370.564,
+     371.964,
+     "🏈"
+    ]
+   ]
+  },
+  {
+   "kind": "clue",
+   "start": 377.414,
+   "end": 393.342,
+   "count": 388.042,
+   "reveal": 391.042,
+   "level": 2,
+   "n": 23,
+   "k": 10,
+   "of": 13,
+   "state": "Virginia",
+   "clues": [
+    [
+     "Eight American presidents were born here",
+     377.814,
+     380.032,
+     "🎩"
+    ],
+    [
+     "The first lasting English colony was here, at Jamestown",
+     382.032,
+     385.047,
+     "⛵"
+    ],
+    [
+     "The Pentagon is here",
+     387.047,
+     387.892,
+     "🏢"
+    ]
+   ]
+  },
+  {
+   "kind": "clue",
+   "start": 393.342,
+   "end": 407.947,
+   "count": 402.647,
+   "reveal": 405.647,
+   "level": 2,
+   "n": 24,
+   "k": 11,
+   "of": 13,
+   "state": "North Carolina",
+   "clues": [
+    [
+     "Pepsi was invented here",
+     393.742,
+     394.972,
+     "🥤"
+    ],
+    [
+     "Michael Jordan grew up here",
+     396.972,
+     398.481,
+     "🏀"
+    ],
+    [
+     "The Wright brothers made their first flight here",
+     400.481,
+     402.497,
+     "✈️"
+    ]
+   ]
+  },
+  {
+   "kind": "clue",
+   "start": 407.947,
+   "end": 425.226,
+   "count": 419.926,
+   "reveal": 422.926,
+   "level": 2,
+   "n": 25,
+   "k": 12,
+   "of": 13,
+   "state": "New Jersey",
+   "clues": [
+    [
+     "I have more people per square mile than any other state",
+     408.347,
+     411.421,
+     "👥"
+    ],
+    [
+     "The streets in the original American Monopoly game are here",
+     413.421,
+     415.932,
+     "🎲"
+    ],
+    [
+     "I'm just across the river from Manhattan",
+     417.932,
+     419.776,
+     "🌉"
+    ]
+   ]
+  },
+  {
+   "kind": "subscribe",
+   "start": 425.226,
+   "end": 432.051,
+   "marks": [
+    0.35
+   ],
+   "text": "Halfway there!",
+   "pct": 50
+  },
+  {
+   "kind": "level",
+   "start": 432.051,
+   "end": 434.564,
+   "marks": [
+    0.35
+   ],
+   "level": 3
+  },
+  {
+   "kind": "clue",
+   "start": 434.564,
+   "end": 449.78,
+   "count": 444.48,
+   "reveal": 447.48,
+   "level": 3,
+   "n": 26,
+   "k": 0,
+   "of": 13,
+   "state": "Missouri",
+   "clues": [
+    [
+     "Mark Twain grew up here",
+     434.964,
+     436.702,
+     "📖"
+    ],
+    [
+     "The Pony Express started here",
+     438.702,
+     440.385,
+     "🐎"
+    ],
+    [
+     "The Gateway Arch stands here",
+     442.385,
+     444.33,
+     "🌉"
+    ]
+   ]
+  },
+  {
+   "kind": "clue",
+   "start": 449.78,
+   "end": 465.609,
+   "count": 460.309,
+   "reveal": 463.309,
+   "level": 3,
+   "n": 27,
+   "k": 1,
+   "of": 13,
+   "state": "Maryland",
+   "clues": [
+    [
+     "The words of the national anthem were written here",
+     450.18,
+     452.683,
+     "🎶"
+    ],
+    [
+     "I'm famous for blue crabs",
+     454.683,
+     456.426,
+     "🦀"
+    ],
+    [
+     "Baltimore is my biggest city",
+     458.426,
+     460.159,
+     "🏙️"
+    ]
+   ]
+  },
+  {
+   "kind": "clue",
+   "start": 465.609,
+   "end": 481.455,
+   "count": 476.155,
+   "reveal": 479.155,
+   "level": 3,
+   "n": 28,
+   "k": 2,
+   "of": 13,
+   "state": "Oregon",
+   "clues": [
+    [
+     "I have the deepest lake in the United States",
+     466.009,
+     468.908,
+     "💧"
+    ],
+    [
+     "Nike started here",
+     470.908,
+     472.045,
+     "👟"
+    ],
+    [
+     "My biggest city is Portland",
+     474.045,
+     476.005,
+     "🌹"
+    ]
+   ]
+  },
+  {
+   "kind": "clue",
+   "start": 481.455,
+   "end": 498.894,
+   "count": 493.594,
+   "reveal": 496.594,
+   "level": 3,
+   "n": 29,
+   "k": 3,
+   "of": 13,
+   "state": "Alabama",
+   "clues": [
+    [
+     "Rosa Parks refused to give up her bus seat here",
+     481.855,
+     484.566,
+     "🚌"
+    ],
+    [
+     "The rocket that went to the Moon was designed here",
+     486.566,
+     488.95,
+     "🚀"
+    ],
+    [
+     "A famous rock song calls me Sweet Home",
+     490.95,
+     493.444,
+     "🎸"
+    ]
+   ]
+  },
+  {
+   "kind": "clue",
+   "start": 498.894,
+   "end": 514.989,
+   "count": 509.689,
+   "reveal": 512.689,
+   "level": 3,
+   "n": 30,
+   "k": 4,
+   "of": 13,
+   "state": "Indiana",
+   "clues": [
+    [
+     "Michael Jackson was born here",
+     499.294,
+     500.917,
+     "🕺"
+    ],
+    [
+     "People from here are called Hoosiers",
+     502.917,
+     504.877,
+     "🗣️"
+    ],
+    [
+     "A famous 500-mile car race is held here",
+     506.877,
+     509.539,
+     "🏎️"
+    ]
+   ]
+  },
+  {
+   "kind": "clue",
+   "start": 514.989,
+   "end": 530.511,
+   "count": 525.211,
+   "reveal": 528.211,
+   "level": 3,
+   "n": 31,
+   "k": 5,
+   "of": 13,
+   "state": "Kansas",
+   "clues": [
+    [
+     "Amelia Earhart was born here",
+     515.389,
+     517.166,
+     "✈️"
+    ],
+    [
+     "They call me the Sunflower State",
+     519.166,
+     521.25,
+     "🌻"
+    ],
+    [
+     "Dorothy and Toto came from here",
+     523.25,
+     525.061,
+     "👠"
+    ]
+   ]
+  },
+  {
+   "kind": "clue",
+   "start": 530.511,
+   "end": 548.325,
+   "count": 543.025,
+   "reveal": 546.025,
+   "level": 3,
+   "n": 32,
+   "k": 6,
+   "of": 13,
+   "state": "New Mexico",
+   "clues": [
+    [
+     "My official state question is: red or green?",
+     530.911,
+     534.032,
+     "🌶️"
+    ],
+    [
+     "The first atomic bomb was tested here",
+     536.032,
+     537.886,
+     "💥"
+    ],
+    [
+     "A UFO is said to have crashed here, near Roswell",
+     539.886,
+     542.875,
+     "🛸"
+    ]
+   ]
+  },
+  {
+   "kind": "clue",
+   "start": 548.325,
+   "end": 566.281,
+   "count": 560.981,
+   "reveal": 563.981,
+   "level": 3,
+   "n": 33,
+   "k": 7,
+   "of": 13,
+   "state": "Oklahoma",
+   "clues": [
+    [
+     "In 1889, settlers raced each other for my land",
+     548.725,
+     552.219,
+     "🐎"
+    ],
+    [
+     "My shape looks like a pan with a handle",
+     554.219,
+     556.258,
+     "🍳"
+    ],
+    [
+     "A famous musical has my name as its title",
+     558.258,
+     560.831,
+     "🎭"
+    ]
+   ]
+  },
+  {
+   "kind": "clue",
+   "start": 566.281,
+   "end": 581.229,
+   "count": 575.929,
+   "reveal": 578.929,
+   "level": 3,
+   "n": 34,
+   "k": 8,
+   "of": 13,
+   "state": "South Carolina",
+   "clues": [
+    [
+     "The first shots of the Civil War were fired here",
+     566.681,
+     569.348,
+     "💣"
+    ],
+    [
+     "There's a palm tree on my flag",
+     571.348,
+     572.774,
+     "🌴"
+    ],
+    [
+     "Myrtle Beach is here",
+     574.774,
+     575.779,
+     "🏖️"
+    ]
+   ]
+  },
+  {
+   "kind": "clue",
+   "start": 581.229,
+   "end": 597.555,
+   "count": 592.255,
+   "reveal": 595.255,
+   "level": 3,
+   "n": 35,
+   "k": 9,
+   "of": 13,
+   "state": "Idaho",
+   "clues": [
+    [
+     "One of my football teams plays on a bright blue field",
+     581.629,
+     584.408,
+     "🏈"
+    ],
+    [
+     "They call me the Gem State",
+     586.408,
+     587.963,
+     "💎"
+    ],
+    [
+     "I grow more potatoes than any other state",
+     589.963,
+     592.105,
+     "🥔"
+    ]
+   ]
+  },
+  {
+   "kind": "clue",
+   "start": 597.555,
+   "end": 613.733,
+   "count": 608.433,
+   "reveal": 611.433,
+   "level": 3,
+   "n": 36,
+   "k": 10,
+   "of": 13,
+   "state": "Iowa",
+   "clues": [
+    [
+     "I raise more pigs than any other state",
+     597.955,
+     600.177,
+     "🐖"
+    ],
+    [
+     "The movie Field of Dreams was filmed here",
+     602.177,
+     604.163,
+     "⚾"
+    ],
+    [
+     "I grow more corn than any other state",
+     606.163,
+     608.283,
+     "🌽"
+    ]
+   ]
+  },
+  {
+   "kind": "clue",
+   "start": 613.733,
+   "end": 628.566,
+   "count": 623.266,
+   "reveal": 626.266,
+   "level": 3,
+   "n": 37,
+   "k": 11,
+   "of": 13,
+   "state": "Mississippi",
+   "clues": [
+    [
+     "Elvis was born here",
+     614.133,
+     615.216,
+     "🎤"
+    ],
+    [
+     "Blues music grew up here, in the Delta",
+     617.216,
+     619.063,
+     "🎷"
+    ],
+    [
+     "I share my name with a very long river",
+     621.063,
+     623.116,
+     "🌊"
+    ]
+   ]
+  },
+  {
+   "kind": "clue",
+   "start": 628.566,
+   "end": 643.807,
+   "count": 638.507,
+   "reveal": 641.507,
+   "level": 3,
+   "n": 38,
+   "k": 12,
+   "of": 13,
+   "state": "Montana",
+   "clues": [
+    [
+     "My name comes from the Spanish word for mountain",
+     628.966,
+     631.236,
+     "⛰️"
+    ],
+    [
+     "Glacier National Park is here",
+     633.236,
+     634.677,
+     "🧊"
+    ],
+    [
+     "They call me Big Sky Country",
+     636.677,
+     638.357,
+     "🌌"
+    ]
+   ]
+  },
+  {
+   "kind": "message",
+   "start": 643.807,
+   "end": 648.117,
+   "marks": [
+    0.35
+   ],
+   "text": "Still here? Great!",
+   "sub": "Now come the hardest ones.",
+   "emoji": "💪"
+  },
+  {
+   "kind": "level",
+   "start": 648.117,
+   "end": 653.995,
+   "marks": [
+    0.35
+   ],
+   "level": 4
+  },
+  {
+   "kind": "clue",
+   "start": 653.995,
+   "end": 670.827,
+   "count": 665.527,
+   "reveal": 668.527,
+   "level": 4,
+   "n": 39,
+   "k": 0,
+   "of": 12,
+   "state": "Arkansas",
+   "clues": [
+    [
+     "You can dig for diamonds in one of my parks, and keep them",
+     654.395,
+     657.94,
+     "💎"
+    ],
+    [
+     "Walmart started here",
+     659.94,
+     661.267,
+     "🛒"
+    ],
+    [
+     "President Bill Clinton was born here",
+     663.267,
+     665.377,
+     "🏛️"
+    ]
+   ]
+  },
+  {
+   "kind": "clue",
+   "start": 670.827,
+   "end": 687.866,
+   "count": 682.566,
+   "reveal": 685.566,
+   "level": 4,
+   "n": 40,
+   "k": 1,
+   "of": 12,
+   "state": "Maine",
+   "clues": [
+    [
+     "I'm the only state with a name of just one syllable",
+     671.227,
+     674.508,
+     "🗣️"
+    ],
+    [
+     "Stephen King was born here",
+     676.508,
+     677.907,
+     "👻"
+    ],
+    [
+     "I catch more lobster than any other state",
+     679.907,
+     682.416,
+     "🦞"
+    ]
+   ]
+  },
+  {
+   "kind": "clue",
+   "start": 687.866,
+   "end": 702.054,
+   "count": 696.754,
+   "reveal": 699.754,
+   "level": 4,
+   "n": 41,
+   "k": 2,
+   "of": 12,
+   "state": "Nebraska",
+   "clues": [
+    [
+     "Kool-Aid was invented here",
+     688.266,
+     689.704,
+     "🥤"
+    ],
+    [
+     "Warren Buffett lives here",
+     691.704,
+     693.063,
+     "💵"
+    ],
+    [
+     "Omaha is my biggest city",
+     695.063,
+     696.604,
+     "🏙️"
+    ]
+   ]
+  },
+  {
+   "kind": "clue",
+   "start": 702.054,
+   "end": 717.61,
+   "count": 712.31,
+   "reveal": 715.31,
+   "level": 4,
+   "n": 42,
+   "k": 3,
+   "of": 12,
+   "state": "Connecticut",
+   "clues": [
+    [
+     "The first phone book was printed here",
+     702.454,
+     704.241,
+     "📞"
+    ],
+    [
+     "The sports channel ESPN is based here",
+     706.241,
+     708.605,
+     "📺"
+    ],
+    [
+     "Yale University is here",
+     710.605,
+     712.16,
+     "🎓"
+    ]
+   ]
+  },
+  {
+   "kind": "clue",
+   "start": 717.61,
+   "end": 733.99,
+   "count": 728.69,
+   "reveal": 731.69,
+   "level": 4,
+   "n": 43,
+   "k": 4,
+   "of": 12,
+   "state": "Delaware",
+   "clues": [
+    [
+     "I have only three counties",
+     718.01,
+     720.015,
+     "3️⃣"
+    ],
+    [
+     "I was the very first state",
+     722.015,
+     723.881,
+     "🥇"
+    ],
+    [
+     "Joe Biden was my senator for 36 years",
+     725.881,
+     728.54,
+     "🏛️"
+    ]
+   ]
+  },
+  {
+   "kind": "clue",
+   "start": 733.99,
+   "end": 750.921,
+   "count": 745.621,
+   "reveal": 748.621,
+   "level": 4,
+   "n": 44,
+   "k": 5,
+   "of": 12,
+   "state": "South Dakota",
+   "clues": [
+    [
+     "Every summer, hundreds of thousands of bikers ride to Sturgis",
+     734.39,
+     737.965,
+     "🏍️"
+    ],
+    [
+     "The Badlands are here",
+     739.965,
+     741.117,
+     "🏜️"
+    ],
+    [
+     "Four presidents look down from one of my mountains",
+     743.117,
+     745.471,
+     "🗿"
+    ]
+   ]
+  },
+  {
+   "kind": "clue",
+   "start": 750.921,
+   "end": 766.608,
+   "count": 761.308,
+   "reveal": 764.308,
+   "level": 4,
+   "n": 45,
+   "k": 6,
+   "of": 12,
+   "state": "West Virginia",
+   "clues": [
+    [
+     "I became a state during the Civil War",
+     751.321,
+     753.368,
+     "⚔️"
+    ],
+    [
+     "They call me the Mountain State",
+     755.368,
+     756.736,
+     "⛰️"
+    ],
+    [
+     "John Denver sang about my country roads",
+     758.736,
+     761.158,
+     "🎸"
+    ]
+   ]
+  },
+  {
+   "kind": "clue",
+   "start": 766.608,
+   "end": 783.071,
+   "count": 777.771,
+   "reveal": 780.771,
+   "level": 4,
+   "n": 46,
+   "k": 7,
+   "of": 12,
+   "state": "New Hampshire",
+   "clues": [
+    [
+     "I have the shortest ocean coast of any state that has one",
+     767.008,
+     770.122,
+     "🏖️"
+    ],
+    [
+     "Mount Washington is here",
+     772.122,
+     773.281,
+     "🌬️"
+    ],
+    [
+     "My motto is: Live Free or Die",
+     775.281,
+     777.621,
+     "🦅"
+    ]
+   ]
+  },
+  {
+   "kind": "clue",
+   "start": 783.071,
+   "end": 800.722,
+   "count": 795.422,
+   "reveal": 798.422,
+   "level": 4,
+   "n": 47,
+   "k": 8,
+   "of": 12,
+   "state": "Vermont",
+   "clues": [
+    [
+     "I was the first state to join after the original 13",
+     783.471,
+     786.892,
+     "1️⃣"
+    ],
+    [
+     "Ben and Jerry's ice cream started here",
+     788.892,
+     790.738,
+     "🍦"
+    ],
+    [
+     "I make more maple syrup than any other state",
+     792.738,
+     795.272,
+     "🍁"
+    ]
+   ]
+  },
+  {
+   "kind": "clue",
+   "start": 800.722,
+   "end": 816.572,
+   "count": 811.272,
+   "reveal": 814.272,
+   "level": 4,
+   "n": 48,
+   "k": 9,
+   "of": 12,
+   "state": "North Dakota",
+   "clues": [
+    [
+     "There's a monument here to the center of North America",
+     801.122,
+     803.492,
+     "📍"
+    ],
+    [
+     "Theodore Roosevelt once had a ranch here",
+     805.492,
+     807.548,
+     "🤠"
+    ],
+    [
+     "My biggest city is Fargo",
+     809.548,
+     811.122,
+     "🏙️"
+    ]
+   ]
+  },
+  {
+   "kind": "clue",
+   "start": 816.572,
+   "end": 834.134,
+   "count": 828.834,
+   "reveal": 831.834,
+   "level": 4,
+   "n": 49,
+   "k": 10,
+   "of": 12,
+   "state": "Rhode Island",
+   "clues": [
+    [
+     "Until 2020, my official name was much longer",
+     816.972,
+     819.781,
+     "📜"
+    ],
+    [
+     "Rich families built huge summer houses here, in Newport",
+     821.781,
+     824.874,
+     "🏰"
+    ],
+    [
+     "I'm the smallest state of all",
+     826.874,
+     828.684,
+     "🤏"
+    ]
+   ]
+  },
+  {
+   "kind": "clue",
+   "start": 834.134,
+   "end": 850.215,
+   "count": 844.915,
+   "reveal": 847.915,
+   "level": 4,
+   "n": 50,
+   "k": 11,
+   "of": 12,
+   "state": "Wyoming",
+   "clues": [
+    [
+     "Women could vote here long before the rest of the country",
+     834.534,
+     837.207,
+     "🗳️"
+    ],
+    [
+     "Most of Yellowstone is here",
+     839.207,
+     840.59,
+     "🌋"
+    ],
+    [
+     "I have fewer people than any other state",
+     842.59,
+     844.765,
+     "👤"
+    ]
+   ]
+  },
+  {
+   "kind": "scores",
+   "start": 850.215,
+   "end": 869.86,
+   "marks": [
+    0.35,
+    3.855,
+    8.22,
+    10.925,
+    14.798
+   ]
+  },
+  {
+   "kind": "bonus",
+   "start": 869.86,
+   "end": 882.62,
+   "marks": [
+    0.35,
+    6.56
+   ]
+  },
+  {
+   "kind": "end",
+   "start": 882.62,
+   "end": 896.25,
+   "marks": [
+    0.35
+   ]
+  }
+ ]
+}

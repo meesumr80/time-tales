@@ -133,10 +133,14 @@ export const HintTiles: React.FC<{
   );
 };
 
-const W = 1090;
-const H = 650;
 /** Whole country first, then a zoom to the state and its capital */
-const StateMap: React.FC<{ r: Round; t: number }> = ({ r, t }) => {
+export const StateMap: React.FC<{
+  r: { state: string; start: number; reveal: number; level: number };
+  t: number;
+  w?: number;
+  h?: number;
+  star?: boolean;
+}> = ({ r, t, w: W = 1090, h: H = 650, star: capital = true }) => {
   const s = US[r.state];
   const [x0, y0, x1, y1] = s.box;
   const full = 1045;
@@ -201,7 +205,7 @@ const StateMap: React.FC<{ r: Round; t: number }> = ({ r, t }) => {
             opacity={(1 - z) * (1 - pulse * 0.7)}
           />
         ) : null}
-        {s.cap && star > 0 ? (
+        {capital && s.cap && star > 0 ? (
           <g
             transform={`translate(${s.cap[0]} ${s.cap[1]}) scale(${u * 1.7 * star})`}
           >

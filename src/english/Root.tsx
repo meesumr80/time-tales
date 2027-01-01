@@ -1,4 +1,5 @@
 import { Composition } from "remotion";
+import { ClueQuiz, QUIZ06_SECONDS } from "./ClueQuiz";
 import { FlagQuiz, QUIZ04_SECONDS } from "./FlagQuiz";
 import { GeoTest, QUIZ03_SECONDS } from "./GeoTest";
 import { LetterQuiz, QUIZ01_SECONDS } from "./LetterQuiz";
@@ -43,6 +44,14 @@ export const EnglishRoot: React.FC = () => (
       id="Quiz05-197Countries"
       component={MapQuiz}
       durationInFrames={Math.round(QUIZ05_SECONDS * 30)}
+      fps={30}
+      width={1920}
+      height={1080}
+    />
+    <Composition
+      id="Quiz06-50States3Clues"
+      component={ClueQuiz}
+      durationInFrames={Math.round(QUIZ06_SECONDS * 30)}
       fps={30}
       width={1920}
       height={1080}
