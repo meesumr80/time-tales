@@ -1,0 +1,918 @@
+{
+ "duration": 438.61,
+ "scenes": [
+  {
+   "kind": "intro",
+   "start": 0.0,
+   "end": 16.5,
+   "marks": [
+    0.25,
+    3.61,
+    8.63,
+    14.12
+   ]
+  },
+  {
+   "kind": "level",
+   "start": 16.5,
+   "end": 20.68,
+   "marks": [
+    0.35
+   ],
+   "level": 1
+  },
+  {
+   "kind": "word",
+   "start": 20.68,
+   "end": 28.78,
+   "count": 21.58,
+   "secs": 5,
+   "hint": 24.58,
+   "reveal": 26.58,
+   "level": 1,
+   "n": 1,
+   "k": 0,
+   "of": 9,
+   "word": "Snowman",
+   "emojis": [
+    "❄️",
+    "👨"
+   ],
+   "parts": [
+    "snow",
+    "man"
+   ],
+   "note": null
+  },
+  {
+   "kind": "word",
+   "start": 28.78,
+   "end": 36.88,
+   "count": 29.68,
+   "secs": 5,
+   "hint": 32.68,
+   "reveal": 34.68,
+   "level": 1,
+   "n": 2,
+   "k": 1,
+   "of": 9,
+   "word": "Starfish",
+   "emojis": [
+    "⭐",
+    "🐟"
+   ],
+   "parts": [
+    "star",
+    "fish"
+   ],
+   "note": null
+  },
+  {
+   "kind": "word",
+   "start": 36.88,
+   "end": 45.58,
+   "count": 37.78,
+   "secs": 5,
+   "hint": 40.78,
+   "reveal": 42.78,
+   "level": 1,
+   "n": 3,
+   "k": 2,
+   "of": 9,
+   "word": "Rainbow",
+   "emojis": [
+    "🌧️",
+    "🎀"
+   ],
+   "parts": [
+    "rain",
+    "bow"
+   ],
+   "note": null
+  },
+  {
+   "kind": "word",
+   "start": 45.58,
+   "end": 53.68,
+   "count": 46.48,
+   "secs": 5,
+   "hint": 49.48,
+   "reveal": 51.48,
+   "level": 1,
+   "n": 4,
+   "k": 3,
+   "of": 9,
+   "word": "Doorbell",
+   "emojis": [
+    "🚪",
+    "🔔"
+   ],
+   "parts": [
+    "door",
+    "bell"
+   ],
+   "note": null
+  },
+  {
+   "kind": "word",
+   "start": 53.68,
+   "end": 61.78,
+   "count": 54.58,
+   "secs": 5,
+   "hint": 57.58,
+   "reveal": 59.58,
+   "level": 1,
+   "n": 5,
+   "k": 4,
+   "of": 9,
+   "word": "Football",
+   "emojis": [
+    "🦶",
+    "⚽"
+   ],
+   "parts": [
+    "foot",
+    "ball"
+   ],
+   "note": null
+  },
+  {
+   "kind": "word",
+   "start": 61.78,
+   "end": 69.88,
+   "count": 62.68,
+   "secs": 5,
+   "hint": 65.68,
+   "reveal": 67.68,
+   "level": 1,
+   "n": 6,
+   "k": 5,
+   "of": 9,
+   "word": "Sunflower",
+   "emojis": [
+    "☀️",
+    "🌸"
+   ],
+   "parts": [
+    "sun",
+    "flower"
+   ],
+   "note": null
+  },
+  {
+   "kind": "word",
+   "start": 69.88,
+   "end": 78.87,
+   "count": 70.78,
+   "secs": 5,
+   "hint": 73.78,
+   "reveal": 75.78,
+   "level": 1,
+   "n": 7,
+   "k": 6,
+   "of": 9,
+   "word": "Toothbrush",
+   "emojis": [
+    "🦷",
+    "🖌️"
+   ],
+   "parts": [
+    "tooth",
+    "brush"
+   ],
+   "note": "Please don't use that one!"
+  },
+  {
+   "kind": "word",
+   "start": 78.87,
+   "end": 86.97,
+   "count": 79.77,
+   "secs": 5,
+   "hint": 82.77,
+   "reveal": 84.77,
+   "level": 1,
+   "n": 8,
+   "k": 7,
+   "of": 9,
+   "word": "Birdhouse",
+   "emojis": [
+    "🐦",
+    "🏠"
+   ],
+   "parts": [
+    "bird",
+    "house"
+   ],
+   "note": null
+  },
+  {
+   "kind": "word",
+   "start": 86.97,
+   "end": 95.07,
+   "count": 87.87,
+   "secs": 5,
+   "hint": 90.87,
+   "reveal": 92.87,
+   "level": 1,
+   "n": 9,
+   "k": 8,
+   "of": 9,
+   "word": "Moonlight",
+   "emojis": [
+    "🌙",
+    "💡"
+   ],
+   "parts": [
+    "moon",
+    "light"
+   ],
+   "note": null
+  },
+  {
+   "kind": "message",
+   "start": 95.07,
+   "end": 98.89,
+   "marks": [
+    0.35
+   ],
+   "text": "9 down!",
+   "sub": "Still perfect? Let's change that.",
+   "emoji": "🎉"
+  },
+  {
+   "kind": "level",
+   "start": 98.89,
+   "end": 101.18,
+   "marks": [
+    0.35
+   ],
+   "level": 2
+  },
+  {
+   "kind": "word",
+   "start": 101.18,
+   "end": 111.08,
+   "count": 102.08,
+   "secs": 6,
+   "hint": 106.08,
+   "reveal": 108.08,
+   "level": 2,
+   "n": 10,
+   "k": 0,
+   "of": 9,
+   "word": "Pineapple",
+   "emojis": [
+    "🌲",
+    "🍎"
+   ],
+   "parts": [
+    "pine",
+    "apple"
+   ],
+   "note": null
+  },
+  {
+   "kind": "word",
+   "start": 111.08,
+   "end": 120.18,
+   "count": 111.98,
+   "secs": 6,
+   "hint": 115.98,
+   "reveal": 117.98,
+   "level": 2,
+   "n": 11,
+   "k": 1,
+   "of": 9,
+   "word": "Butterfly",
+   "emojis": [
+    "🧈",
+    "🪰"
+   ],
+   "parts": [
+    "butter",
+    "fly"
+   ],
+   "note": null
+  },
+  {
+   "kind": "word",
+   "start": 120.18,
+   "end": 129.28,
+   "count": 121.08,
+   "secs": 6,
+   "hint": 125.08,
+   "reveal": 127.08,
+   "level": 2,
+   "n": 12,
+   "k": 2,
+   "of": 9,
+   "word": "Cowboy",
+   "emojis": [
+    "🐮",
+    "👦"
+   ],
+   "parts": [
+    "cow",
+    "boy"
+   ],
+   "note": null
+  },
+  {
+   "kind": "word",
+   "start": 129.28,
+   "end": 138.38,
+   "count": 130.18,
+   "secs": 6,
+   "hint": 134.18,
+   "reveal": 136.18,
+   "level": 2,
+   "n": 13,
+   "k": 3,
+   "of": 9,
+   "word": "Earring",
+   "emojis": [
+    "👂",
+    "💍"
+   ],
+   "parts": [
+    "ear",
+    "ring"
+   ],
+   "note": null
+  },
+  {
+   "kind": "word",
+   "start": 138.38,
+   "end": 147.48,
+   "count": 139.28,
+   "secs": 6,
+   "hint": 143.28,
+   "reveal": 145.28,
+   "level": 2,
+   "n": 14,
+   "k": 4,
+   "of": 9,
+   "word": "Ladybug",
+   "emojis": [
+    "👩",
+    "🐛"
+   ],
+   "parts": [
+    "lady",
+    "bug"
+   ],
+   "note": null
+  },
+  {
+   "kind": "word",
+   "start": 147.48,
+   "end": 156.58,
+   "count": 148.38,
+   "secs": 6,
+   "hint": 152.38,
+   "reveal": 154.38,
+   "level": 2,
+   "n": 15,
+   "k": 5,
+   "of": 9,
+   "word": "Eggplant",
+   "emojis": [
+    "🥚",
+    "🪴"
+   ],
+   "parts": [
+    "egg",
+    "plant"
+   ],
+   "note": null
+  },
+  {
+   "kind": "word",
+   "start": 156.58,
+   "end": 166.25,
+   "count": 157.48,
+   "secs": 6,
+   "hint": 161.48,
+   "reveal": 163.48,
+   "level": 2,
+   "n": 16,
+   "k": 6,
+   "of": 9,
+   "word": "Popcorn",
+   "emojis": [
+    "💥",
+    "🌽"
+   ],
+   "parts": [
+    "pop",
+    "corn"
+   ],
+   "note": null
+  },
+  {
+   "kind": "word",
+   "start": 166.25,
+   "end": 175.35,
+   "count": 167.15,
+   "secs": 6,
+   "hint": 171.15,
+   "reveal": 173.15,
+   "level": 2,
+   "n": 17,
+   "k": 7,
+   "of": 9,
+   "word": "Horseshoe",
+   "emojis": [
+    "🐴",
+    "👟"
+   ],
+   "parts": [
+    "horse",
+    "shoe"
+   ],
+   "note": null
+  },
+  {
+   "kind": "word",
+   "start": 175.35,
+   "end": 184.62,
+   "count": 176.25,
+   "secs": 6,
+   "hint": 180.25,
+   "reveal": 182.25,
+   "level": 2,
+   "n": 18,
+   "k": 8,
+   "of": 9,
+   "word": "Honeymoon",
+   "emojis": [
+    "🍯",
+    "🌙"
+   ],
+   "parts": [
+    "honey",
+    "moon"
+   ],
+   "note": "How sweet!"
+  },
+  {
+   "kind": "subscribe",
+   "start": 184.62,
+   "end": 190.01,
+   "marks": [
+    0.35
+   ],
+   "text": "Halfway there!",
+   "pct": 51
+  },
+  {
+   "kind": "level",
+   "start": 190.01,
+   "end": 195.49,
+   "marks": [
+    0.35
+   ],
+   "level": 3
+  },
+  {
+   "kind": "word",
+   "start": 195.49,
+   "end": 205.59,
+   "count": 196.39,
+   "secs": 7,
+   "hint": 201.39,
+   "reveal": 203.39,
+   "level": 3,
+   "n": 19,
+   "k": 0,
+   "of": 9,
+   "word": "Wallpaper",
+   "emojis": [
+    "🧱",
+    "📄"
+   ],
+   "parts": [
+    "wall",
+    "paper"
+   ],
+   "note": null
+  },
+  {
+   "kind": "word",
+   "start": 205.59,
+   "end": 215.69,
+   "count": 206.49,
+   "secs": 7,
+   "hint": 211.49,
+   "reveal": 213.49,
+   "level": 3,
+   "n": 20,
+   "k": 1,
+   "of": 9,
+   "word": "Brainstorm",
+   "emojis": [
+    "🧠",
+    "⛈️"
+   ],
+   "parts": [
+    "brain",
+    "storm"
+   ],
+   "note": null
+  },
+  {
+   "kind": "word",
+   "start": 215.69,
+   "end": 226.31,
+   "count": 216.59,
+   "secs": 7,
+   "hint": 221.59,
+   "reveal": 223.59,
+   "level": 3,
+   "n": 21,
+   "k": 2,
+   "of": 9,
+   "word": "Scarecrow",
+   "emojis": [
+    "😱",
+    "🐦‍⬛"
+   ],
+   "parts": [
+    "scare",
+    "crow"
+   ],
+   "note": null
+  },
+  {
+   "kind": "word",
+   "start": 226.31,
+   "end": 237.0,
+   "count": 227.21,
+   "secs": 7,
+   "hint": 232.21,
+   "reveal": 234.21,
+   "level": 3,
+   "n": 22,
+   "k": 3,
+   "of": 9,
+   "word": "Fingerprint",
+   "emojis": [
+    "☝️",
+    "🖨️"
+   ],
+   "parts": [
+    "finger",
+    "print"
+   ],
+   "note": null
+  },
+  {
+   "kind": "word",
+   "start": 237.0,
+   "end": 247.59,
+   "count": 237.9,
+   "secs": 7,
+   "hint": 242.9,
+   "reveal": 244.9,
+   "level": 3,
+   "n": 23,
+   "k": 4,
+   "of": 9,
+   "word": "Carpet",
+   "emojis": [
+    "🚗",
+    "🐹"
+   ],
+   "parts": [
+    "car",
+    "pet"
+   ],
+   "note": null
+  },
+  {
+   "kind": "word",
+   "start": 247.59,
+   "end": 258.54,
+   "count": 248.49,
+   "secs": 7,
+   "hint": 253.49,
+   "reveal": 255.49,
+   "level": 3,
+   "n": 24,
+   "k": 5,
+   "of": 9,
+   "word": "Microwave",
+   "emojis": [
+    "🔬",
+    "👋"
+   ],
+   "parts": [
+    "micro",
+    "wave"
+   ],
+   "note": null
+  },
+  {
+   "kind": "word",
+   "start": 258.54,
+   "end": 269.52,
+   "count": 259.44,
+   "secs": 7,
+   "hint": 264.44,
+   "reveal": 266.44,
+   "level": 3,
+   "n": 25,
+   "k": 6,
+   "of": 9,
+   "word": "Nightmare",
+   "emojis": [
+    "🌃",
+    "🐴"
+   ],
+   "parts": [
+    "night",
+    "mare"
+   ],
+   "note": "A mare is a female horse"
+  },
+  {
+   "kind": "word",
+   "start": 269.52,
+   "end": 280.07,
+   "count": 270.42,
+   "secs": 7,
+   "hint": 275.42,
+   "reveal": 277.42,
+   "level": 3,
+   "n": 26,
+   "k": 7,
+   "of": 9,
+   "word": "Sandwich",
+   "emojis": [
+    "🏖️",
+    "🧙‍♀️"
+   ],
+   "parts": [
+    "sand",
+    "witch"
+   ],
+   "note": null
+  },
+  {
+   "kind": "word",
+   "start": 280.07,
+   "end": 290.8,
+   "count": 280.97,
+   "secs": 7,
+   "hint": 285.97,
+   "reveal": 287.97,
+   "level": 3,
+   "n": 27,
+   "k": 8,
+   "of": 9,
+   "word": "Seesaw",
+   "emojis": [
+    "🌊",
+    "🪚"
+   ],
+   "parts": [
+    "sea",
+    "saw"
+   ],
+   "note": null
+  },
+  {
+   "kind": "message",
+   "start": 290.8,
+   "end": 295.6,
+   "marks": [
+    0.35
+   ],
+   "text": "Still here? Great!",
+   "sub": "Now come the words that trick almost everyone.",
+   "emoji": "💪"
+  },
+  {
+   "kind": "level",
+   "start": 295.6,
+   "end": 301.11,
+   "marks": [
+    0.35
+   ],
+   "level": 4
+  },
+  {
+   "kind": "word",
+   "start": 301.11,
+   "end": 313.18,
+   "count": 302.01,
+   "secs": 8,
+   "hint": 308.01,
+   "reveal": 310.01,
+   "level": 4,
+   "n": 28,
+   "k": 0,
+   "of": 8,
+   "word": "Bulldozer",
+   "emojis": [
+    "🐂",
+    "😴"
+   ],
+   "parts": [
+    "bull",
+    "dozer"
+   ],
+   "note": "A bull having a doze"
+  },
+  {
+   "kind": "word",
+   "start": 313.18,
+   "end": 324.72,
+   "count": 314.08,
+   "secs": 8,
+   "hint": 320.08,
+   "reveal": 322.08,
+   "level": 4,
+   "n": 29,
+   "k": 1,
+   "of": 8,
+   "word": "Before",
+   "emojis": [
+    "🐝",
+    "4️⃣"
+   ],
+   "parts": [
+    "bee",
+    "four"
+   ],
+   "note": null
+  },
+  {
+   "kind": "word",
+   "start": 324.72,
+   "end": 336.16,
+   "count": 325.62,
+   "secs": 8,
+   "hint": 331.62,
+   "reveal": 333.62,
+   "level": 4,
+   "n": 30,
+   "k": 2,
+   "of": 8,
+   "word": "Pirate",
+   "emojis": [
+    "🥧",
+    "🐀"
+   ],
+   "parts": [
+    "pie",
+    "rat"
+   ],
+   "note": null
+  },
+  {
+   "kind": "word",
+   "start": 336.16,
+   "end": 347.81,
+   "count": 337.06,
+   "secs": 8,
+   "hint": 343.06,
+   "reveal": 345.06,
+   "level": 4,
+   "n": 31,
+   "k": 3,
+   "of": 8,
+   "word": "Quarterback",
+   "emojis": [
+    "🪙",
+    "🔙"
+   ],
+   "parts": [
+    "quarter",
+    "back"
+   ],
+   "note": "That coin is a quarter"
+  },
+  {
+   "kind": "word",
+   "start": 347.81,
+   "end": 359.43,
+   "count": 348.71,
+   "secs": 8,
+   "hint": 354.71,
+   "reveal": 356.71,
+   "level": 4,
+   "n": 32,
+   "k": 4,
+   "of": 8,
+   "word": "Toucan",
+   "emojis": [
+    "2️⃣",
+    "🥫"
+   ],
+   "parts": [
+    "two",
+    "can"
+   ],
+   "note": null
+  },
+  {
+   "kind": "word",
+   "start": 359.43,
+   "end": 371.02,
+   "count": 360.33,
+   "secs": 8,
+   "hint": 366.33,
+   "reveal": 368.33,
+   "level": 4,
+   "n": 33,
+   "k": 5,
+   "of": 8,
+   "word": "Caterpillar",
+   "emojis": [
+    "🐱",
+    "🏛️"
+   ],
+   "parts": [
+    "cat",
+    "pillar"
+   ],
+   "note": null
+  },
+  {
+   "kind": "word",
+   "start": 371.02,
+   "end": 382.53,
+   "count": 371.92,
+   "secs": 8,
+   "hint": 377.92,
+   "reveal": 379.92,
+   "level": 4,
+   "n": 34,
+   "k": 6,
+   "of": 8,
+   "word": "Tulips",
+   "emojis": [
+    "2️⃣",
+    "👄"
+   ],
+   "parts": [
+    "two",
+    "lips"
+   ],
+   "note": null
+  },
+  {
+   "kind": "word",
+   "start": 382.53,
+   "end": 394.52,
+   "count": 383.43,
+   "secs": 8,
+   "hint": 389.43,
+   "reveal": 391.43,
+   "level": 4,
+   "n": 35,
+   "k": 7,
+   "of": 8,
+   "word": "Ice cream",
+   "emojis": [
+    "👁️",
+    "😱"
+   ],
+   "parts": [
+    "eye",
+    "scream"
+   ],
+   "note": null
+  },
+  {
+   "kind": "scores",
+   "start": 394.52,
+   "end": 410.29,
+   "marks": [
+    0.35,
+    3.29,
+    7.29,
+    9.72,
+    12.63
+   ]
+  },
+  {
+   "kind": "bonus",
+   "start": 410.29,
+   "end": 424.13,
+   "marks": [
+    0.35,
+    7.59
+   ]
+  },
+  {
+   "kind": "end",
+   "start": 424.13,
+   "end": 438.61,
+   "marks": [
+    0.35
+   ]
+  }
+ ]
+}
