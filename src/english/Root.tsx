@@ -7,6 +7,7 @@ import { GeoTest, QUIZ03_SECONDS } from "./GeoTest";
 import { LetterQuiz, QUIZ01_SECONDS } from "./LetterQuiz";
 import { MapQuiz, QUIZ05_SECONDS } from "./MapQuiz";
 import { QUIZ02_SECONDS, StateQuiz } from "./StateQuiz";
+import { QUIZ09_SECONDS, VowelQuiz } from "./VowelQuiz";
 
 export const EnglishRoot: React.FC = () => (
   <>
@@ -70,6 +71,14 @@ export const EnglishRoot: React.FC = () => (
       id="Quiz08-SecretLetters"
       component={SecretQuiz}
       durationInFrames={Math.round(QUIZ08_SECONDS * 30)}
+      fps={30}
+      width={1920}
+      height={1080}
+    />
+    <Composition
+      id="Quiz09-StatesNoVowels"
+      component={VowelQuiz}
+      durationInFrames={Math.round(QUIZ09_SECONDS * 30)}
       fps={30}
       width={1920}
       height={1080}
