@@ -9,7 +9,7 @@ on:
       composition:
         description: "Composition ID to render"
         required: true
-        default: "Quiz07-EmojiWords"
+        default: "Quiz08-SecretLetters"
 
 env:
   COMP: ${{ inputs.composition }}

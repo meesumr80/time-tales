@@ -1,6 +1,7 @@
 import { Composition } from "remotion";
 import { ClueQuiz, QUIZ06_SECONDS } from "./ClueQuiz";
 import { EmojiQuiz, QUIZ07_SECONDS } from "./EmojiQuiz";
+import { QUIZ08_SECONDS, SecretQuiz } from "./SecretQuiz";
 import { FlagQuiz, QUIZ04_SECONDS } from "./FlagQuiz";
 import { GeoTest, QUIZ03_SECONDS } from "./GeoTest";
 import { LetterQuiz, QUIZ01_SECONDS } from "./LetterQuiz";
@@ -61,6 +62,14 @@ export const EnglishRoot: React.FC = () => (
       id="Quiz07-EmojiWords"
       component={EmojiQuiz}
       durationInFrames={Math.round(QUIZ07_SECONDS * 30)}
+      fps={30}
+      width={1920}
+      height={1080}
+    />
+    <Composition
+      id="Quiz08-SecretLetters"
+      component={SecretQuiz}
+      durationInFrames={Math.round(QUIZ08_SECONDS * 30)}
       fps={30}
       width={1920}
       height={1080}
